@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-11-29T09:14:00.209Z",
+  "actualizado": "2026-11-29T18:07:33.051Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "As&#237; fue la implosi&#243;n de Invico, uno de los edificios m&#225;s emblem&#225;ticos de Pereira",
+      "resumen": "A las 11:01 de la ma&#241;ana de este domingo 29 de noviembre, la edificaci&#243;n de 15 pisos fue demolida mediante una implosi&#243;n controlada, marcando otro cap&#237;tulo en la historia de Pereira tras el terremoto.",
+      "link": "https://caracol.com.co/2026/11/29/asi-fue-la-implosion-de-invico-uno-de-los-edificios-mas-emblematicos-de-pereira/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-29T08:56:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.rjv_dvKTfea0FvIT-4CnPw&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
+    },
     {
       "titulo": "Centro Democr&#225;tico arremeti&#243; contra Juan Manuel Santos por se&#241;alamientos a De la Espriella: “Pretende defender su Nobel cuando fue ministro de Defensa durante los ...",
       "resumen": "La colectividad se&#241;al&#243; que el ex jefe de Estado pretende eludir su responsabilidad pol&#237;tica por las consecuencias que atribuye al Acuerdo de Paz con las extintas Farc, firmado hace 10 a&#241;os, y tras el ...",
@@ -35,6 +44,15 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTR6a2J5ZHVHSGdCY3V2cFJPNXNsdEc2VXgwalZBMDVoNlAxcHpZWFRMX2N1UE9NTVZzYVZDcHFVWTlvRm9RNW1MMkRpaENVS0gwY3RQQVV3dDZTcUhlTElYejVPdWtVUVBaOUpmYzVYQU9QZGJQcjQ2MWd2eUNpNVQ0RFdLa3NuRXfSAZIBQVVfeXFMTXBFTUZaWmpjLW1nb2RsTmh1dXFudUpJTnBRYWhxX1RyY1Vza3BkeHFtaE9UQ0xVVWxEZmN3b3hEYml4cGFJS3BGd1RXMEFfZThVR3VxWnFuZlhLZHY2MnR4d3l0Q0pwcWhoNWpjT241T1VqTXVFSUVoVGY3RjNTZlBtckZrdmphMjhkajlEOXY0UUE?oc=5",
       "medio": "CDN",
       "fecha": "2026-11-27T22:55:32.000Z",
+      "imagen": "",
+      "tema": "Presidencia desmiente noticia falsa"
+    },
+    {
+      "titulo": "Presidencia aclara que imagen de Abinader junto a Eliezer Salvador es un fotomontaje - Diario Libre",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ1hMbUpuYXVzMGZUMUhvSUJ4Mm1DdWJEXy1SWkpuR3UwcGQ5NEpnc05MV3gzQl9uMGJDTU9OTDRmSU8xM2NkblhvZnk2ZHRoNWtLVl9RdEtLRWFyMy15ZEJoMlh1QUZkb2h4eTFyMmpOWjlNVkZfbnA4SXN5M2s0dUlpV2JZbDhXaDdKRVNnc0g3NHd1NU16R2llUk",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ1hMbUpuYXVzMGZUMUhvSUJ4Mm1DdWJEXy1SWkpuR3UwcGQ5NEpnc05MV3gzQl9uMGJDTU9OTDRmSU8xM2NkblhvZnk2ZHRoNWtLVl9RdEtLRWFyMy15ZEJoMlh1QUZkb2h4eTFyMmpOWjlNVkZfbnA4SXN5M2s0dUlpV2JZbDhXaDdKRVNnc0g3NHd1NU16R2llUkx0bzZ4bFNVaWxNenNYakpPQWNfc25Nc0dyYVNlb091QmZmLThZX1JfazV0MkFWZ9IB0AFBVV95cUxOOXd5Q2tDN1BUSXlvUjlPbENHUnpqbmdTY0xGZ3BvV3F2UTZZN1k4ZmY2SmhpT01nOWZRcTVOd2Y0WnZWWjZQbWNCWGVwMm9SRFZPNjhCeThYamMxTFpYUWhLbzM1X1Vfdm5uZlQ4cmdPa0NBbXA1RkRZa3JxS1ZqWmdvWWYtY3hLcXhLRTNPSkNQN0N2YV8wX1BreUJtVld1dlNBSl81TUxHYnhCWTIweXI4NUlBTzEzMEVFemtyVTJ4emY5aFZWdS1HVGlibzJu?oc=5",
+      "medio": "Diario Libre",
+      "fecha": "2026-11-27T22:41:00.000Z",
       "imagen": "",
       "tema": "Presidencia desmiente noticia falsa"
     },
@@ -703,24 +721,6 @@
       "fecha": "2026-11-19T06:41:19.000Z",
       "imagen": "",
       "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Abelardo De La Espriella destacó alianza con Estados Unidos y envió mensaje de respaldo al secretario de Guerra Pete Hegseth: 'Un verdadero patriota' - El Tiempo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAJBVV95cUxPajUwV3dNbnJZSmN0NHZJd0w3Nm84QngwMlEyTlI5UXJkWmgwTFFVMnRlLWwweU43OHJRTHV1LW03ZzJPY3hCOW5QRnhFSEN4eVo0QjFvbVJmS3lQQmlIX3BTLWJseUhfTUlPc2k5V2o2MHpJbnBiLU1DUU5FNVl4bFJSdjJjOGVKMXNyMXRReTJDRHcwbkdKSFBjeG",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPajUwV3dNbnJZSmN0NHZJd0w3Nm84QngwMlEyTlI5UXJkWmgwTFFVMnRlLWwweU43OHJRTHV1LW03ZzJPY3hCOW5QRnhFSEN4eVo0QjFvbVJmS3lQQmlIX3BTLWJseUhfTUlPc2k5V2o2MHpJbnBiLU1DUU5FNVl4bFJSdjJjOGVKMXNyMXRReTJDRHcwbkdKSFBjeGdWVmlJRDJlaFRzYzFKMEpfc1NvUVRjSDZUU2xGS19veng2Z3MwZjgwUlVhejYzR29kejlyM1NBR28yRjUtMTI5UmVxNmFESG5ncDgweTVsVjJTeGFaNnY4ajNnN1lNSXZ5TnhjRnRrY1I0dWJlbDlkd3Q3OGZVbkRmNFFqY0VkUzZNNGVBWWJtV0dKSVFkaldkbGowRmpKeVllVDLSAb4CQVVfeXFMTWFSdnJ1TG9wa3BQd1BCcVluektoOGJDekdmZlJUUjVLamF3NGZ1X0xMWE1xVXpLNldDdEtONjRVSWltZF8yeTkzMlJRU05ST0x0dXA5ZThBQnltOUxrcVFXVHNUVVFDalZnYkdZd2VudlBOdUpOcVRiSmxCWmRXdXFGdU9sWTctNDFUa2pZQkFiaFg0Z093UlpRUTFZVTQ3c1B2MUljMnE5MXNDcmcyc2pyWEJWNkt2NDlXdzBtRjlwdTFpNVJhUDUxZ3pibU4xWU1nRkNkcVVCVnZzUExSN29ZMDl1Y2tNSFUzRDRacXRNQVRRQVRyaHF5Y1dNZEEwUFR4b0pSeFFmdUhsZWF1UE1YZmJUTGF0a3FXclZsamhHaUFZUmhPdERlN1JDaXhoNHI5cGhVT0VBdHhWbzR3?oc=5",
-      "medio": "El Tiempo",
-      "fecha": "2026-11-19T05:56:21.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Pete Hegseth se pronunci&#243; tras pol&#233;mica por supuesta respuesta de Colombia a operaciones conjuntas con Estados Unidos",
-      "resumen": "El secretario de Guerra calific&#243; de \"totalmente falsa\" la informaci&#243;n sobre un supuesto rechazo de Colombia a un plan contra el narcoterrorismo.",
-      "link": "https://www.ntn24.com/noticias-actualidad/pete-hegseth-se-pronuncio-tras-polemica-por-supuesta-respuesta-de-colombia-a-operaciones-conjuntas-con-estados-unidos-667121",
-      "medio": "NTN24",
-      "fecha": "2026-11-19T05:43:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Cna8BvSITkW7N2Pze41lPw&pid=News",
-      "tema": "De la Espriella noticias falsas"
     }
   ]
 }
