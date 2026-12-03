@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-02T11:08:52.275Z",
+  "actualizado": "2026-12-03T13:43:04.566Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Fiscalía acusará a Laura Sarabia por polígrafo a Marelbys Meza - La Silla Vacía",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPQV9IMTdCaG1ReEpNTVRtanRZNTBwX2R5ZzhxY21qQTRyWmJDSXlxdFoyVkVXR19TY3BEbUVHVHZQaFNlZThLRi02VkNEMjN4dnZZZEcteG5wWFhNd0laMEZRZmJibGwzSjlKOHJYZk9rc1hoMFBqOW9JZ2VGS1h2cDNRZW9yQXRtc25VTHBfSkhpQmtSdGt0UE1FSH",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQV9IMTdCaG1ReEpNTVRtanRZNTBwX2R5ZzhxY21qQTRyWmJDSXlxdFoyVkVXR19TY3BEbUVHVHZQaFNlZThLRi02VkNEMjN4dnZZZEcteG5wWFhNd0laMEZRZmJibGwzSjlKOHJYZk9rc1hoMFBqOW9JZ2VGS1h2cDNRZW9yQXRtc25VTHBfSkhpQmtSdGt0UE1FSHhmV3pUX1E?oc=5",
+      "medio": "La Silla Vacía",
+      "fecha": "2026-12-02T21:23:12.000Z",
+      "imagen": "",
+      "tema": "Detector de mentiras Presidencia Colombia"
+    },
     {
       "titulo": "Argentina: Barros desmiente a Milei por vuelo a Malvinas - Ex-ante",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE0xUU1jZGota3czNDZWa2tqR3Y2NFp1azdGYThCZGxhUE8ySXhFczk0ZGUxZ0Y3bjJITkJXZnp4Y2hjMXBJY2JQemdGM0NQNzJsRkNCUnV1WEhmUVFELVlKLWJhU003Mjh1Y3RtaVNjLXNYZHVxUkpSdy1R?oc=5\" target=\"_blank\">Argentina: Barros desmi",
@@ -19,6 +28,24 @@
       "fecha": "2026-12-01T17:13:31.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Gobierno De la Espriella desminti&#243; relaci&#243;n entre visita del presidente a Tolemaida y ataque en Planadas",
+      "resumen": "El vocero Miller Soto denunci&#243; \"la manipulaci&#243;n cronol&#243;gica\" que busc&#243; crear un nexo entre la visita del jefe de Estado a Tolemaida la ma&#241;ana del 31 de octubre (@Infopresidencia/X) Colombia 32 Seg ...",
+      "link": "https://www.infobae.com/video/colombia/gobierno-de-la-espriella-desmintio-relacion-entre-visita-del-presidente-a-tolemaida-y-ataque-en-planadas/snvfZ8a8/",
+      "medio": "Infobae",
+      "fecha": "2026-12-01T16:00:00.000Z",
+      "imagen": "",
+      "tema": "Tolemaida Planadas presidente"
+    },
+    {
+      "titulo": "Otra vez, Abelardo no ordenó servicio militar obligatorio para estratos 1, 2 y 3 - La Silla Vacía",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdU1KaHhydVJGSUYyUHh0UmxyM0pyYlNib2N5OVVZRnhfQkYwZE9jSFUwSVZzcTF1T3JzdDF0bEVUUER4a1hyYThwc0VRQU5FbTRYZW9NMHd1WlJYWVJSa2o2UVBNaE1YRW45c0liNnpydDNYZFlqV001WkJEN1V0TmV4REtjN2Q2aXQ0SmRIc3ZSQXE1dlJ3bVdsSX",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdU1KaHhydVJGSUYyUHh0UmxyM0pyYlNib2N5OVVZRnhfQkYwZE9jSFUwSVZzcTF1T3JzdDF0bEVUUER4a1hyYThwc0VRQU5FbTRYZW9NMHd1WlJYWVJSa2o2UVBNaE1YRW45c0liNnpydDNYZFlqV001WkJEN1V0TmV4REtjN2Q2aXQ0SmRIc3ZSQXE1dlJ3bVdsSXBndjR5SXRmaHBKZW56SHowRGNMaDRPSEZpMWpSakREd0FlVjdVeHdyLUE0YW1rNWQ1czJW?oc=5",
+      "medio": "La Silla Vacía",
+      "fecha": "2026-12-01T01:52:42.000Z",
+      "imagen": "",
+      "tema": "Detector de mentiras Presidencia Colombia"
     },
     {
       "titulo": "Inversi&#243;n extranjera no ha ca&#237;do 42% con Abelardo ni la BBC lo public&#243;",
@@ -39,12 +66,12 @@
       "tema": "Presidencia desmiente noticia falsa"
     },
     {
-      "titulo": "Miller Soto desmiente a Iv&#225;n Cepeda y le advierte lo que pasar&#237;a si Abelardo de la Espriella convoca a marchas",
-      "resumen": "Miller Soto, vocero del Gobierno, le respondi&#243; a Iv&#225;n Cepeda por una noticia falsa que comparti&#243; a trav&#233;s de su cuenta de X. El senador del Pacto Hist&#243;rico public&#243; un trino hablando de una supuesta ma ...",
-      "link": "https://www.msn.com/es-co/noticias/nacional/miller-soto-desmiente-a-iv%C3%A1n-cepeda-y-le-advierte-lo-que-pasar%C3%ADa-si-abelardo-de-la-espriella-convoca-a-marchas/ar-AA2iyDs2",
-      "medio": "Semana on MSN",
-      "fecha": "2026-11-30T08:04:27.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.IaY66HX9JjomsQy2FHoGpQ&pid=News",
+      "titulo": "Miller Soto desmiente a Iv&#225;n Cepeda y le advierte lo que pasar&#237;a si Abelardo De La Espriella convoca a marchas",
+      "resumen": "Miller Soto, vocero del Gobierno, le respondi&#243; a Iv&#225;n Cepeda por una noticia falsa que comparti&#243; a trav&#233;s de su cuenta de X. El senador del Pacto Hist&#243;rico public&#243; un trino hablando de una supuesta ...",
+      "link": "https://www.semana.com/confidenciales/articulo/miller-soto-desmiente-a-ivan-cepeda-y-le-advierte-lo-que-pasaria-si-abelardo-de-la-espriella-convoca-a-marchas/202627/",
+      "medio": "Semana",
+      "fecha": "2026-11-30T08:10:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.PN7QGVZ9eAueeDujwwgpwg&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -71,7 +98,7 @@
       "link": "https://caracol.com.co/2026/11/29/asi-fue-la-implosion-de-invico-uno-de-los-edificios-mas-emblematicos-de-pereira/",
       "medio": "Caracol Radio",
       "fecha": "2026-11-29T08:56:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.rjv_dvKTfea0FvIT-4CnPw&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.OJpBozrkMUt6Lh3aLixhHA&pid=News",
       "tema": "comisiones reconstrucción Pereira"
     },
     {
@@ -644,10 +671,10 @@
     {
       "titulo": "The New York Times respondi&#243; a De la Espriella tras acusaciones de “noticias falsas” por informe sobre cooperaci&#243;n con EE. UU.",
       "resumen": "The New York Times, uno de los peri&#243;dicos m&#225;s importantes del mundo, respondi&#243; al presidente Abelardo de la Espriella por una publicaci&#243;n del mandatario, en la que los se&#241;al&#243; de publicar “informaci&#243;n ...",
-      "link": "https://www.msn.com/es-co/noticias/other/the-new-york-times-respondi%C3%B3-a-de-la-espriella-tras-acusaciones-de-noticias-falsas-por-informe-sobre-cooperaci%C3%B3n-con-ee-uu/ar-AA2hRzya",
+      "link": "https://www.msn.com/es-co/noticias/otras/the-new-york-times-respondi%C3%B3-a-de-la-espriella-tras-acusaciones-de-noticias-falsas-por-informe-sobre-cooperaci%C3%B3n-con-ee-uu/ar-AA2hRzya",
       "medio": "El Colombiano on MSN",
       "fecha": "2026-11-20T05:01:54.000Z",
-      "imagen": "",
+      "imagen": "http://www.bing.com/th?id=ONUT.OwQ9uzlAEKeOIwXWSuD5_Q&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -694,33 +721,6 @@
       "fecha": "2026-11-19T16:51:48.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Presidente De la Espriella envía mensaje a Pete Hegseth y destaca su respaldo a la seguridad regional - Diario Las Américas",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTGZFajFPYlBwZC1CSkFLal8xYmpvVGp5N2stZXV1Ql82bTM2NW9nTzA1Q1pjRGpualRCaVViYldVVlphNWx6d3N3ZFRubTA0R2tXLUY5Q0RhYU01cUg3YTlQa0ZwVVE5aWdlUTRETFA1NEY2TkJjZEJfTkNKQ0lxUFhVb0ZkZGJxUW9NSHlxSm9lczNzVS1RZ1lTd0",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTGZFajFPYlBwZC1CSkFLal8xYmpvVGp5N2stZXV1Ql82bTM2NW9nTzA1Q1pjRGpualRCaVViYldVVlphNWx6d3N3ZFRubTA0R2tXLUY5Q0RhYU01cUg3YTlQa0ZwVVE5aWdlUTRETFA1NEY2TkJjZEJfTkNKQ0lxUFhVb0ZkZGJxUW9NSHlxSm9lczNzVS1RZ1lTd01rZWgzeEl6T1Q5ai1tSnlrQkhzUUVGUlhjQXNtSGZIa0oydnZFV1FuNGk3NURZdGpudm1BNWstSWk1YmxuUlpQVC1iSktadUlWeEnSAewBQVVfeXFMUGp6SFBEcjZXX3lYQkNXR0RjYjZxM3pWOTBqR0x3N2Z1X2k0eUl2M0V6VzZmZGJXeVhpREtYbkNyT0g2cXFhV0VaakhNMWdjZUZwWTdiLThQZkJMb0tDZXdCRElvUG91aFd1SERtQm9BYWFzLWMwVjdNc2NPXzVWLS1zWTYzUmJVZzJWb3pVRkJKdjBOcF9RZ1ByVlJCTV9qeEtJN0JDMjZSZTJTZzNTTW9odEhoMm9KMVJFT2dycV9TYkFINm04enF6SjJtN1F4VjlmSmRPdlg5ZWg1VE8tZ0dpWmRRa3NaeTc4LW4?oc=5",
-      "medio": "Diario Las Américas",
-      "fecha": "2026-11-19T15:37:00.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Colombia. Con De la Espriella, usted podría ser el siguiente falso positivo - Resumen Latinoamericano -",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRko2RG5hN1ViTmFLREpka2dvSlBpM0hOOGhzUDlOVXhwRWhnb0ItOWtIZ05xQ0VNQy1NT0Rkc25JdlI2dlh2N3VyS1ZmWkV2Yk9taS1vQ2I4Um1uNTB6djFGb0hudlNSUmtBdXhPZW5neVNBQUdVek10bGRDNkhyZzVHMW42Vmw0R3hiQXNDVnQyNE53UEFpRmg2bW",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRko2RG5hN1ViTmFLREpka2dvSlBpM0hOOGhzUDlOVXhwRWhnb0ItOWtIZ05xQ0VNQy1NT0Rkc25JdlI2dlh2N3VyS1ZmWkV2Yk9taS1vQ2I4Um1uNTB6djFGb0hudlNSUmtBdXhPZW5neVNBQUdVek10bGRDNkhyZzVHMW42Vmw0R3hiQXNDVnQyNE53UEFpRmg2bWw1WEVLVkk5VHdVV2w4ZlJnT3lzMGQ0b0VKd3I2d3o5cEpicGJzZw?oc=5",
-      "medio": "Resumen Latinoamericano -",
-      "fecha": "2026-11-19T15:22:56.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Lincolao desmiente citación de Alvarado a La Moneda y responde a críticas del vocero de Gobierno - El Diario Santiago",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUU9PbHRvSkIwYTZOdUpVTG1rOU8yam9hMGNyejNQWTV4ZEhfemZLOHozcEJoQjVYQUk1clRJRTRzLTZxSGtWSXdERS1hRHg1eE9id1g0UlFxRHVJU0pUdUZKMmlqd0tCbGN4OUZmNWdmSGoxeXBPUjZFcXR1NVVRbE5ZNTA4aUNyMUFB?oc=5\" target=\"_blank\"",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUU9PbHRvSkIwYTZOdUpVTG1rOU8yam9hMGNyejNQWTV4ZEhfemZLOHozcEJoQjVYQUk1clRJRTRzLTZxSGtWSXdERS1hRHg1eE9id1g0UlFxRHVJU0pUdUZKMmlqd0tCbGN4OUZmNWdmSGoxeXBPUjZFcXR1NVVRbE5ZNTA4aUNyMUFB?oc=5",
-      "medio": "El Diario Santiago",
-      "fecha": "2026-11-19T13:36:31.000Z",
-      "imagen": "",
-      "tema": "Vocería Presidencia desmiente"
     }
   ]
 }
