@@ -1,7 +1,52 @@
 {
-  "actualizado": "2026-12-03T13:43:04.566Z",
+  "actualizado": "2026-12-04T08:28:57.459Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Desmiente Calimaya detención del presidente municipal Omar Sánchez; García Harfuch corrige información - Plana Mayor",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPSU5acmNZZkx0M3JPUFl5RUtTcm9nUVFMWTdRNUl4dWVGNlByQUxaMDBGTU1FbVhYcFRDa3BlNmJxOEd3Vmc4YmJiTHFnX28tczN2MjFBczdHaGwwZTduRkFjQmUzSk9GSDJETkxCWnVZa01RVWF1NWh3UTNSdFpMQklScXhLVUw3ZHlGNDNmN2R0Q3I5ZUF3Q3FxSl",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSU5acmNZZkx0M3JPUFl5RUtTcm9nUVFMWTdRNUl4dWVGNlByQUxaMDBGTU1FbVhYcFRDa3BlNmJxOEd3Vmc4YmJiTHFnX28tczN2MjFBczdHaGwwZTduRkFjQmUzSk9GSDJETkxCWnVZa01RVWF1NWh3UTNSdFpMQklScXhLVUw3ZHlGNDNmN2R0Q3I5ZUF3Q3FxSlNEM0RsQTdWejF5SC1WUUE4d3ZBNXJoRmpTSGVIcjU2TklOREZVU3l4bkR3?oc=5",
+      "medio": "Plana Mayor",
+      "fecha": "2026-12-03T16:32:45.000Z",
+      "imagen": "",
+      "tema": "Presidencia desmiente noticia falsa"
+    },
+    {
+      "titulo": "Los retos de la reconstrucci&#243;n en Pereira y Dosquebradas",
+      "resumen": "La reconstrucci&#243;n de Pereira y Dosquebradas enfrenta grandes retos tras el terremoto del 10 de agosto. El primer informe trimestral de la Veedur&#237;a Ciudadana a la Reconstrucci&#243;n de Risaralda (VERIS) di ...",
+      "link": "https://www.eldiario.com.co/noticias/colombia/reconstruccion/",
+      "medio": "El Diario",
+      "fecha": "2026-12-03T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.v689ou1x_d9PDeZX_cZtbw&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "Trump dice estar 'muy contento' con Hegseth y asegura que no pretende reemplazarlo - El Nuevo Herald",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUgxNVBzZkFkYmtZOUdoNEhkSjdIbnNOWTRORERxUGZrT3pfMHp5QkZVbEh5a2l1REhKbTF1X05aV1h3a3UzSmYwSmRlV2JXRXB4bHlYcG1qV1BockdfZFJmcVh5Y1dHRTRKZXQxUC0xUTBMRm0yN2ZaZ3RMcktxLdIBgAFBVV95cUxQemFqeWYtMGl1SlBSQVI4NH",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUgxNVBzZkFkYmtZOUdoNEhkSjdIbnNOWTRORERxUGZrT3pfMHp5QkZVbEh5a2l1REhKbTF1X05aV1h3a3UzSmYwSmRlV2JXRXB4bHlYcG1qV1BockdfZFJmcVh5Y1dHRTRKZXQxUC0xUTBMRm0yN2ZaZ3RMcktxLdIBgAFBVV95cUxQemFqeWYtMGl1SlBSQVI4NHlvUEo1M3Y5b1NHRld5ZWNlX0wwU2htR202ZzlaSUZwVWsyZUZ1WGNUMlQ1ejc0cnRDZ0lXMU5kY1NpbklIRnY1QmtEc3ZWVTc0YTEyR3pCbXFJSHRHbFFfb2lWdE96VnlISzZBR0dlbw?oc=5",
+      "medio": "El Nuevo Herald",
+      "fecha": "2026-12-03T15:04:43.000Z",
+      "imagen": "",
+      "tema": "Presidencia desmiente noticia falsa"
+    },
+    {
+      "titulo": "Detector: 76% de los exFarc que firmaron el Acuerdo est&#225;n desmovilizados",
+      "resumen": "Los 10 a&#241;os del Acuerdo con las Farc han generado controversias y desinformaci&#243;n. Estas son algunas respuestas con datos verificados.",
+      "link": "https://www.lasillavacia.com/detector-de-mentiras/detector-77-de-los-exfarc-que-firmaron-el-acuerdo-estan-desmovilizados/",
+      "medio": "La Silla Vac&#237;a",
+      "fecha": "2026-12-03T14:53:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.VKdwj-hd8Pr_1fSqbekcGA&pid=News",
+      "tema": "Detector de mentiras Presidencia Colombia"
+    },
+    {
+      "titulo": "Gerente del Fondo Milagro anuncia que en 10 d&#237;as se reactivar&#225;n las demoliciones en Pereira.",
+      "resumen": "La reactivaci&#243;n de las demoliciones representa uno de los compromisos m&#225;s esperados por las m&#225;s de 60 mil familias damnificadas por el terremoto en Pereira, especialmente por aquellas que contin&#250;an ...",
+      "link": "https://caracol.com.co/2026/12/03/gerente-del-fondo-milagro-anuncia-que-en-10-dias-se-reactivaran-las-demoliciones-en-pereira/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-03T10:09:00.000Z",
+      "imagen": "",
+      "tema": "comisiones reconstrucción Pereira"
+    },
     {
       "titulo": "Fiscalía acusará a Laura Sarabia por polígrafo a Marelbys Meza - La Silla Vacía",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPQV9IMTdCaG1ReEpNTVRtanRZNTBwX2R5ZzhxY21qQTRyWmJDSXlxdFoyVkVXR19TY3BEbUVHVHZQaFNlZThLRi02VkNEMjN4dnZZZEcteG5wWFhNd0laMEZRZmJibGwzSjlKOHJYZk9rc1hoMFBqOW9JZ2VGS1h2cDNRZW9yQXRtc25VTHBfSkhpQmtSdGt0UE1FSH",
@@ -10,6 +55,15 @@
       "fecha": "2026-12-02T21:23:12.000Z",
       "imagen": "",
       "tema": "Detector de mentiras Presidencia Colombia"
+    },
+    {
+      "titulo": "Imagen de Abelardo de la Espriella en un supuesto set de grabación es falsa - Mala Espina",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeFBqU3p0RjJ0UFZ2dG1TRkVSY3kteElMeDdnOFp5UUtqTUdhX19xeldNYU9NZlJJSndIUUNETjJnRGZ6Zl9LY041ejlEcTlLWk44dnpEZWg5QWNnQmktRnNQOXROd2d4UW03anI0STdNQm43VDZUMXJsZlpibFhsMGNGUFZtc0VPeUxYSXFBZkRfUTlQazc3b0NuVm",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeFBqU3p0RjJ0UFZ2dG1TRkVSY3kteElMeDdnOFp5UUtqTUdhX19xeldNYU9NZlJJSndIUUNETjJnRGZ6Zl9LY041ejlEcTlLWk44dnpEZWg5QWNnQmktRnNQOXROd2d4UW03anI0STdNQm43VDZUMXJsZlpibFhsMGNGUFZtc0VPeUxYSXFBZkRfUTlQazc3b0NuVmFrazJQMFZXdloxWTFEVjZzMVU3SF9wMDhsMk9hMkduRG84VnRSZw?oc=5",
+      "medio": "Mala Espina",
+      "fecha": "2026-12-02T08:00:00.000Z",
+      "imagen": "",
+      "tema": "De la Espriella noticias falsas"
     },
     {
       "titulo": "Argentina: Barros desmiente a Milei por vuelo a Malvinas - Ex-ante",
@@ -66,12 +120,12 @@
       "tema": "Presidencia desmiente noticia falsa"
     },
     {
-      "titulo": "Miller Soto desmiente a Iv&#225;n Cepeda y le advierte lo que pasar&#237;a si Abelardo De La Espriella convoca a marchas",
-      "resumen": "Miller Soto, vocero del Gobierno, le respondi&#243; a Iv&#225;n Cepeda por una noticia falsa que comparti&#243; a trav&#233;s de su cuenta de X. El senador del Pacto Hist&#243;rico public&#243; un trino hablando de una supuesta ...",
-      "link": "https://www.semana.com/confidenciales/articulo/miller-soto-desmiente-a-ivan-cepeda-y-le-advierte-lo-que-pasaria-si-abelardo-de-la-espriella-convoca-a-marchas/202627/",
-      "medio": "Semana",
-      "fecha": "2026-11-30T08:10:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.PN7QGVZ9eAueeDujwwgpwg&pid=News",
+      "titulo": "Miller Soto desmiente a Iv&#225;n Cepeda y le advierte lo que pasar&#237;a si Abelardo de la Espriella convoca a marchas",
+      "resumen": "Miller Soto, vocero del Gobierno, le respondi&#243; a Iv&#225;n Cepeda por una noticia falsa que comparti&#243; a trav&#233;s de su cuenta de X. El senador del Pacto Hist&#243;rico public&#243; un trino hablando de una supuesta ma ...",
+      "link": "https://www.msn.com/es-co/noticias/nacional/miller-soto-desmiente-a-iv%C3%A1n-cepeda-y-le-advierte-lo-que-pasar%C3%ADa-si-abelardo-de-la-espriella-convoca-a-marchas/ar-AA2iyDs2",
+      "medio": "Semana on MSN",
+      "fecha": "2026-11-30T08:04:27.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.OMZ-ZhsoIDX0Vxpw4jWlOg&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -494,7 +548,7 @@
       "link": "https://www.semana.com/politica/articulo/de-la-espriella-compartio-video-en-sus-redes-en-medio-de-controversia-por-titulos-falsos-en-pacto-historico-nace-nuevo-refran/202615/",
       "medio": "Semana",
       "fecha": "2026-11-23T09:35:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.sHgzd3-Un71HCkmRi-nbUA&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.xn12IdY3yGd6I8UCTwU7LQ&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -543,15 +597,6 @@
       "tema": "comisiones reconstrucción Pereira"
     },
     {
-      "titulo": "El ayuntamiento de Pinto desmiente el último bulo de Escolar y Sánchez: no han cancelado obras de Lorca - Libertad Digital",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUnZ1LXgycFVvTE9lcnRhVFJOYjJaV3J4ZWxMSXBLejJDV2ZaOE8yZ21rT1gta29rWk5Rb2NOWXpkamU3U2RQVkdoRDMxQzY3TTRfeHUta2hrZjJtN3FBemhPeHMxSUpBYXhLMmN3N05zZDB0blJ0d1BQYzJueWlvcDh2X3hteWJuLU5OczY1WkVyNnlaTHhvNk55UG",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUnZ1LXgycFVvTE9lcnRhVFJOYjJaV3J4ZWxMSXBLejJDV2ZaOE8yZ21rT1gta29rWk5Rb2NOWXpkamU3U2RQVkdoRDMxQzY3TTRfeHUta2hrZjJtN3FBemhPeHMxSUpBYXhLMmN3N05zZDB0blJ0d1BQYzJueWlvcDh2X3hteWJuLU5OczY1WkVyNnlaTHhvNk55UGM2MG51Ym85VlVWU29FVzlsZU9DdTJ2VW01TWNCNjdOdEpURG5YaW0zY2xwb00wZThDQUptNnNhM0xkR2VHbGtDVDNMeW9fa1lvMk4wWS1hVHZvckRFeEs40gH_AUFVX3lxTE9XMUMwaTRwUnV0TkdDMnBZVVNjMkFhTzAyWUFDTVZXNWV5MlRMLXBfLWxGZjR0MVRsQXlzNlpEMVRaUUtxLVhwa19xWXlpMGZzUmk3SzQzWTNwSW5aOFM4MURnY2tzbkxZb2pFT04wSWR6ajZ6TXpPRkRkRVRxZFdiSVlxMTFEWU81Wml3VDdrd2JUR0NYNmZYcE8wOC13cElSdGhUMEhjX0tJTXAxd0lkZVpfcmRDbGhXM0R2X3E5MFBMZzB5NUFwQkVkOE0yel95NzdQY0VEUkkyTmF4cXB2NVAtZEJSVGtrMXUwbjE4MF9WbXNUY2pySzFkMEswWQ?oc=5",
-      "medio": "Libertad Digital",
-      "fecha": "2026-11-22T12:39:34.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
       "titulo": "Senado visitar&#225; Pereira y Dosquebradas para evaluar avances de la reconstrucci&#243;n",
       "resumen": "La comisi&#243;n accidental bicameral de seguimiento a los damnificados por el terremoto del 10 de agosto llegar&#225; a Risaralda el pr&#243;ximo jueves 26 de noviembre.",
       "link": "https://www.eldiario.com.co/noticias/congreso-visitara-pereira-y-dosquebradas-para-evaluar-avances-de-la-reconstruccion/",
@@ -577,6 +622,15 @@
       "fecha": "2026-11-22T08:33:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.hzK_dmZosbjD5tpalEKVsg&pid=News",
       "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "El ayuntamiento de Pinto desmiente el último bulo de Escolar y Sánchez: no han cancelado obras de Lorca - Libertad Digital",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUnZ1LXgycFVvTE9lcnRhVFJOYjJaV3J4ZWxMSXBLejJDV2ZaOE8yZ21rT1gta29rWk5Rb2NOWXpkamU3U2RQVkdoRDMxQzY3TTRfeHUta2hrZjJtN3FBemhPeHMxSUpBYXhLMmN3N05zZDB0blJ0d1BQYzJueWlvcDh2X3hteWJuLU5OczY1WkVyNnlaTHhvNk55UG",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUnZ1LXgycFVvTE9lcnRhVFJOYjJaV3J4ZWxMSXBLejJDV2ZaOE8yZ21rT1gta29rWk5Rb2NOWXpkamU3U2RQVkdoRDMxQzY3TTRfeHUta2hrZjJtN3FBemhPeHMxSUpBYXhLMmN3N05zZDB0blJ0d1BQYzJueWlvcDh2X3hteWJuLU5OczY1WkVyNnlaTHhvNk55UGM2MG51Ym85VlVWU29FVzlsZU9DdTJ2VW01TWNCNjdOdEpURG5YaW0zY2xwb00wZThDQUptNnNhM0xkR2VHbGtDVDNMeW9fa1lvMk4wWS1hVHZvckRFeEs40gH_AUFVX3lxTE9XMUMwaTRwUnV0TkdDMnBZVVNjMkFhTzAyWUFDTVZXNWV5MlRMLXBfLWxGZjR0MVRsQXlzNlpEMVRaUUtxLVhwa19xWXlpMGZzUmk3SzQzWTNwSW5aOFM4MURnY2tzbkxZb2pFT04wSWR6ajZ6TXpPRkRkRVRxZFdiSVlxMTFEWU81Wml3VDdrd2JUR0NYNmZYcE8wOC13cElSdGhUMEhjX0tJTXAxd0lkZVpfcmRDbGhXM0R2X3E5MFBMZzB5NUFwQkVkOE0yel95NzdQY0VEUkkyTmF4cXB2NVAtZEJSVGtrMXUwbjE4MF9WbXNUY2pySzFkMEswWQ?oc=5",
+      "medio": "Libertad Digital",
+      "fecha": "2026-11-22T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Presidencia desmiente noticia falsa"
     },
     {
       "titulo": "Expertos franceses estudian da&#241;os del sismo en Pereira",
@@ -666,60 +720,6 @@
       "medio": "noticias.foxnews",
       "fecha": "2026-11-20T07:17:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.tDbZhJ9W2POkgfOfT9ZZaA&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "The New York Times respondi&#243; a De la Espriella tras acusaciones de “noticias falsas” por informe sobre cooperaci&#243;n con EE. UU.",
-      "resumen": "The New York Times, uno de los peri&#243;dicos m&#225;s importantes del mundo, respondi&#243; al presidente Abelardo de la Espriella por una publicaci&#243;n del mandatario, en la que los se&#241;al&#243; de publicar “informaci&#243;n ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/the-new-york-times-respondi%C3%B3-a-de-la-espriella-tras-acusaciones-de-noticias-falsas-por-informe-sobre-cooperaci%C3%B3n-con-ee-uu/ar-AA2hRzya",
-      "medio": "El Colombiano on MSN",
-      "fecha": "2026-11-20T05:01:54.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.OwQ9uzlAEKeOIwXWSuD5_Q&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "De La Espriella niega rechazo a plan de EE. UU. y buscará aval del Congreso - cablenoticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVW1nUmtVY1p3UjlKNlRNUmFwTnRhLW45V2lpcTNlTVRZak5oV3RPUmVKZG5ndXJ5RDdqWFFCSzlTNEUxM0Z2QzFZU290WXpBMVM3YXJabDhaOXFqUzlrN29xWk80cktXeG1oMGJ5Y01XeDM3LWxtcFpRaThHTDZoWmlmbUVkVkxxV0x2OW9GN1g5aEd5WkZoZUdiOE",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVW1nUmtVY1p3UjlKNlRNUmFwTnRhLW45V2lpcTNlTVRZak5oV3RPUmVKZG5ndXJ5RDdqWFFCSzlTNEUxM0Z2QzFZU290WXpBMVM3YXJabDhaOXFqUzlrN29xWk80cktXeG1oMGJ5Y01XeDM3LWxtcFpRaThHTDZoWmlmbUVkVkxxV0x2OW9GN1g5aEd5WkZoZUdiOEdrVWNkd3VGeDJzOFFWNHRJZzYwTUFxb0w4RllHWUgtdHgxMHNJVE0?oc=5",
-      "medio": "cablenoticias",
-      "fecha": "2026-11-19T18:49:41.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "Presidente De la Espriella niega haber rechazado plan de EE.UU. para realizar operaciones conjuntas en Colombia - Puranoticia.cl",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjZLQ21qSHJWM3RWME9zMlRBOHhfSWNOTnZYdXJ6MEFTMTl6VFd4VFFlbjFuTFFqZ0NIaVY5WFctX3JmY0NCZFVGRFJjTDZpb2RkbnBVVHJJVnIxbzMtU0FiNzJIcVJUTFk4UmludEVxbVlQNGd3NEZkOTZ5bzh3RjBiV01ZWHZfOXBQcWp3Wk1iMktQUGFiQVA2LW",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjZLQ21qSHJWM3RWME9zMlRBOHhfSWNOTnZYdXJ6MEFTMTl6VFd4VFFlbjFuTFFqZ0NIaVY5WFctX3JmY0NCZFVGRFJjTDZpb2RkbnBVVHJJVnIxbzMtU0FiNzJIcVJUTFk4UmludEVxbVlQNGd3NEZkOTZ5bzh3RjBiV01ZWHZfOXBQcWp3Wk1iMktQUGFiQVA2LWNrcGhrUVVfSDNoRi1VdXVS?oc=5",
-      "medio": "Puranoticia.cl",
-      "fecha": "2026-11-19T18:27:00.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "Presidente desmiente versión del NYT sobre operaciones conjuntas con Estados Unidos - Canal 1 En vivo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRFBpTlA0Qm9uZG5ENUE3ZGpjV2YzaUdVenRVQ200c1JXSVhwbzdFSnlTSC1tTGdqRnk0d3E4d1QyYnZ0NXZ4NDlaUTQzRGhnQlZfSkdnalhpaUdXYmRleUZtdUU3ekVTOVBRM1ptQ0FIRElIREUxcW9UcnpUUnprUDltRmhhVDFnMlNERVRGUVNrOFR6TXlSVmpTRE",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRFBpTlA0Qm9uZG5ENUE3ZGpjV2YzaUdVenRVQ200c1JXSVhwbzdFSnlTSC1tTGdqRnk0d3E4d1QyYnZ0NXZ4NDlaUTQzRGhnQlZfSkdnalhpaUdXYmRleUZtdUU3ekVTOVBRM1ptQ0FIRElIREUxcW9UcnpUUnprUDltRmhhVDFnMlNERVRGUVNrOFR6TXlSVmpTREhnUFVzRXpuTXJFSWZmRkJRZXEtc1ZFZE5ScldOeHY2TVhZeTdjZ9IBxwFBVV95cUxQZUNpaU1oVzF5TFhUUTRNeTEwRm80djZPMVhUb0lyRTI0bDBoaTlabkZhejJmbHdpRk9pN2NPUTVxdlBXLUNaT0Z0WHczQS1QZHN4UXd5ckp2TE1hVkhlTUVXLTR0XzV1NU9CV19vRml2WFhiZFdIR2J5RjA3bms4blRpTkRDeHZ4bTZHWUlTeUtLTGRpNktrMWVWdEVNMXA5Mk5MRy1Sbllrd080YjJpSldsVlE1TERHQ2JWdjNNVXo5Vm9WbW5n?oc=5",
-      "medio": "Canal 1 En vivo",
-      "fecha": "2026-11-19T18:26:07.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "De la Espriella niega haber rechazado plan de cooperación militar con EE.UU - El Pais Vallenato",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3RFSUhvM0JuTk5ibWJPR2cxUlpxVjFESWN6b3ZzX1VnSkVIa2dfWE5IdmlGU0tZcThzclpwYlhXX0lzaWRrUTB3SHNyVE1yb0FqUzZYTGNXcnVLX0RuaWtYa1JVeXcxMm4xa29RNy1kTktsek1tUF9KOUtKRlNMQ1R2UHBneURlaFpDRkhFUm5meGRkeENiVnhPMz",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3RFSUhvM0JuTk5ibWJPR2cxUlpxVjFESWN6b3ZzX1VnSkVIa2dfWE5IdmlGU0tZcThzclpwYlhXX0lzaWRrUTB3SHNyVE1yb0FqUzZYTGNXcnVLX0RuaWtYa1JVeXcxMm4xa29RNy1kTktsek1tUF9KOUtKRlNMQ1R2UHBneURlaFpDRkhFUm5meGRkeENiVnhPMzk3eDNoNFdEbEc4UXFRam5s?oc=5",
-      "medio": "El Pais Vallenato",
-      "fecha": "2026-11-19T16:57:10.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "De La Espriella a Hegseth: “Es un verdadero patriota”!! - HSB Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZFdoY082LW8zTEdDbXlpRWxvNGd4WE15UkRiNlpGUEdTZUF1NUFjTGt2OERfQzFmM2ExY0x3ZGx4aExqaXkzY3BsMng3UlRWMjEyb3B4RXFkYjFwMnFtMGRVZW93WmJzdndXX0laUnZ0bldOMGw0NXoyMmR5TTJxbG91dlpKSUdOLVRn?oc=5\" target=\"_blank\"",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZFdoY082LW8zTEdDbXlpRWxvNGd4WE15UkRiNlpGUEdTZUF1NUFjTGt2OERfQzFmM2ExY0x3ZGx4aExqaXkzY3BsMng3UlRWMjEyb3B4RXFkYjFwMnFtMGRVZW93WmJzdndXX0laUnZ0bldOMGw0NXoyMmR5TTJxbG91dlpKSUdOLVRn?oc=5",
-      "medio": "HSB Noticias",
-      "fecha": "2026-11-19T16:51:48.000Z",
-      "imagen": "",
       "tema": "De la Espriella noticias falsas"
     }
   ]
