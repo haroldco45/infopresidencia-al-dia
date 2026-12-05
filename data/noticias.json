@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T17:25:39.104Z",
+  "actualizado": "2026-12-05T23:25:05.454Z",
   "total": 80,
   "noticias": [
     {
@@ -127,15 +127,6 @@
       "fecha": "2026-12-01T17:13:31.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Gobierno De la Espriella desminti&#243; relaci&#243;n entre visita del presidente a Tolemaida y ataque en Planadas",
-      "resumen": "El vocero Miller Soto denunci&#243; \"la manipulaci&#243;n cronol&#243;gica\" que busc&#243; crear un nexo entre la visita del jefe de Estado a Tolemaida la ma&#241;ana del 31 de octubre (@Infopresidencia/X) Colombia 59 Seg ...",
-      "link": "https://www.infobae.com/video/colombia/gobierno-de-la-espriella-desmintio-relacion-entre-visita-del-presidente-a-tolemaida-y-ataque-en-planadas/snvfZ8a8/",
-      "medio": "Infobae",
-      "fecha": "2026-12-01T16:00:00.000Z",
-      "imagen": "",
-      "tema": "Tolemaida Planadas presidente"
     },
     {
       "titulo": "Otra vez, Abelardo no ordenó servicio militar obligatorio para estratos 1, 2 y 3 - La Silla Vacía",
@@ -721,6 +712,15 @@
       "fecha": "2026-11-20T16:00:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
+    },
+    {
+      "titulo": "The New York Times respondió a De la Espriella tras acusaciones de “noticias falsas” por informe sobre cooperación con EE. UU. - El Colombiano",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmcyaG43bFU0Z190UzRCTVZtTE5HRThfRHdfYUNfTDdxRUNSckJHZVBvX2VBRmJsbm1Ud3pDTXBIMHp1dTUyUXdwSndPakw2T05hN3pSTFhtSmhQUE9WMm0wc2RmV2VTUVpqMk43Z3huMGNORDJod0k3RWI0cHQyWUpuUEVwMDZLVlZVazFqUGZjYTBZajJqaDFPU0",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmcyaG43bFU0Z190UzRCTVZtTE5HRThfRHdfYUNfTDdxRUNSckJHZVBvX2VBRmJsbm1Ud3pDTXBIMHp1dTUyUXdwSndPakw2T05hN3pSTFhtSmhQUE9WMm0wc2RmV2VTUVpqMk43Z3huMGNORDJod0k3RWI0cHQyWUpuUEVwMDZLVlZVazFqUGZjYTBZajJqaDFPU0pjbXZDc3drZ292M1hycUFzQ09icg?oc=5",
+      "medio": "El Colombiano",
+      "fecha": "2026-11-20T08:00:00.000Z",
+      "imagen": "",
+      "tema": "De la Espriella noticias falsas"
     }
   ]
 }
