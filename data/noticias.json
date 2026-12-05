@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-05T08:17:07.588Z",
+  "actualizado": "2026-12-05T17:25:39.104Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "En Pereira se reactivar&#225;n obras de demolici&#243;n",
+      "resumen": "La reconstrucci&#243;n de Pereira tras el terremoto del 10 de agosto tiene entre sus tareas pendientes la demolici&#243;n de las estructuras que sufrieron da&#241;os y ...",
+      "link": "https://www.eldiario.com.co/actualidad/en-pereira-se-reactivaran-obras-de-demolicion/",
+      "medio": "El Diario",
+      "fecha": "2026-12-05T03:18:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.xIAmRWwvr4BrTLyZzMtJFA&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
+    },
     {
       "titulo": "La demolición del edificio Invico en Pereira tras el terremoto: memoria colectiva, arte y reconstrucción social - Pulzo",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPWlFIa0R5YlpZMW5fTElaNHVEQk0wQjEtRG5ER0xrWUdBdTlmNGphZTNVRXZSLV9hSm9RNXFFazI0ZmJpdmdGdk5La3o3YzZQNlJ1TlJhQ1BWY2ZSdVlMY0ViQWd4WGlfdzVpSkhKSktqU2I0ZEFDQURjVXlqbEdOTHFERkYtSkdGdm5vS3NnV3ZFQzE1eXFQcldHVk",
@@ -118,6 +127,15 @@
       "fecha": "2026-12-01T17:13:31.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Gobierno De la Espriella desminti&#243; relaci&#243;n entre visita del presidente a Tolemaida y ataque en Planadas",
+      "resumen": "El vocero Miller Soto denunci&#243; \"la manipulaci&#243;n cronol&#243;gica\" que busc&#243; crear un nexo entre la visita del jefe de Estado a Tolemaida la ma&#241;ana del 31 de octubre (@Infopresidencia/X) Colombia 59 Seg ...",
+      "link": "https://www.infobae.com/video/colombia/gobierno-de-la-espriella-desmintio-relacion-entre-visita-del-presidente-a-tolemaida-y-ataque-en-planadas/snvfZ8a8/",
+      "medio": "Infobae",
+      "fecha": "2026-12-01T16:00:00.000Z",
+      "imagen": "",
+      "tema": "Tolemaida Planadas presidente"
     },
     {
       "titulo": "Otra vez, Abelardo no ordenó servicio militar obligatorio para estratos 1, 2 y 3 - La Silla Vacía",
@@ -287,7 +305,7 @@
       "link": "https://colombiacheck.com/chequeos/ni-en-gobierno-de-la-espriella-cayeron-42-las-inversiones-en-colombia-ni-bbc-news-lo-publico",
       "medio": "ColombiaCheck",
       "fecha": "2026-11-27T13:39:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.K9WHAatqHwsNiGeJIhLFdg&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.sdyfmibrnhLZVHhqNJfUMA&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -385,7 +403,7 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXJOYWxqSktrNnpseE9yOFV4SkpOaUREZG93ak9IWnhVeEZwdDV2dkVSX0lJTWJyZ2hhV0lwbFQwT2ZucHN6OEt1ZkpiVDhTcHNpcGQ5VWh2RTExMEVOYjRWV1FZWmpSbXlOc2RlNWVmOWVaWW1OcnptM2dBNTRmeVZNZVNOTUh3OTdRdFM3WldmSjFQQm5NQWlwNV",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXJOYWxqSktrNnpseE9yOFV4SkpOaUREZG93ak9IWnhVeEZwdDV2dkVSX0lJTWJyZ2hhV0lwbFQwT2ZucHN6OEt1ZkpiVDhTcHNpcGQ5VWh2RTExMEVOYjRWV1FZWmpSbXlOc2RlNWVmOWVaWW1OcnptM2dBNTRmeVZNZVNOTUh3OTdRdFM3WldmSjFQQm5NQWlwNVZQNmZGV3pYeTQ2Q1VBVU5UWFh4YjB6djF1WjVDTXdrVzhYWmHSAdQBQVVfeXFMT29rU1BJQmxDOHN0LVdYSUs3c25TNC0tWnhNem82MW1QQ0V5SVlXT0NxU3U2Ri1DWTlUajZ0R3VIekhQQzZDQzI2U0ZyZTVRREJuNmZWelNlUUdmN0dTbFY2czVDd1JxTDNNVnM3TG5uWWNaa0ctOENIdG9mczZJRTJGbnYta1VMeHl1RjNHaUs1eklLMnlHbXJaWDJfMUJLSmhqQkJ3Qk84cDY2SENUbS15Snpnbm9VX0JfZkhxeWpMXy1MdVhPY1hnbGRzbzhnMmQ5YWo?oc=5",
       "medio": "Caracol Radio",
-      "fecha": "2026-11-26T12:12:51.000Z",
+      "fecha": "2026-11-26T08:00:00.000Z",
       "imagen": "",
       "tema": "comisiones reconstrucción Pereira"
     },
@@ -703,24 +721,6 @@
       "fecha": "2026-11-20T16:00:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
-    },
-    {
-      "titulo": "Colombian News – Nuevo esc&#225;ndalo: los t&#237;tulos falsos de Ver&#243;nica Estrada Holgu&#237;n",
-      "resumen": "20 novembre 2026 | COLOMBIAN NEWS De la Espriella pide a Estados Unidos investigar al gobierno Petro La Comisi&#243;n de Disciplina Judicial abre investigaci&#243;n a juez que pidi&#243; indagar al presidente ...",
-      "link": "https://lalinternaazul2.wordpress.com/2026/11/21/colombian-news-nuevo-escandalo-los-titulos-falsos-de-veronica-estrada-holguin/",
-      "medio": "lalinternaazul2.wordpress",
-      "fecha": "2026-11-20T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.b9HPhgoQQsV7VMOzVcIhuw&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "The New York Times respondió a De la Espriella tras acusaciones de “noticias falsas” por informe sobre cooperación con EE. UU. - El Colombiano",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmcyaG43bFU0Z190UzRCTVZtTE5HRThfRHdfYUNfTDdxRUNSckJHZVBvX2VBRmJsbm1Ud3pDTXBIMHp1dTUyUXdwSndPakw2T05hN3pSTFhtSmhQUE9WMm0wc2RmV2VTUVpqMk43Z3huMGNORDJod0k3RWI0cHQyWUpuUEVwMDZLVlZVazFqUGZjYTBZajJqaDFPU0",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmcyaG43bFU0Z190UzRCTVZtTE5HRThfRHdfYUNfTDdxRUNSckJHZVBvX2VBRmJsbm1Ud3pDTXBIMHp1dTUyUXdwSndPakw2T05hN3pSTFhtSmhQUE9WMm0wc2RmV2VTUVpqMk43Z3huMGNORDJod0k3RWI0cHQyWUpuUEVwMDZLVlZVazFqUGZjYTBZajJqaDFPU0pjbXZDc3drZ292M1hycUFzQ09icg?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-20T08:00:00.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
     }
   ]
 }
