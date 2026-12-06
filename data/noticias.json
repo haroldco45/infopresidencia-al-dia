@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-06T13:50:58.670Z",
+  "actualizado": "2026-12-06T21:41:26.722Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "De la Espriella pide c&#225;rcel para Juliana Guerrero tras su aparici&#243;n en los premios Caf&#233; y Pol&#237;tica",
+      "resumen": "El presidente cuestion&#243; la presencia de la joven en un evento p&#250;blico y la compar&#243; con Emilio Tapia.",
+      "link": "https://www.msn.com/es-co/noticias/other/de-la-espriella-pide-c%C3%A1rcel-para-juliana-guerrero-tras-su-aparici%C3%B3n-en-los-premios-caf%C3%A9-y-pol%C3%ADtica/ar-AA2iYJjK",
+      "medio": "Portafolio on MSN",
+      "fecha": "2026-12-06T08:35:17.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.WqOzVtO_9Lcj2GR1z-xU_g&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
     {
       "titulo": "En Pereira se reactivar&#225;n obras de demolici&#243;n",
       "resumen": "La reconstrucci&#243;n de Pereira tras el terremoto del 10 de agosto tiene entre sus tareas pendientes la demolici&#243;n de las estructuras que sufrieron da&#241;os y ...",
@@ -712,15 +721,6 @@
       "fecha": "2026-11-20T16:00:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
-    },
-    {
-      "titulo": "The New York Times respondió a De la Espriella tras acusaciones de “noticias falsas” por informe sobre cooperación con EE. UU. - El Colombiano",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmcyaG43bFU0Z190UzRCTVZtTE5HRThfRHdfYUNfTDdxRUNSckJHZVBvX2VBRmJsbm1Ud3pDTXBIMHp1dTUyUXdwSndPakw2T05hN3pSTFhtSmhQUE9WMm0wc2RmV2VTUVpqMk43Z3huMGNORDJod0k3RWI0cHQyWUpuUEVwMDZLVlZVazFqUGZjYTBZajJqaDFPU0",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmcyaG43bFU0Z190UzRCTVZtTE5HRThfRHdfYUNfTDdxRUNSckJHZVBvX2VBRmJsbm1Ud3pDTXBIMHp1dTUyUXdwSndPakw2T05hN3pSTFhtSmhQUE9WMm0wc2RmV2VTUVpqMk43Z3huMGNORDJod0k3RWI0cHQyWUpuUEVwMDZLVlZVazFqUGZjYTBZajJqaDFPU0pjbXZDc3drZ292M1hycUFzQ09icg?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-20T08:00:00.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
     }
   ]
 }
