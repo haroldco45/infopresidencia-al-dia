@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T14:02:07.752Z",
+  "actualizado": "2026-12-08T03:43:33.251Z",
   "total": 80,
   "noticias": [
     {
@@ -27,6 +27,15 @@
       "medio": "Asuntos Legales on MSN",
       "fecha": "2026-12-06T07:28:13.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.cGz3S9dzZafJ5qfblUlqbA&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "“Es la nueva Emilio Tapia”: De la Espriella pide c&#225;rcel para Juliana Guerrero tras pol&#233;mica aparici&#243;n en evento social",
+      "resumen": "El presidente Abelardo de la Espriella reaccion&#243; pocas horas despu&#233;s de la pol&#233;mica que desat&#243; la aparici&#243;n de Juliana Guerrero en los premios ‘Caf&#233; y Pol&#237;tica’, realizados en Valledupar. El mandatari ...",
+      "link": "https://es-us.noticias.yahoo.com/emilio-tapia-espriella-pide-c%C3%A1rcel-134846602.html",
+      "medio": "Yahoo Noticias en Espa&#241;ol",
+      "fecha": "2026-12-06T05:48:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.tK09Fngs95H9ASDa-CMFlA&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -629,7 +638,7 @@
       "link": "https://www.semana.com/politica/articulo/de-la-espriella-compartio-video-en-sus-redes-en-medio-de-controversia-por-titulos-falsos-en-pacto-historico-nace-nuevo-refran/202615/",
       "medio": "Semana",
       "fecha": "2026-11-23T09:35:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.xn12IdY3yGd6I8UCTwU7LQ&pid=News",
+      "imagen": "",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -712,15 +721,6 @@
       "fecha": "2026-11-22T08:00:00.000Z",
       "imagen": "",
       "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "Expertos franceses estudian da&#241;os del sismo en Pereira",
-      "resumen": "La misi&#243;n francesa analiza los da&#241;os del terremoto del 10 de agosto y busca aportar recomendaciones t&#233;cnicas para la reconstrucci&#243;n de Pereira.",
-      "link": "https://elnortehoy.com/noticias/expertos-franceses-estudian-danos-del-sismo-en-pereira",
-      "medio": "elnortehoy",
-      "fecha": "2026-11-22T06:35:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.PHvXDhhZ7cC1H9tAmyaC6Q&pid=News",
-      "tema": "comisiones reconstrucción Pereira"
     }
   ]
 }
