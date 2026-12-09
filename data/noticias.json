@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T01:25:03.192Z",
+  "actualizado": "2026-12-09T13:25:40.101Z",
   "total": 80,
   "noticias": [
     {
@@ -174,15 +174,6 @@
       "tema": "De la Espriella noticias falsas"
     },
     {
-      "titulo": "Otra vez, Abelardo no ordenó servicio militar obligatorio para estratos 1, 2 y 3 - La Silla Vacía",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdU1KaHhydVJGSUYyUHh0UmxyM0pyYlNib2N5OVVZRnhfQkYwZE9jSFUwSVZzcTF1T3JzdDF0bEVUUER4a1hyYThwc0VRQU5FbTRYZW9NMHd1WlJYWVJSa2o2UVBNaE1YRW45c0liNnpydDNYZFlqV001WkJEN1V0TmV4REtjN2Q2aXQ0SmRIc3ZSQXE1dlJ3bVdsSX",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdU1KaHhydVJGSUYyUHh0UmxyM0pyYlNib2N5OVVZRnhfQkYwZE9jSFUwSVZzcTF1T3JzdDF0bEVUUER4a1hyYThwc0VRQU5FbTRYZW9NMHd1WlJYWVJSa2o2UVBNaE1YRW45c0liNnpydDNYZFlqV001WkJEN1V0TmV4REtjN2Q2aXQ0SmRIc3ZSQXE1dlJ3bVdsSXBndjR5SXRmaHBKZW56SHowRGNMaDRPSEZpMWpSakREd0FlVjdVeHdyLUE0YW1rNWQ1czJW?oc=5",
-      "medio": "La Silla Vacía",
-      "fecha": "2026-12-01T01:52:42.000Z",
-      "imagen": "",
-      "tema": "Detector de mentiras Presidencia Colombia"
-    },
-    {
       "titulo": "Inversi&#243;n extranjera no ha ca&#237;do 42% con Abelardo ni la BBC lo public&#243;",
       "resumen": "La BBC no ha publicado una noticia semejante y la inversi&#243;n extranjera no ha ca&#237;do 42% en los &#250;ltimos tres meses.",
       "link": "https://www.lasillavacia.com/detector-de-mentiras/falso/inversion-extranjera-no-ha-caido-42-con-abelardo-ni-la-bbc-lo-publico/",
@@ -217,6 +208,15 @@
       "fecha": "2026-11-30T08:04:27.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.OMZ-ZhsoIDX0Vxpw4jWlOg&pid=News",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Otra vez, Abelardo no ordenó servicio militar obligatorio para estratos 1, 2 y 3 - La Silla Vacía",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdU1KaHhydVJGSUYyUHh0UmxyM0pyYlNib2N5OVVZRnhfQkYwZE9jSFUwSVZzcTF1T3JzdDF0bEVUUER4a1hyYThwc0VRQU5FbTRYZW9NMHd1WlJYWVJSa2o2UVBNaE1YRW45c0liNnpydDNYZFlqV001WkJEN1V0TmV4REtjN2Q2aXQ0SmRIc3ZSQXE1dlJ3bVdsSX",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdU1KaHhydVJGSUYyUHh0UmxyM0pyYlNib2N5OVVZRnhfQkYwZE9jSFUwSVZzcTF1T3JzdDF0bEVUUER4a1hyYThwc0VRQU5FbTRYZW9NMHd1WlJYWVJSa2o2UVBNaE1YRW45c0liNnpydDNYZFlqV001WkJEN1V0TmV4REtjN2Q2aXQ0SmRIc3ZSQXE1dlJ3bVdsSXBndjR5SXRmaHBKZW56SHowRGNMaDRPSEZpMWpSakREd0FlVjdVeHdyLUE0YW1rNWQ1czJW?oc=5",
+      "medio": "La Silla Vacía",
+      "fecha": "2026-11-30T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Detector de mentiras Presidencia Colombia"
     },
     {
       "titulo": "De la Espriella juega nueva carta para destrabar Ley de ajuste fiscal: pone pecho ante congresistas",
