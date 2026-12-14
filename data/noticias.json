@@ -1,14 +1,23 @@
 {
-  "actualizado": "2026-12-14T00:04:37.366Z",
+  "actualizado": "2026-12-14T14:45:28.781Z",
   "total": 80,
   "noticias": [
     {
-      "titulo": "Estafa con falsos empleos: suplantan a De la Espriella, Uribe y presidente del Senado - Vanguardia",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQclltYm05bENEdmhWenNRdGQtWUN0V3dzQ0kwVTNzUUt4ZWVvNGVSMGgzSWtpZnBNZ0hBQ2haelBGdVo4R3pYRUNSVTJOcFhZaFVBZ2xHZldQYmIxUmE4WHRYR3JNNWVGS252OVExblFCdVZrUXUtaTUtQW1pd1RKNDR5UUdieHkxZ3RBTnJrdThDdDBLQWhKUG9KaH",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQclltYm05bENEdmhWenNRdGQtWUN0V3dzQ0kwVTNzUUt4ZWVvNGVSMGgzSWtpZnBNZ0hBQ2haelBGdVo4R3pYRUNSVTJOcFhZaFVBZ2xHZldQYmIxUmE4WHRYR3JNNWVGS252OVExblFCdVZrUXUtaTUtQW1pd1RKNDR5UUdieHkxZ3RBTnJrdThDdDBLQWhKUG9KaHk0eXVVSjRKMjZodHgyOGFKOWxFbUVtODBXU3FqWFlMdGFvbkp1MTZGa21jbDRBRQ?oc=5",
-      "medio": "Vanguardia",
-      "fecha": "2026-12-12T22:38:00.000Z",
+      "titulo": "Los grupos armados casi duplicaron sus integrantes desde diciembre de 2022, seg&#250;n el diagn&#243;stico oficial",
+      "resumen": "El consejero Ricardo Arias Mac&#237;as report&#243; que las estructuras pasaron de cerca de 15.000 personas a casi 30.000 en julio de 2026, impulsadas por ingresos ilegales m&#225;s que por motivaciones pol&#237;ticas o ...",
+      "link": "https://www.infobae.com/video/colombia/los-grupos-armados-casi-duplicaron-sus-integrantes-desde-diciembre-de-2022-segun-el-diagnostico-oficial/YvXoUE7U/",
+      "medio": "Infobae",
+      "fecha": "2026-12-13T16:59:00.000Z",
       "imagen": "",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Cronolog&#237;a de c&#243;mo escal&#243; el choque entre el presidente Abelardo De La Espriella y el abogado Jhonny Mercado",
+      "resumen": "As&#237; se gest&#243; el choque p&#250;blico entre el mandatario y el penalista nacido en la capital del Atl&#225;ntico.",
+      "link": "https://www.msn.com/es-co/noticias/otras/cronolog%C3%ADa-de-c%C3%B3mo-escal%C3%B3-el-choque-entre-el-presidente-abelardo-de-la-espriella-y-el-abogado-jhonny-mercado/ar-AA2jtCd3",
+      "medio": "El Tiempo on MSN",
+      "fecha": "2026-12-13T15:37:56.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.FzqZbimUfmI9hiZxzBCI_g&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -18,6 +27,15 @@
       "medio": "Minuto60",
       "fecha": "2026-12-12T19:34:37.000Z",
       "imagen": "",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Estafa con falsos empleos: suplantan a De la Espriella, Uribe y presidente del Senado",
+      "resumen": "Honorio Henr&#237;quez denunci&#243; que desconocidos imitan su voz y utilizan nombres de figuras pol&#237;ticas para ofrecer falsos empleos y contratos estatales.",
+      "link": "https://www.vanguardia.com/colombia/2026/12/12/estafa-con-falsos-empleos-suplantan-a-de-la-espriella-uribe-y-presidente-del-senado/",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-12T14:38:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.DDZyn0u0KOYynP5C7xa7ow&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -86,10 +104,10 @@
     {
       "titulo": "Gobernador de Nari&#241;o responde a De la Espriella tras choque durante reuni&#243;n en Pasto",
       "resumen": "Luis Alfonso Escobar denunci&#243; actos \"intimidatorios\" durante encuentro oficial con el presidente Abelardo de la Espriella.",
-      "link": "https://www.msn.com/es-co/noticias/other/gobernador-de-nari%C3%B1o-responde-a-de-la-espriella-tras-choque-durante-reuni%C3%B3n-en-pasto/ar-AA2jh1s2",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-10T04:03:35.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.eGlON5hSQZu1mS938Wj4Fw&pid=News",
+      "link": "https://www.elespectador.com/politica/gobernador-de-narino-luis-alfonso-escobar-respondio-al-presidente-abelardo-de-la-espriella-tras-choque-en-reunion-en-pasto-narino/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-10T04:02:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.j4Ly8X76hY3FCa3mRNFjEA&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -377,7 +395,7 @@
       "link": "https://caracol.com.co/2026/11/29/asi-fue-la-implosion-de-invico-uno-de-los-edificios-mas-emblematicos-de-pereira/",
       "medio": "Caracol Radio",
       "fecha": "2026-11-29T08:56:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.OJpBozrkMUt6Lh3aLixhHA&pid=News",
+      "imagen": "",
       "tema": "comisiones reconstrucción Pereira"
     },
     {
@@ -453,15 +471,6 @@
       "tema": "infopresidencia"
     },
     {
-      "titulo": "Damnificados y alcaldes urgen ejecutar los recursos para la reconstrucción en Pereira y Risaralda - CiudadRegion",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQak52WnVKTjVqaldXSU80R191OVV1TlQzVUNpeGVaRDBXQ0VEdFJmOURPRmh2enBTNS1YUllCYVVMOUEweS05UkdfcjBLcXAyN2NnSFVCWEFSdkFOa25KWXh4dmhjZkRPY0loQ2djUmpTUWxLd3BlOU95aTBlekdJTVdsMExEeTVpdVpRaDFycS1BcXNtRlM1Y0lmQ0",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQak52WnVKTjVqaldXSU80R191OVV1TlQzVUNpeGVaRDBXQ0VEdFJmOURPRmh2enBTNS1YUllCYVVMOUEweS05UkdfcjBLcXAyN2NnSFVCWEFSdkFOa25KWXh4dmhjZkRPY0loQ2djUmpTUWxLd3BlOU95aTBlekdJTVdsMExEeTVpdVpRaDFycS1BcXNtRlM1Y0lmQ0FTazlMNGUzcTFJVU1pdw?oc=5",
-      "medio": "CiudadRegion",
-      "fecha": "2026-11-27T16:54:44.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
       "titulo": "Mindefensa defiende a De la Espriella tras cr&#237;ticas de Santos por caminar entre cad&#225;veres",
       "resumen": "El expresidente Santos habl&#243; de la posibilidad de que el gobierno estuviera promoviendo los llamados falsos positivos.",
       "link": "https://www.msn.com/es-co/noticias/other/mindefensa-defiende-a-de-la-espriella-tras-cr%C3%ADticas-de-santos-por-caminar-entre-cad%C3%A1veres/ar-AA2ioAAm",
@@ -496,6 +505,15 @@
       "fecha": "2026-11-27T10:30:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.hT5ij5j4UWmAEKXj07Wfbw&pid=News",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Damnificados y alcaldes urgen ejecutar los recursos para la reconstrucción en Pereira y Risaralda - CiudadRegion",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQak52WnVKTjVqaldXSU80R191OVV1TlQzVUNpeGVaRDBXQ0VEdFJmOURPRmh2enBTNS1YUllCYVVMOUEweS05UkdfcjBLcXAyN2NnSFVCWEFSdkFOa25KWXh4dmhjZkRPY0loQ2djUmpTUWxLd3BlOU95aTBlekdJTVdsMExEeTVpdVpRaDFycS1BcXNtRlM1Y0lmQ0",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQak52WnVKTjVqaldXSU80R191OVV1TlQzVUNpeGVaRDBXQ0VEdFJmOURPRmh2enBTNS1YUllCYVVMOUEweS05UkdfcjBLcXAyN2NnSFVCWEFSdkFOa25KWXh4dmhjZkRPY0loQ2djUmpTUWxLd3BlOU95aTBlekdJTVdsMExEeTVpdVpRaDFycS1BcXNtRlM1Y0lmQ0FTazlMNGUzcTFJVU1pdw?oc=5",
+      "medio": "CiudadRegion",
+      "fecha": "2026-11-27T08:00:00.000Z",
+      "imagen": "",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "Video no muestra multitud en protesta contra Abelardo de la Espriella, es el público durante discurso del expresidente Petro - Mala Espina",
@@ -552,19 +570,19 @@
       "tema": "Presidencia desmiente noticia falsa"
     },
     {
-      "titulo": "Reconstrucción tras terremoto costaría $58 billones: Congreso debatirá las ayudas en las regiones - hoy diario del magdalena",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWmdqVzJzNTVKUzFXRzRnSzl3czJZTU14UThzOXFaeGJKekMyc3RFUG9NcnpHQ2ZmalRzQzZ0cHhIWUtOUU9PN2tuSnEzRTVNWWQ5VC1iejJKaUR3YVptaGg3cGtMbW5BeGg2TjAxc1VOT3ltUTAybEJ2NUlxWkFxcVgydVdoTF80YUJudERydy1XNmhQbUdIR0pNWl",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWmdqVzJzNTVKUzFXRzRnSzl3czJZTU14UThzOXFaeGJKekMyc3RFUG9NcnpHQ2ZmalRzQzZ0cHhIWUtOUU9PN2tuSnEzRTVNWWQ5VC1iejJKaUR3YVptaGg3cGtMbW5BeGg2TjAxc1VOT3ltUTAybEJ2NUlxWkFxcVgydVdoTF80YUJudERydy1XNmhQbUdIR0pNWlpBVDdIRl9xOHIzc2I2WjhINUJldGpOU1JIU0R3QWx0UkVPOXBNa21YLVZjejlKSnVXXzU1ZWNEVWliRXVOYTI4dGlwQUsybw?oc=5",
-      "medio": "hoy diario del magdalena",
-      "fecha": "2026-11-26T14:13:00.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
       "titulo": "Comisión del Congreso llega a Risaralda para evaluar la reconstrucción tras el terremoto - Caracol Radio",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXJOYWxqSktrNnpseE9yOFV4SkpOaUREZG93ak9IWnhVeEZwdDV2dkVSX0lJTWJyZ2hhV0lwbFQwT2ZucHN6OEt1ZkpiVDhTcHNpcGQ5VWh2RTExMEVOYjRWV1FZWmpSbXlOc2RlNWVmOWVaWW1OcnptM2dBNTRmeVZNZVNOTUh3OTdRdFM3WldmSjFQQm5NQWlwNV",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXJOYWxqSktrNnpseE9yOFV4SkpOaUREZG93ak9IWnhVeEZwdDV2dkVSX0lJTWJyZ2hhV0lwbFQwT2ZucHN6OEt1ZkpiVDhTcHNpcGQ5VWh2RTExMEVOYjRWV1FZWmpSbXlOc2RlNWVmOWVaWW1OcnptM2dBNTRmeVZNZVNOTUh3OTdRdFM3WldmSjFQQm5NQWlwNVZQNmZGV3pYeTQ2Q1VBVU5UWFh4YjB6djF1WjVDTXdrVzhYWmHSAdQBQVVfeXFMT29rU1BJQmxDOHN0LVdYSUs3c25TNC0tWnhNem82MW1QQ0V5SVlXT0NxU3U2Ri1DWTlUajZ0R3VIekhQQzZDQzI2U0ZyZTVRREJuNmZWelNlUUdmN0dTbFY2czVDd1JxTDNNVnM3TG5uWWNaa0ctOENIdG9mczZJRTJGbnYta1VMeHl1RjNHaUs1eklLMnlHbXJaWDJfMUJLSmhqQkJ3Qk84cDY2SENUbS15Snpnbm9VX0JfZkhxeWpMXy1MdVhPY1hnbGRzbzhnMmQ5YWo?oc=5",
       "medio": "Caracol Radio",
+      "fecha": "2026-11-26T08:00:00.000Z",
+      "imagen": "",
+      "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "Reconstrucción tras terremoto costaría $58 billones: Congreso debatirá las ayudas en las regiones - hoy diario del magdalena",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLUZMWEwydFVId1h5VTl1YmFuNzhtZklicXdBUUFOZzM5emlLSW52V01HU3pkaU1MZVZvSG5Jc0REbklONWpSeTRheGRHZjBLTEJVUi1EVHR0NmUza0FfQmh1RzFoR3hmZkM1aUdvY1hGQ0VzNm9wZ0d0c2RRZ3RwdkFOOXZ4eFI5NEtmR1lMY3JEWHBOOGEyT0ZsUF",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLUZMWEwydFVId1h5VTl1YmFuNzhtZklicXdBUUFOZzM5emlLSW52V01HU3pkaU1MZVZvSG5Jc0REbklONWpSeTRheGRHZjBLTEJVUi1EVHR0NmUza0FfQmh1RzFoR3hmZkM1aUdvY1hGQ0VzNm9wZ0d0c2RRZ3RwdkFOOXZ4eFI5NEtmR1lMY3JEWHBOOGEyT0ZsUFQyRmdFa19QdTF4VlV2OGJWZnhwYjdrSGNmRy1Fdk0yVEtOSDdfVjZ4ZXVkaEhGWkVlb3JFVDRxTTdGMTh0M0ktSEZPX0N3aVE?oc=5",
+      "medio": "hoy diario del magdalena",
       "fecha": "2026-11-26T08:00:00.000Z",
       "imagen": "",
       "tema": "comisiones reconstrucción Pereira"
@@ -702,24 +720,6 @@
       "medio": "Blu Radio",
       "fecha": "2026-11-24T01:58:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.YSM1jPszk5EUxAJfo-s1eA&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "De la Espriella critica el Acuerdo de Paz y la ONU lo defiende",
-      "resumen": "De la Espriella cuestiona el coste y los resultados del Acuerdo de Paz; Naciones Unidas destaca su vigencia y su valor para Colombia.",
-      "link": "https://americaeconomica.com/noticia/colombia/de-la-espriella-critica-el-acuerdo-de-paz-y-la-onu-lo-defiende.html",
-      "medio": "America Economica",
-      "fecha": "2026-11-24T01:17:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ByV4mTBEPNbMGzPsAONrCg&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "El presidente Abelardo de la Espriella calific&#243; de \"falsa paz\" el acuerdo firmado en 2016 y asegur&#243; que su implementaci&#243;n ha recibido $178,59 billones.",
-      "resumen": "El presidente Abelardo de la Espriella calific&#243; de \"falsa paz\" el acuerdo firmado en 2016 y asegur&#243; que su implementaci&#243;n ha recibido $178,59 billones.",
-      "link": "https://www.colombia.com/actualidad/politica/de-la-espriella-a-diez-anos-del-acuerdo-de-paz-falsa-paz-613940",
-      "medio": "Colombia.com",
-      "fecha": "2026-11-24T00:49:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.f5Sx7Z4x9c-HvijSdh4tjw&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
