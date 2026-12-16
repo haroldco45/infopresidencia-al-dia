@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T05:45:14.086Z",
+  "actualizado": "2026-12-16T16:54:51.615Z",
   "total": 80,
   "noticias": [
     {
@@ -10,6 +10,15 @@
       "fecha": "2026-12-15T23:09:00.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Se consuma la infamia. El nuevo presidente de Colombia rompe relaciones con Cuba - Tribuna de La Habana",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWxTXzhjRTg3U0dwR1pzcHBaaU9sME5ybG9qdElxYm5aU2wyd21xY1lwZUJMRHpDbF9XRTY5emhVZ3BMcXVBSkZxd19pR3c3MHA5Zy03b2NPNGdIbUNsdnBIQ2JUcXBjMGYtVmM1aFFoYnBzZHRhczYtWFJTeTl4SnEyUmY2MmFaNmtYYTRwcGgzazZwMUdmR19QaH",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWxTXzhjRTg3U0dwR1pzcHBaaU9sME5ybG9qdElxYm5aU2wyd21xY1lwZUJMRHpDbF9XRTY5emhVZ3BMcXVBSkZxd19pR3c3MHA5Zy03b2NPNGdIbUNsdnBIQ2JUcXBjMGYtVmM1aFFoYnBzZHRhczYtWFJTeTl4SnEyUmY2MmFaNmtYYTRwcGgzazZwMUdmR19QaHFYY0xxczdXdXR3?oc=5",
+      "medio": "Tribuna de La Habana",
+      "fecha": "2026-12-15T19:05:39.000Z",
+      "imagen": "",
+      "tema": "Presidencia rechaza calumnia"
     },
     {
       "titulo": "\"Ha menoscabado la confianza\": Gobierno de la Espriella sobre embajador chino Jingyang",
@@ -709,15 +718,6 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQSWdfbTllT09yWHVWMHJrVGdaN1Z0Z2xIT0l2SmNVTFZUSERHdDEya1d4dnNVdWVZMV9HTm9kYVJuRmhJTzh3TVZvVG1uYUxRaGhjS3pDNTZrNWRDSTNyenJrQ1UwaE05WkxYbzN5N0pIMmZHUDU3eEZxd1BEbXZLNkVucTdFUi1tRzV2Z2hkZkFxazVrYlpyVHZDUW",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSWdfbTllT09yWHVWMHJrVGdaN1Z0Z2xIT0l2SmNVTFZUSERHdDEya1d4dnNVdWVZMV9HTm9kYVJuRmhJTzh3TVZvVG1uYUxRaGhjS3pDNTZrNWRDSTNyenJrQ1UwaE05WkxYbzN5N0pIMmZHUDU3eEZxd1BEbXZLNkVucTdFUi1tRzV2Z2hkZkFxazVrYlpyVHZDUW5Feng5RUNydkNQMFVqa0pkOUJ3bnNoQjRGaUppRzZYZXFiQ3VqZU4xMUI40gHbAUFVX3lxTE1IV3NIbTlxaGJkSmtWQXd5QlRvS205b2JUcnBROG8yUERmTFVrNXBBbHlIeTNjbnVDX3pDbUZNSkJXblVvdHNHOWw2dHZDTzRnT3U2TlA3ZC1yM3hzc0lsR3JxNGFXaWFaVXVQbkVEWG81ckpWNWdSanV3NmZGUzMtMUMtdHd1RWwxaUhLYWFueUxKWHViS2J2QUlNUmhJUF9JQUZicGRjakdqU05kbVR4Z2dmZTlPTm1aeTgybFM0c1dKMW1xMDJ2MmpzR1EyMEUwQXRobTNFUDJMWQ?oc=5",
       "medio": "Caracol Radio",
-      "fecha": "2026-11-26T08:00:00.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Reconstrucción tras terremoto costaría $58 billones: Congreso debatirá las ayudas en las regiones - hoy diario del magdalena",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLUZMWEwydFVId1h5VTl1YmFuNzhtZklicXdBUUFOZzM5emlLSW52V01HU3pkaU1MZVZvSG5Jc0REbklONWpSeTRheGRHZjBLTEJVUi1EVHR0NmUza0FfQmh1RzFoR3hmZkM1aUdvY1hGQ0VzNm9wZ0d0c2RRZ3RwdkFOOXZ4eFI5NEtmR1lMY3JEWHBOOGEyT0ZsUF",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLUZMWEwydFVId1h5VTl1YmFuNzhtZklicXdBUUFOZzM5emlLSW52V01HU3pkaU1MZVZvSG5Jc0REbklONWpSeTRheGRHZjBLTEJVUi1EVHR0NmUza0FfQmh1RzFoR3hmZkM1aUdvY1hGQ0VzNm9wZ0d0c2RRZ3RwdkFOOXZ4eFI5NEtmR1lMY3JEWHBOOGEyT0ZsUFQyRmdFa19QdTF4VlV2OGJWZnhwYjdrSGNmRy1Fdk0yVEtOSDdfVjZ4ZXVkaEhGWkVlb3JFVDRxTTdGMTh0M0ktSEZPX0N3aVE?oc=5",
-      "medio": "hoy diario del magdalena",
       "fecha": "2026-11-26T08:00:00.000Z",
       "imagen": "",
       "tema": "comisiones reconstrucción Pereira"
