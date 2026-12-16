@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-16T16:54:51.615Z",
+  "actualizado": "2026-12-16T23:22:05.443Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Dijin, de la Polic&#237;a Nacional, captur&#243; al alcalde de Sincelejo, Yahir Fernando Acu&#241;a Cardales",
+      "resumen": "La movida se dio en las inmediaciones en un hotel de la calle 20 de la ciudad, justo frente a la sede de la Unidad de Reacci&#243;n Inmediata, URI ...",
+      "link": "https://www.msn.com/es-co/noticias/other/dijin-de-la-polic%C3%ADa-nacional-captur%C3%B3-al-alcalde-de-sincelejo-yahir-fernando-acu%C3%B1a-cardales/ar-AA2jIAE7",
+      "medio": "Asuntos Legales on MSN",
+      "fecha": "2026-12-16T13:54:55.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.AGZIDTDwWAObOpUoGAmTvQ&pid=News",
+      "tema": "infopresidencia"
+    },
     {
       "titulo": "Embajada de China contradijo a Petro y desmintió su versión sobre una supuesta falta de diálogo con el Gobierno De la Espriella: “Falsas afirmaciones” - Infobae",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAJBVV95cUxNNmRGQWNoaGhYdld4TzAzdTBGV3U1VGpPaG42T2VOUjZSVlpjc2hMcUNuN1hqWTJDUWJlZW9IZXBxa3VHaWttQnhjVUpqUjJWNExHck01cE85UXdET3l2aVVpcDFkckZyZHFSeDU3QlZrVk9wZS0wVTZBNUVvY3hjQWdOdFNXOF9ZMXkyaUxJN0l2aHpxSHNabm9oLW",
@@ -37,6 +46,15 @@
       "fecha": "2026-12-15T16:07:00.000Z",
       "imagen": "",
       "tema": "Presidencia rechaza calumnia"
+    },
+    {
+      "titulo": "Capturan al alcalde de Sincelejo, Yahir Acu&#241;a",
+      "resumen": "La Dij&#237;n de la Polic&#237;a Nacional ejecut&#243; el operativo de captura contra el mandatario en la capital de Sucre, inform&#243; la Presidencia de la Rep&#250;blica (@infopresidencia/X) ...",
+      "link": "https://www.infobae.com/video/judicial/capturan-al-alcalde-de-sincelejo-yahir-acuna/ss9fD1Ct/",
+      "medio": "Infobae",
+      "fecha": "2026-12-15T16:00:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
     },
     {
       "titulo": "Embajada de China contradijo a Petro y desminti&#243; su versi&#243;n sobre una supuesta falta de di&#225;logo con el Gobierno De la Espriella: “Falsas afirmaciones”",
@@ -118,6 +136,15 @@
       "fecha": "2026-12-14T08:36:05.000Z",
       "imagen": "http://www.bing.com/th?id=ORMS.3ee238d6675db3492f1e5923bb2a87de&pid=News",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "El derecho a permanecer en el centro de Pereira",
+      "resumen": "La reconstrucci&#243;n del centro de Pereira puede terminar desplazando a quienes le dieron vida durante generaciones. El reto es renovar sin desarraigar a sus habitantes ...",
+      "link": "https://www.las2orillas.co/el-derecho-a-permanecer-en-el-centro-de-pereira/",
+      "medio": "Las2orillas",
+      "fecha": "2026-12-14T07:35:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.BNw5OozLX3pr9ODdod-z5A&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "Los grupos armados casi duplicaron sus integrantes desde diciembre de 2022, seg&#250;n el diagn&#243;stico oficial",
@@ -694,33 +721,6 @@
       "fecha": "2026-11-26T15:04:32.000Z",
       "imagen": "",
       "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "Milei perdió otra vez en la Justicia contra el periodista Ari Lijalad: Casación rechazó llevar a la Corte su denuncia por calumnias e injurias - Perfil",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeXdMNTczWUEzdlhHbUJjV1dnYVJWOWRPaXdQcy1UaC12VnZBWTFHc1ExbERpUnFGbzN0dFZQTXdLLTRuNjF1bDdsT083WmRDOWY4YnJpNFBiX0JzUnRSRXZwVkZQajBnczhHMHp2dUtxTmNxODlkZVhOVEYzWkFoZEJlWVJValpHM3pyaFBFSFJ1ZDJlTkZrS0czRU",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeXdMNTczWUEzdlhHbUJjV1dnYVJWOWRPaXdQcy1UaC12VnZBWTFHc1ExbERpUnFGbzN0dFZQTXdLLTRuNjF1bDdsT083WmRDOWY4YnJpNFBiX0JzUnRSRXZwVkZQajBnczhHMHp2dUtxTmNxODlkZVhOVEYzWkFoZEJlWVJValpHM3pyaFBFSFJ1ZDJlTkZrS0czRUdRdllHTVc4cjRGOWt0OVlZWXJvT2s3RHdTUExMYnJheFZhQXlXbFppWUF1LVAwMTFqNVEtQjhoMHpZRElDZ3NrRDR0LUNmVEZQdUl1aTZCMg?oc=5",
-      "medio": "Perfil",
-      "fecha": "2026-11-26T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Presidencia rechaza calumnia"
-    },
-    {
-      "titulo": "Comisión del Congreso llega a Risaralda para evaluar la reconstrucción tras el terremoto - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXJOYWxqSktrNnpseE9yOFV4SkpOaUREZG93ak9IWnhVeEZwdDV2dkVSX0lJTWJyZ2hhV0lwbFQwT2ZucHN6OEt1ZkpiVDhTcHNpcGQ5VWh2RTExMEVOYjRWV1FZWmpSbXlOc2RlNWVmOWVaWW1OcnptM2dBNTRmeVZNZVNOTUh3OTdRdFM3WldmSjFQQm5NQWlwNV",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUXJOYWxqSktrNnpseE9yOFV4SkpOaUREZG93ak9IWnhVeEZwdDV2dkVSX0lJTWJyZ2hhV0lwbFQwT2ZucHN6OEt1ZkpiVDhTcHNpcGQ5VWh2RTExMEVOYjRWV1FZWmpSbXlOc2RlNWVmOWVaWW1OcnptM2dBNTRmeVZNZVNOTUh3OTdRdFM3WldmSjFQQm5NQWlwNVZQNmZGV3pYeTQ2Q1VBVU5UWFh4YjB6djF1WjVDTXdrVzhYWmHSAdQBQVVfeXFMT29rU1BJQmxDOHN0LVdYSUs3c25TNC0tWnhNem82MW1QQ0V5SVlXT0NxU3U2Ri1DWTlUajZ0R3VIekhQQzZDQzI2U0ZyZTVRREJuNmZWelNlUUdmN0dTbFY2czVDd1JxTDNNVnM3TG5uWWNaa0ctOENIdG9mczZJRTJGbnYta1VMeHl1RjNHaUs1eklLMnlHbXJaWDJfMUJLSmhqQkJ3Qk84cDY2SENUbS15Snpnbm9VX0JfZkhxeWpMXy1MdVhPY1hnbGRzbzhnMmQ5YWo?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-26T08:00:00.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Donación de $50.000 millones permitirá construir nueva torre pediátrica y oncológica en Pereira - Caracol Radio",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQSWdfbTllT09yWHVWMHJrVGdaN1Z0Z2xIT0l2SmNVTFZUSERHdDEya1d4dnNVdWVZMV9HTm9kYVJuRmhJTzh3TVZvVG1uYUxRaGhjS3pDNTZrNWRDSTNyenJrQ1UwaE05WkxYbzN5N0pIMmZHUDU3eEZxd1BEbXZLNkVucTdFUi1tRzV2Z2hkZkFxazVrYlpyVHZDUW",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSWdfbTllT09yWHVWMHJrVGdaN1Z0Z2xIT0l2SmNVTFZUSERHdDEya1d4dnNVdWVZMV9HTm9kYVJuRmhJTzh3TVZvVG1uYUxRaGhjS3pDNTZrNWRDSTNyenJrQ1UwaE05WkxYbzN5N0pIMmZHUDU3eEZxd1BEbXZLNkVucTdFUi1tRzV2Z2hkZkFxazVrYlpyVHZDUW5Feng5RUNydkNQMFVqa0pkOUJ3bnNoQjRGaUppRzZYZXFiQ3VqZU4xMUI40gHbAUFVX3lxTE1IV3NIbTlxaGJkSmtWQXd5QlRvS205b2JUcnBROG8yUERmTFVrNXBBbHlIeTNjbnVDX3pDbUZNSkJXblVvdHNHOWw2dHZDTzRnT3U2TlA3ZC1yM3hzc0lsR3JxNGFXaWFaVXVQbkVEWG81ckpWNWdSanV3NmZGUzMtMUMtdHd1RWwxaUhLYWFueUxKWHViS2J2QUlNUmhJUF9JQUZicGRjakdqU05kbVR4Z2dmZTlPTm1aeTgybFM0c1dKMW1xMDJ2MmpzR1EyMEUwQXRobTNFUDJMWQ?oc=5",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-26T08:00:00.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
     }
   ]
 }
