@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T10:25:53.698Z",
+  "actualizado": "2026-12-17T16:50:38.885Z",
   "total": 80,
   "noticias": [
     {
@@ -8,7 +8,7 @@
       "link": "https://www.eldiario.com.co/opinion/la-sociedad-de-mejoras-de-pereira-y-su-crucial-papel-en-la-atencion-de-los-damnificados/",
       "medio": "El Diario",
       "fecha": "2026-12-16T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.w32Lxbh0xL9wd5N9-UuTMg&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.uaiN6dESXJuxvblQTPlEig&pid=News",
       "tema": "comisiones reconstrucción Pereira"
     },
     {
@@ -90,6 +90,15 @@
       "medio": "America Economica",
       "fecha": "2026-12-15T00:51:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.fcog-4c8FkZC2_FwRAszkw&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "“No existi&#243;”: Petro niega planes para asesinar a De la Espriella",
+      "resumen": "El expresidente colombiano Gustavo Petro rechaz&#243; la acusaci&#243;n de Abelardo de la Espriella, de que hab&#237;a intentado asesinarlo, y afirm&#243; que dicho atentado “no existi&#243;”.",
+      "link": "https://www.hispantv.com/noticias/colombia/686225/petro-niega-planes-asesinar-espriella-no-existir",
+      "medio": "HispanTV",
+      "fecha": "2026-12-15T00:40:00.000Z",
+      "imagen": "",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -712,15 +721,6 @@
       "fecha": "2026-11-27T04:13:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.G8mJPxjLmzyJ-9v7OWoH1Q&pid=News",
       "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Pereira se prepara para la implosi&#243;n de Invico: 180 detonadores derribar&#225;n el edificio de 15 pisos",
-      "resumen": "La demolici&#243;n controlada se realizar&#225; este domingo 29 de noviembre en cuesti&#243;n de segundos. Una de las intervenciones m&#225;s esperadas dentro del proceso de recuperaci&#243;n de Pereira tras el terremoto del ...",
-      "link": "https://caracol.com.co/2026/11/27/pereira-se-prepara-para-la-implosion-de-invico-180-detonadores-derribaran-el-edificio-de-15-pisos/",
-      "medio": "Caracol Radio",
-      "fecha": "2026-11-27T03:50:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.T7kvuFZXgtgP_VNc7-1utQ&pid=News",
-      "tema": "comisiones reconstrucción Pereira"
     }
   ]
 }
