@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-17T03:26:47.802Z",
+  "actualizado": "2026-12-17T10:25:53.698Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "LA SOCIEDAD DE MEJORAS DE PEREIRA, Y SU CRUCIAL PAPEL EN LA ATENCI&#211;N DE LOS DAMNIFICADOS",
+      "resumen": "El terremoto que sacudi&#243; a Pereira y al Eje Cafetero dej&#243; heridas profundas, miles de familias damnificadas, p&#233;rdidas materiales incalculables y una enorme incertidumbre sobre el futuro. Pero tambi&#233;n ...",
+      "link": "https://www.eldiario.com.co/opinion/la-sociedad-de-mejoras-de-pereira-y-su-crucial-papel-en-la-atencion-de-los-damnificados/",
+      "medio": "El Diario",
+      "fecha": "2026-12-16T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.w32Lxbh0xL9wd5N9-UuTMg&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
+    },
     {
       "titulo": "Dijin, de la Polic&#237;a Nacional, captur&#243; al alcalde de Sincelejo, Yahir Fernando Acu&#241;a Cardales",
       "resumen": "La movida se dio en las inmediaciones en un hotel de la calle 20 de la ciudad, justo frente a la sede de la Unidad de Reacci&#243;n Inmediata, URI ...",
@@ -9,6 +18,15 @@
       "medio": "Asuntos Legales on MSN",
       "fecha": "2026-12-16T13:54:55.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.AGZIDTDwWAObOpUoGAmTvQ&pid=News",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Capturan al alcalde de Sincelejo, Yahir Acu&#241;a",
+      "resumen": "La Dij&#237;n de la Polic&#237;a Nacional ejecut&#243; el operativo de captura contra el mandatario en la capital de Sucre, inform&#243; la Presidencia de la Rep&#250;blica (@infopresidencia/X) ...",
+      "link": "https://www.infobae.com/video/judicial/capturan-al-alcalde-de-sincelejo-yahir-acuna/ss9fD1Ct/",
+      "medio": "Infobae",
+      "fecha": "2026-12-16T13:09:00.000Z",
+      "imagen": "",
       "tema": "infopresidencia"
     },
     {
@@ -46,15 +64,6 @@
       "fecha": "2026-12-15T16:07:00.000Z",
       "imagen": "",
       "tema": "Presidencia rechaza calumnia"
-    },
-    {
-      "titulo": "Capturan al alcalde de Sincelejo, Yahir Acu&#241;a",
-      "resumen": "La Dij&#237;n de la Polic&#237;a Nacional ejecut&#243; el operativo de captura contra el mandatario en la capital de Sucre, inform&#243; la Presidencia de la Rep&#250;blica (@infopresidencia/X) ...",
-      "link": "https://www.infobae.com/video/judicial/capturan-al-alcalde-de-sincelejo-yahir-acuna/ss9fD1Ct/",
-      "medio": "Infobae",
-      "fecha": "2026-12-15T16:00:00.000Z",
-      "imagen": "",
-      "tema": "infopresidencia"
     },
     {
       "titulo": "Embajada de China contradijo a Petro y desminti&#243; su versi&#243;n sobre una supuesta falta de di&#225;logo con el Gobierno De la Espriella: “Falsas afirmaciones”",
@@ -235,6 +244,15 @@
       "fecha": "2026-12-11T06:22:00.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Aeropuerto de Pereira completar&#225; su reconstrucci&#243;n en febrero de 2027",
+      "resumen": "Con una inversi&#243;n de m&#225;s de $13.000 millones, las obras han generado m&#225;s de 200 empleos directos. La terminal a&#233;rea recuper&#243; en septiembre el 70% de su tr&#225;fico de pasajeros de referencia y el 85% del ...",
+      "link": "https://forbes.co/actualidad/aeropuerto-de-pereira-completara-su-reconstruccion-en-febrero-de-2027",
+      "medio": "forbes",
+      "fecha": "2026-12-11T01:14:00.000Z",
+      "imagen": "",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "“Declaraciones del presidente son tendenciosas y falsas”: gobernador de Nariño sobre De La Espriella - Caracol Radio",
@@ -489,15 +507,6 @@
       "tema": "De la Espriella noticias falsas"
     },
     {
-      "titulo": "Miller Soto desmiente a Iván Cepeda y le advierte lo que pasaría si Abelardo De La Espriella convoca a marchas - Revista Semana",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbGN3eDU1X0Z2NURQVWdpWXZZaWpDWEVpdkFmTkxmN1ZELXd3MVhSdmJNQnhEYTJYTkRocEZXSWl2YVgzYmRXTlp4dWhWOHBHQ2IyZmlrWEgtTzlRVmxrZzE4UEYxWEtaSmt2Wkc1YWJaOUlUSXNLWlJtWjVPOTN2R3BiUjFtZkU5a09VcVRpSzJ1YzQwTkJ6TUtPNE",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbGN3eDU1X0Z2NURQVWdpWXZZaWpDWEVpdkFmTkxmN1ZELXd3MVhSdmJNQnhEYTJYTkRocEZXSWl2YVgzYmRXTlp4dWhWOHBHQ2IyZmlrWEgtTzlRVmxrZzE4UEYxWEtaSmt2Wkc1YWJaOUlUSXNLWlJtWjVPOTN2R3BiUjFtZkU5a09VcVRpSzJ1YzQwTkJ6TUtPNEhUQVBBbVZDUlZyb0ZyTTdqR0h1RUpfUmU5S3p1X1JVd2o5WlRkdlVzRkpQS0hwOG9NRlJqMmk2RGVLcThJM3g4R243U2p6bWhwTVV0V0xwS1Q4SkVmYk41dTNyUdIB_gFBVV95cUxQa3BsVW5oTjRHZUlyOFJadlFnV09BNWZ5Z3dMNE1ZU3lmM3RwUHZEdmhERC1VRVJPTUZuc29ITXlJd0g0NWVWbEpQSXdvWVdYWUNmLWNiSnU0R2d1VnJmcU5aUlBCa21mVmZvT1h2STFqOGdjeU5nY3d1WGJ4V21ocUZqZXFKLVp4N2tFeGJsTUhMQVkycENweHNQNnYxUFFLX0VtaDlPVG8yQ293UWNORjI0cFhwM3A0UzRwa1ljS1o0eERGSlJmSTF3RjdYMk83M0JxUE5hcXczREpjejZCaGxCcWhoaDdZemZkS0VPQVhmOEpFLVlRWjJiUV9ZZw?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-11-30T16:16:13.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
       "titulo": "Abelardo de la Espriella dio su primer discurso como presidente",
       "resumen": "Sergio Massa encabeza una charla pol&#237;tica sobre el escenario electoral y el modelo de pa&#237;s 50 Seg Pol&#237;tica ...",
       "link": "https://www.infobae.com/video/politica/abelardo-de-la-espriella-dio-su-primer-discurso-como-presidente/v08BJYE0/",
@@ -514,6 +523,15 @@
       "fecha": "2026-11-30T08:10:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.PN7QGVZ9eAueeDujwwgpwg&pid=News",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Miller Soto desmiente a Iván Cepeda y le advierte lo que pasaría si Abelardo De La Espriella convoca a marchas - Revista Semana",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbGN3eDU1X0Z2NURQVWdpWXZZaWpDWEVpdkFmTkxmN1ZELXd3MVhSdmJNQnhEYTJYTkRocEZXSWl2YVgzYmRXTlp4dWhWOHBHQ2IyZmlrWEgtTzlRVmxrZzE4UEYxWEtaSmt2Wkc1YWJaOUlUSXNLWlJtWjVPOTN2R3BiUjFtZkU5a09VcVRpSzJ1YzQwTkJ6TUtPNE",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbGN3eDU1X0Z2NURQVWdpWXZZaWpDWEVpdkFmTkxmN1ZELXd3MVhSdmJNQnhEYTJYTkRocEZXSWl2YVgzYmRXTlp4dWhWOHBHQ2IyZmlrWEgtTzlRVmxrZzE4UEYxWEtaSmt2Wkc1YWJaOUlUSXNLWlJtWjVPOTN2R3BiUjFtZkU5a09VcVRpSzJ1YzQwTkJ6TUtPNEhUQVBBbVZDUlZyb0ZyTTdqR0h1RUpfUmU5S3p1X1JVd2o5WlRkdlVzRkpQS0hwOG9NRlJqMmk2RGVLcThJM3g4R243U2p6bWhwTVV0V0xwS1Q4SkVmYk41dTNyUdIB_gFBVV95cUxQa3BsVW5oTjRHZUlyOFJadlFnV09BNWZ5Z3dMNE1ZU3lmM3RwUHZEdmhERC1VRVJPTUZuc29ITXlJd0g0NWVWbEpQSXdvWVdYWUNmLWNiSnU0R2d1VnJmcU5aUlBCa21mVmZvT1h2STFqOGdjeU5nY3d1WGJ4V21ocUZqZXFKLVp4N2tFeGJsTUhMQVkycENweHNQNnYxUFFLX0VtaDlPVG8yQ293UWNORjI0cFhwM3A0UzRwa1ljS1o0eERGSlJmSTF3RjdYMk83M0JxUE5hcXczREpjejZCaGxCcWhoaDdZemZkS0VPQVhmOEpFLVlRWjJiUV9ZZw?oc=5",
+      "medio": "Revista Semana",
+      "fecha": "2026-11-30T08:00:00.000Z",
+      "imagen": "",
+      "tema": "Presidencia desmiente noticia falsa"
     },
     {
       "titulo": "Otra vez, Abelardo no ordenó servicio militar obligatorio para estratos 1, 2 y 3 - La Silla Vacía",
@@ -703,24 +721,6 @@
       "fecha": "2026-11-27T03:50:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.T7kvuFZXgtgP_VNc7-1utQ&pid=News",
       "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Congreso llegó a Pereira para hacer seguimiento a la reconstrucción tras el terremoto: damnificados expusieron sus necesidades - Risaraldahoy.com",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOalpXTlNGVGxZVTVpQWktd2xjZWZPeWl4ZlpST3NlYkJpaHd3M0FDdVd6MmJLYUptNzVwdGhmRVdmYUVBdmZ0YUl4TVhfR0FjMFpPYU5vN3JkM1IybmFEb1ZXRS1BYkRaTl96RFNERGQ5VVBVYlpNTlBNTDJnTi04UlRxVkNWdzFkOTRKd01GeTdXTzAwODJEWkpFM3",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOalpXTlNGVGxZVTVpQWktd2xjZWZPeWl4ZlpST3NlYkJpaHd3M0FDdVd6MmJLYUptNzVwdGhmRVdmYUVBdmZ0YUl4TVhfR0FjMFpPYU5vN3JkM1IybmFEb1ZXRS1BYkRaTl96RFNERGQ5VVBVYlpNTlBNTDJnTi04UlRxVkNWdzFkOTRKd01GeTdXTzAwODJEWkpFM3lXOHc0NERDRFdqSk9pNUZfLXRXTWlnN2cyaE1ubEV0enVHakU4eFdsU2xweTJvSGxVcnpDOVI2dlVKTjFpTWVyMWd5Nlc2dGU4dw?oc=5",
-      "medio": "Risaraldahoy.com",
-      "fecha": "2026-11-27T01:51:01.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "\"Ese dato es falso\": Guido Gómez niega que le hayan impedido viajar a Estados Unidos - El Nacional — La voz de todos",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWFQQmZ5Q3F6TW10dzI1YkVsWEd3MU9heTBOZVhsWjNCZ1BVRFB0SEJ4akp3N0hmbFZZT0o5bUZ4Q2dmbFJCQlMwOHRBWDlPZEhLQk9YQmttUTBoOFo0di1IeC1Db0UyeHdxNFl2VG9lYUFqbDduYjk5Q1AwdEJ3MlJXbW1wdW9DWGJHMi1GT1c5bzNEaHp4dk5EMl",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWFQQmZ5Q3F6TW10dzI1YkVsWEd3MU9heTBOZVhsWjNCZ1BVRFB0SEJ4akp3N0hmbFZZT0o5bUZ4Q2dmbFJCQlMwOHRBWDlPZEhLQk9YQmttUTBoOFo0di1IeC1Db0UyeHdxNFl2VG9lYUFqbDduYjk5Q1AwdEJ3MlJXbW1wdW9DWGJHMi1GT1c5bzNEaHp4dk5EMl9XcHRDQTRaZG5FU3plYzNVb19QcEhmZlU5bkp4RlZ4NGlR0gHDAUFVX3lxTE9NU0F3aWNEbnpaUFJmOUM4LXhOQzlHNkFFdFpRWlYyVTNzOU9qYUpLZ1Nic281aG5Pd3dXQ0VUa3N2ZGJtV3RrNHhYNTc0ZEIyRFNCdHc1MU9IMnc4eDJnMUtRRl9xZEZ0RjZlOUtuSS0zMGRxNDlmdElrdGF0MGM5UFZvRElZd21XZENiMlk2bWhpNWNMaTZ6dTFTLU1rWjJSVGl3S0hTTzMwRGdWbkx3NllOakdaOV9oS2Q2enJfSXEwYw?oc=5",
-      "medio": "El Nacional — La voz de todos",
-      "fecha": "2026-11-26T15:04:32.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
     }
   ]
 }
