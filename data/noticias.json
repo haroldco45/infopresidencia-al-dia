@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T20:59:51.431Z",
+  "actualizado": "2026-12-18T00:25:49.728Z",
   "total": 80,
   "noticias": [
     {
@@ -7,7 +7,7 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2tvMWcyTlFPa1dJdkNDUEh1SnlYMlFXc2tMSEt0cDcxQUhEdEpnb3E4Zk13My1oeFV2U1l3N3Y1bEwwbEthVk1iVEZhT1l5YnYxTmpZcEpKZlRvaFN2TmdDbzd1RzY2X1FOWEZYWmNCQkpfQ2p1b19KYjZIdjhPNUZhV0l6bjVXaXhNc2dieU9BazYxUkRXREJZUF",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2tvMWcyTlFPa1dJdkNDUEh1SnlYMlFXc2tMSEt0cDcxQUhEdEpnb3E4Zk13My1oeFV2U1l3N3Y1bEwwbEthVk1iVEZhT1l5YnYxTmpZcEpKZlRvaFN2TmdDbzd1RzY2X1FOWEZYWmNCQkpfQ2p1b19KYjZIdjhPNUZhV0l6bjVXaXhNc2dieU9BazYxUkRXREJZUF9DQUk?oc=5",
       "medio": "Colombia.com",
-      "fecha": "2026-12-17T17:16:46.000Z",
+      "fecha": "2026-12-17T17:35:38.000Z",
       "imagen": "",
       "tema": "infopresidencia"
     },
@@ -41,7 +41,7 @@
     {
       "titulo": "Dijin, de la Polic&#237;a Nacional, captur&#243; al alcalde de Sincelejo, Yahir Fernando Acu&#241;a Cardales",
       "resumen": "La movida se dio en las inmediaciones en un hotel de la calle 20 de la ciudad, justo frente a la sede de la Unidad de Reacci&#243;n Inmediata, URI ...",
-      "link": "https://www.msn.com/es-co/noticias/other/dijin-de-la-polic%C3%ADa-nacional-captur%C3%B3-al-alcalde-de-sincelejo-yahir-fernando-acu%C3%B1a-cardales/ar-AA2jIAE7",
+      "link": "https://www.msn.com/es-co/noticias/otras/dijin-de-la-polic%C3%ADa-nacional-captur%C3%B3-al-alcalde-de-sincelejo-yahir-fernando-acu%C3%B1a-cardales/ar-AA2jIAE7",
       "medio": "Asuntos Legales on MSN",
       "fecha": "2026-12-16T13:54:55.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.AGZIDTDwWAObOpUoGAmTvQ&pid=News",
@@ -289,6 +289,15 @@
       "fecha": "2026-12-11T01:14:00.000Z",
       "imagen": "",
       "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "De la Espriella reaparece en Barranquilla tras atentado en Pasto y encabeza conmemoración del Día Internacional de los Derechos Humanos: esto fue lo que dijo - NTN24",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxPRUk5V0xORFpndU9DbFlEVUs1WDN3cWpDbHkxcWxzMWVuX05tOTJDVEx2TVpMdjVkaWhVSUVzZ1kzalp0aHo4a2prdFZFa2gwQnFkTWtFazlsZ0ozblJHLUxVamtHM09nb0pVOHF0cjhnbzc0c0ZxQ2pSeU4wb0NoS0JhRWNiMm9UWWhTR0RXV0RGVUxfcEFBNGpWWm",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPRUk5V0xORFpndU9DbFlEVUs1WDN3cWpDbHkxcWxzMWVuX05tOTJDVEx2TVpMdjVkaWhVSUVzZ1kzalp0aHo4a2prdFZFa2gwQnFkTWtFazlsZ0ozblJHLUxVamtHM09nb0pVOHF0cjhnbzc0c0ZxQ2pSeU4wb0NoS0JhRWNiMm9UWWhTR0RXV0RGVUxfcEFBNGpWWmFEWUdLNWdnQlRKa3J2V0tiazRheFg2UlJEbEFfVjhDdEQ4ZGdBRi1zSWxZeENNV3NjS2pNekZSblpOaXlyZXY4Q2NNa0oydXcxaFNlY1RhdkR5Z3JRWG9WakpYWUhjbWhaeWl4dG5xY1pBOG5PejFvbndtYjA2S2pyTXFKbDh6WGtVR0RGRzNhcjIyUXE2Q3hXUdIBrgJBVV95cUxOZ3dhdTBwRkRqX3dHYTByTEw5M0EzbGxDYTUxTTk3MUpyQjdWY0MxdEwyVHU5Mm01RWtfaGFvdHlsZVVVa1NzdnlpZGNjRExVSGN6N2Eyd0NsajNHZWt0UjFLalp5Mm5kSDMwQ0YxVVJHRDdjVU5zWl84MWZiR0dVOWJTUUJ3YnhWREhWZkdrcld4ak5nQkVYWWpfb3VWVnBBS2xMdWQwa09JM3NvbHlZSmtIQTV4b1dDXzVOSS1hbDBrODhWYTQ5aVN1Z3g2MWJKb2tNS2hQMDE3WEw0V0FLa0hkT0VMTXhGLV8wYzBtb2N5clFEYzU1alBLSWtNTVFjbFZjdmkxbXprTlJ3ajlSVDg0dkxYMnBsZ08xY014Z2YzNnVReWZSbFZDQXF0UQ?oc=5",
+      "medio": "NTN24",
+      "fecha": "2026-12-10T17:52:46.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
     },
     {
       "titulo": "“Declaraciones del presidente son tendenciosas y falsas”: gobernador de Nariño sobre De La Espriella - Caracol Radio",
@@ -709,15 +718,6 @@
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0JGRW9vRGd5b3dXZ2ZKYVhCZUdjVVg2NWp0NmtJaW9PWjg0WVRFWnBGZDM2WG5laU5scFZwYTFuTS0zaDJvcTFfWFNqa0pDdkVRWXBvazFnNi1yaXhhd2V3U3lQelRGbjlZZ2NvX1BRV3hqSUpuWlFkNFk1c2tDQVU4b1NfVmJCS1ZEaUxNRFlGcTEwR3pybWZ6dT",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0JGRW9vRGd5b3dXZ2ZKYVhCZUdjVVg2NWp0NmtJaW9PWjg0WVRFWnBGZDM2WG5laU5scFZwYTFuTS0zaDJvcTFfWFNqa0pDdkVRWXBvazFnNi1yaXhhd2V3U3lQelRGbjlZZ2NvX1BRV3hqSUpuWlFkNFk1c2tDQVU4b1NfVmJCS1ZEaUxNRFlGcTEwR3pybWZ6dThldHNuemw0OGtFSUw2a3c3YVFnQ181YU10MmPSAbwBQVVfeXFMUHhmdlgxVnNWU1pWYzZJV2hyVzF5NGhUX1VybHFnekI5TFZPT3JxRy1xTFdzUXhyR29wZ1VkcXN6dW5YN21nNmwzSnp1X2JjVVcyc2hKOVlCSTVJRTUxYV8zM2NXUXF5blJiSEdUSGN5dERMYVNnWU9nay0yTUN1YUo2SEVRcEhObW1Ob0MtRnFNSXlEeHRXeG9LcWtBYTJHUUgxeFBZWmQyQXVZSUdZRWNROW9nZUdhU2Exckg?oc=5",
       "medio": "El Colombiano",
-      "fecha": "2026-11-27T08:00:00.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Damnificados y alcaldes urgen ejecutar los recursos para la reconstrucción en Pereira y Risaralda - CiudadRegion",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQak52WnVKTjVqaldXSU80R191OVV1TlQzVUNpeGVaRDBXQ0VEdFJmOURPRmh2enBTNS1YUllCYVVMOUEweS05UkdfcjBLcXAyN2NnSFVCWEFSdkFOa25KWXh4dmhjZkRPY0loQ2djUmpTUWxLd3BlOU95aTBlekdJTVdsMExEeTVpdVpRaDFycS1BcXNtRlM1Y0lmQ0",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQak52WnVKTjVqaldXSU80R191OVV1TlQzVUNpeGVaRDBXQ0VEdFJmOURPRmh2enBTNS1YUllCYVVMOUEweS05UkdfcjBLcXAyN2NnSFVCWEFSdkFOa25KWXh4dmhjZkRPY0loQ2djUmpTUWxLd3BlOU95aTBlekdJTVdsMExEeTVpdVpRaDFycS1BcXNtRlM1Y0lmQ0FTazlMNGUzcTFJVU1pdw?oc=5",
-      "medio": "CiudadRegion",
       "fecha": "2026-11-27T08:00:00.000Z",
       "imagen": "",
       "tema": "comisiones reconstrucción Pereira"
