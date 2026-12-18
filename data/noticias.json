@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T05:47:48.962Z",
+  "actualizado": "2026-12-18T12:18:39.691Z",
   "total": 80,
   "noticias": [
     {
@@ -37,6 +37,15 @@
       "fecha": "2026-12-16T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.uaiN6dESXJuxvblQTPlEig&pid=News",
       "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "Petro no dijo que Abelardo cometi&#243; “un grave error” con embajador de Cuba",
+      "resumen": "Petro no pronunci&#243; ni public&#243; esa frase. En sus &#250;ltimas declaraciones sobre Cuba, no menciona a De la Espriella.",
+      "link": "https://www.lasillavacia.com/detector-de-mentiras/falso/petro-no-dijo-que-abelardo-cometio-un-grave-error-con-embajador-de-cuba/",
+      "medio": "La Silla Vac&#237;a",
+      "fecha": "2026-12-16T15:53:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.iZyAbGJb1oOsFiGAYLKWCg&pid=News",
+      "tema": "Detector de mentiras Presidencia Colombia"
     },
     {
       "titulo": "Dijin, de la Polic&#237;a Nacional, captur&#243; al alcalde de Sincelejo, Yahir Fernando Acu&#241;a Cardales",
@@ -77,7 +86,7 @@
     {
       "titulo": "\"Ha menoscabado la confianza\": Gobierno de la Espriella sobre embajador chino Jingyang",
       "resumen": "La Canciller&#237;a emiti&#243; un comunicado rechazando el actuar del embajador al referirse a algunas autoridades nacionales.",
-      "link": "https://www.msn.com/es-co/noticias/other/ha-menoscabado-la-confianza-gobierno-de-la-espriella-sobre-embajador-chino-jingyang/ar-AA2jDywC",
+      "link": "https://www.msn.com/es-co/noticias/politica/ha-menoscabado-la-confianza-gobierno-de-la-espriella-sobre-embajador-chino-jingyang/ar-AA2jDywC",
       "medio": "El Espectador on MSN",
       "fecha": "2026-12-15T16:38:15.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.M6sZiQLq3kBc5UDD1-aXUQ&pid=News",
@@ -145,6 +154,15 @@
       "fecha": "2026-12-14T21:19:02.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Detector: mentiras que circulan sobre la reforma tributaria de Abelardo",
+      "resumen": "Si gana $3 millones no pagar&#225; renta, y la reforma no fija el Acpm en $20.000. Le aclaramos estas y otras desinformaciones virales.",
+      "link": "https://www.lasillavacia.com/detector-de-mentiras/detector-mentiras-que-circulan-sobre-la-reforma-tributaria-de-abelardo/",
+      "medio": "La Silla Vac&#237;a",
+      "fecha": "2026-12-14T21:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qXQqNt6I85ew253-8HrPZw&pid=News",
+      "tema": "Detector de mentiras Presidencia Colombia"
     },
     {
       "titulo": "Petro defendi&#243; lagrimas de capturados por atentado a De la Espriella; asegur&#243; que todo es “falso”",
@@ -703,24 +721,6 @@
       "fecha": "2026-11-27T10:30:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.hT5ij5j4UWmAEKXj07Wfbw&pid=News",
       "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Vocero de la Presidencia desmiente foto de Abinader junto a Eliezer Salvador - Noticias SIN",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdmxqcHNURjJJbFdqeTZZNHE0UVppS0d5b1lzTkNjSndDZWJtTElKNVhFUzQtTFVaV3hyd1dJblotZzVESUxUdHVfcHY3dElFTG1hNGR0MEhib0tvQndOemV0NVpCc3NHWl9QTnpyZmlyRTZLd05Xak1PdXB6czRINTI5ZjU4N1NZblJ4LUkzNnE2U191UjJmVVNDUi",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdmxqcHNURjJJbFdqeTZZNHE0UVppS0d5b1lzTkNjSndDZWJtTElKNVhFUzQtTFVaV3hyd1dJblotZzVESUxUdHVfcHY3dElFTG1hNGR0MEhib0tvQndOemV0NVpCc3NHWl9QTnpyZmlyRTZLd05Xak1PdXB6czRINTI5ZjU4N1NZblJ4LUkzNnE2U191UjJmVVNDUi1lLVhOSHQyd3BzVjhiUGs5QnU2eG96ZkZzcW13Y2J1Ti0tMnFqakVzYkdESnQ1Vk9Ec1o50gHYAUFVX3lxTE1la1ZFV2NzYkQwblc5VEhQd0x4YWlDTk0wQzluS29aN25RU1JuZU1jUGI1MzF1UVMxSVdhdjU5SFpLY2NtdWFvX1BiaXA4TUt0cHVVZzlFR2tMU1VETm42TDdBZVRhM0dBZ3dpMUNleHo1MllUZFdkc2VGZUpNc1pBb1dfWnRPdWZqUzdVd0preEszU3U2TWpBWVZhRnhUdENFQXA2c0NrWDBQUVVYS25aRHh2ekpGWmJrclNRTmNLNk1QYWNaYjBoV1FscldfYnRIa3hYeTlReA?oc=5",
-      "medio": "Noticias SIN",
-      "fecha": "2026-11-27T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "Alcalde de Pereira lloró al hablar de las familias que siguen esperando ayudas tras el terremoto | El Colombiano - El Colombiano",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0JGRW9vRGd5b3dXZ2ZKYVhCZUdjVVg2NWp0NmtJaW9PWjg0WVRFWnBGZDM2WG5laU5scFZwYTFuTS0zaDJvcTFfWFNqa0pDdkVRWXBvazFnNi1yaXhhd2V3U3lQelRGbjlZZ2NvX1BRV3hqSUpuWlFkNFk1c2tDQVU4b1NfVmJCS1ZEaUxNRFlGcTEwR3pybWZ6dT",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0JGRW9vRGd5b3dXZ2ZKYVhCZUdjVVg2NWp0NmtJaW9PWjg0WVRFWnBGZDM2WG5laU5scFZwYTFuTS0zaDJvcTFfWFNqa0pDdkVRWXBvazFnNi1yaXhhd2V3U3lQelRGbjlZZ2NvX1BRV3hqSUpuWlFkNFk1c2tDQVU4b1NfVmJCS1ZEaUxNRFlGcTEwR3pybWZ6dThldHNuemw0OGtFSUw2a3c3YVFnQ181YU10MmPSAbwBQVVfeXFMUHhmdlgxVnNWU1pWYzZJV2hyVzF5NGhUX1VybHFnekI5TFZPT3JxRy1xTFdzUXhyR29wZ1VkcXN6dW5YN21nNmwzSnp1X2JjVVcyc2hKOVlCSTVJRTUxYV8zM2NXUXF5blJiSEdUSGN5dERMYVNnWU9nay0yTUN1YUo2SEVRcEhObW1Ob0MtRnFNSXlEeHRXeG9LcWtBYTJHUUgxeFBZWmQyQXVZSUdZRWNROW9nZUdhU2Exckg?oc=5",
-      "medio": "El Colombiano",
-      "fecha": "2026-11-27T08:00:00.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
     }
   ]
 }
