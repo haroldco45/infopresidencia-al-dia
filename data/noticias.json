@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T17:49:08.546Z",
+  "actualizado": "2026-12-18T21:44:42.096Z",
   "total": 80,
   "noticias": [
     {
@@ -32,10 +32,10 @@
     {
       "titulo": "Peter Welch, el senador dem&#243;crata que le pide a De la Espriella sacar a Bula de Canciller&#237;a",
       "resumen": "El senador dem&#243;crata Peter Welch pidi&#243; la salida del canciller de Colombia, Omar Bula Escobar, a trav&#233;s de una declaraci&#243;n en la que dijo que si el presidente Abelardo de la Espriella quiere que \"el m ...",
-      "link": "https://www.msn.com/es-co/noticias/mundo/peter-welch-el-senador-dem%C3%B3crata-que-le-pide-a-de-la-espriella-sacar-a-bula-de-canciller%C3%ADa/ar-AA2jS1l7",
+      "link": "https://www.msn.com/es-co/noticias/other/peter-welch-el-senador-dem%C3%B3crata-que-le-pide-a-de-la-espriella-sacar-a-bula-de-canciller%C3%ADa/ar-AA2jS1l7",
       "medio": "El Espectador on MSN",
       "fecha": "2026-12-18T05:05:34.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.FAAhIPYTPhuYflHn96lXMA&pid=News",
+      "imagen": "http://www.bing.com/th?id=ONUT.b2g3vCDH3eap2skj1go13Q&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -86,7 +86,7 @@
     {
       "titulo": "Dijin, de la Polic&#237;a Nacional, captur&#243; al alcalde de Sincelejo, Yahir Fernando Acu&#241;a Cardales",
       "resumen": "La movida se dio en las inmediaciones en un hotel de la calle 20 de la ciudad, justo frente a la sede de la Unidad de Reacci&#243;n Inmediata, URI ...",
-      "link": "https://www.msn.com/es-co/noticias/otras/dijin-de-la-polic%C3%ADa-nacional-captur%C3%B3-al-alcalde-de-sincelejo-yahir-fernando-acu%C3%B1a-cardales/ar-AA2jIAE7",
+      "link": "https://www.msn.com/es-co/noticias/other/dijin-de-la-polic%C3%ADa-nacional-captur%C3%B3-al-alcalde-de-sincelejo-yahir-fernando-acu%C3%B1a-cardales/ar-AA2jIAE7",
       "medio": "Asuntos Legales on MSN",
       "fecha": "2026-12-16T13:54:55.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.AGZIDTDwWAObOpUoGAmTvQ&pid=News",
@@ -138,6 +138,15 @@
       "tema": "Presidencia rechaza calumnia"
     },
     {
+      "titulo": "De la Espriella anunci&#243; la ruptura de relaciones diplom&#225;ticas con Cuba y Nicaragua",
+      "resumen": "El presidente colombiano orden&#243; la salida del personal diplom&#225;tico de los dos pa&#237;ses.",
+      "link": "https://ladiaria.com.uy/mundo/articulo/2026/12/de-la-espriella-anuncio-la-ruptura-de-relaciones-diplomaticas-con-cuba-y-nicaragua/",
+      "medio": "la diaria",
+      "fecha": "2026-12-15T15:22:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.4jEjJrapAQ3rODgovRILIQ&pid=News",
+      "tema": "Presidencia rechaza calumnia"
+    },
+    {
       "titulo": "Embajada de China contradijo a Petro y desminti&#243; su versi&#243;n sobre una supuesta falta de di&#225;logo con el Gobierno De la Espriella: “Falsas afirmaciones”",
       "resumen": "La aclaraci&#243;n se produjo despu&#233;s de que el expresidente afirmara que China tuvo que acudir a &#233;l para gestionar la entrega de regalos navide&#241;os destinados a ni&#241;os afectados por el terremoto del 10 de a ...",
       "link": "https://www.infobae.com/colombia/2026/12/15/embajada-de-china-contradijo-a-petro-y-desmintio-su-version-sobre-una-supuesta-falta-de-dialogo-con-el-gobierno-de-la-espriella-falsas-afirmaciones/",
@@ -145,6 +154,33 @@
       "fecha": "2026-12-15T15:09:00.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Colombia rompe relaciones diplom&#225;ticas con Cuba y Nicaragua: la reacci&#243;n desde La Habana",
+      "resumen": "El presidente de Colombia, Abelardo de la Espriella, anunci&#243; este lunes la ruptura formal de las relaciones diplom&#225;ticas con Cuba y Nicaragua y dio un plazo de 24 horas al personal diplom&#225;tico de ambo ...",
+      "link": "https://gestion.pe/mundo/internacional/colombia-rompe-formalmente-relaciones-diplomaticas-con-cuba-y-nicaragua-noticia/",
+      "medio": "Gesti&#243;n",
+      "fecha": "2026-12-15T14:45:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.D0dEj4aJw-DGWxdB7BkoBw&pid=News",
+      "tema": "Presidencia rechaza calumnia"
+    },
+    {
+      "titulo": "Cuba rechaza la decisi&#243;n \"hostil\" de Colombia de romper relaciones diplom&#225;ticas",
+      "resumen": "Abelardo de la Espriella anunci&#243; este lunes 14 de diciembre la ruptura formal de las relaciones diplom&#225;ticas con Cuba y Nicaragua y dio un plazo de 24 horas al personal diplom&#225;tico de ambos pa&#237;ses acr ...",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
+      "medio": "France 24",
+      "fecha": "2026-12-15T11:56:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.IPS7uLYAxHNm1Wj0zYk3hA&pid=News",
+      "tema": "Presidencia rechaza calumnia"
+    },
+    {
+      "titulo": "Cuba califica de &#171;absurda&#187; la decisi&#243;n de Colombia de romper las relaciones con la isla",
+      "resumen": "La Habana, 15 dic (EFE).- El Gobierno de Cuba calific&#243; este martes de \"absurda\" la decisi&#243;n anunciada por el presidente de Colombia, Abelardo de la Espriella, de romper formalmente las relaciones dipl ...",
+      "link": "https://www.swissinfo.ch/spa/cuba-califica-de-%22absurda%22-la-decisi%c3%b3n-de-colombia-de-romper-las-relaciones-con-la-isla/92547967",
+      "medio": "SWI swissinfo.ch",
+      "fecha": "2026-12-15T10:33:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.wkWYaqUqiadguv4VI4SOyA&pid=News",
+      "tema": "Presidencia rechaza calumnia"
     },
     {
       "titulo": "Petro niega el presunto atentado contra presidente Abelardo De La Espriella: \"No existi&#243;\"",
@@ -354,15 +390,6 @@
       "tema": "comisiones reconstrucción Pereira"
     },
     {
-      "titulo": "De la Espriella reaparece en Barranquilla tras atentado en Pasto y encabeza conmemoración del Día Internacional de los Derechos Humanos: esto fue lo que dijo - NTN24",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxPRUk5V0xORFpndU9DbFlEVUs1WDN3cWpDbHkxcWxzMWVuX05tOTJDVEx2TVpMdjVkaWhVSUVzZ1kzalp0aHo4a2prdFZFa2gwQnFkTWtFazlsZ0ozblJHLUxVamtHM09nb0pVOHF0cjhnbzc0c0ZxQ2pSeU4wb0NoS0JhRWNiMm9UWWhTR0RXV0RGVUxfcEFBNGpWWm",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPRUk5V0xORFpndU9DbFlEVUs1WDN3cWpDbHkxcWxzMWVuX05tOTJDVEx2TVpMdjVkaWhVSUVzZ1kzalp0aHo4a2prdFZFa2gwQnFkTWtFazlsZ0ozblJHLUxVamtHM09nb0pVOHF0cjhnbzc0c0ZxQ2pSeU4wb0NoS0JhRWNiMm9UWWhTR0RXV0RGVUxfcEFBNGpWWmFEWUdLNWdnQlRKa3J2V0tiazRheFg2UlJEbEFfVjhDdEQ4ZGdBRi1zSWxZeENNV3NjS2pNekZSblpOaXlyZXY4Q2NNa0oydXcxaFNlY1RhdkR5Z3JRWG9WakpYWUhjbWhaeWl4dG5xY1pBOG5PejFvbndtYjA2S2pyTXFKbDh6WGtVR0RGRzNhcjIyUXE2Q3hXUdIBrgJBVV95cUxOZ3dhdTBwRkRqX3dHYTByTEw5M0EzbGxDYTUxTTk3MUpyQjdWY0MxdEwyVHU5Mm01RWtfaGFvdHlsZVVVa1NzdnlpZGNjRExVSGN6N2Eyd0NsajNHZWt0UjFLalp5Mm5kSDMwQ0YxVVJHRDdjVU5zWl84MWZiR0dVOWJTUUJ3YnhWREhWZkdrcld4ak5nQkVYWWpfb3VWVnBBS2xMdWQwa09JM3NvbHlZSmtIQTV4b1dDXzVOSS1hbDBrODhWYTQ5aVN1Z3g2MWJKb2tNS2hQMDE3WEw0V0FLa0hkT0VMTXhGLV8wYzBtb2N5clFEYzU1alBLSWtNTVFjbFZjdmkxbXprTlJ3ajlSVDg0dkxYMnBsZ08xY014Z2YzNnVReWZSbFZDQXF0UQ?oc=5",
-      "medio": "NTN24",
-      "fecha": "2026-12-10T17:52:46.000Z",
-      "imagen": "",
-      "tema": "infopresidencia"
-    },
-    {
       "titulo": "“Declaraciones del presidente son tendenciosas y falsas”: gobernador de Nariño sobre De La Espriella - Caracol Radio",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzlvVFpPQzNwQ3RKelI4UEE3MWVRQnUwcVpGREFxWnc0RGRZQkY2R1JBcm5VQzFmVDl5MkRXLXZBTE5WWnZ6bUJmcnVtclBmN3Q4c3VpV2NTQVdaS3kxMF90NFJtZk85MmZkVG82V1JXSXVfMGdiTG1OTThmTHFsMFBvQzM2M2ZhSXdBN3p2cGlqYmFTN3FhcHBHZ3",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVzlvVFpPQzNwQ3RKelI4UEE3MWVRQnUwcVpGREFxWnc0RGRZQkY2R1JBcm5VQzFmVDl5MkRXLXZBTE5WWnZ6bUJmcnVtclBmN3Q4c3VpV2NTQVdaS3kxMF90NFJtZk85MmZkVG82V1JXSXVfMGdiTG1OTThmTHFsMFBvQzM2M2ZhSXdBN3p2cGlqYmFTN3FhcHBHZ3B1a2JaVlRwQzJWRUZXLWNxMGlFZDY0VHFESF9Ea0d4SGxXMldkUm42UzFMQmgyY27SAeABQVVfeXFMTUF2RmMzbDhhdEVqbk5BQ3A3M2Y4aDVhYkR3U3d6cUIyXzd3NDhaMm9YTVRnYnJVdkNLdmVEVkxOVFVzeUw0bDc4Um9XbTlkcU9Xb29iM0N6M19nZzJpekJ1WWlRSHZhM09vY2lHVmota1Vza05DWG5xSDBaaWowQTdkbXhxbldQaEVNT2l0dVNLLWwyRlg1ZGVWV1VwVzA0UzQ3S3RMWkdHMDNCS3hHV1RwSVA0M0VxX1pjNkQ5cFFWbkxndlR6dkQwcHJ6aXA1enJUVG1MY1lEZGVTdlNwekM?oc=5",
@@ -379,6 +406,15 @@
       "fecha": "2026-12-10T09:14:59.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.kvh9xsKlo-b1p9u-qG1lPw&pid=News",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "De la Espriella reaparece en Barranquilla tras atentado en Pasto y encabeza conmemoración del Día Internacional de los Derechos Humanos: esto fue lo que dijo - NTN24",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxPRUk5V0xORFpndU9DbFlEVUs1WDN3cWpDbHkxcWxzMWVuX05tOTJDVEx2TVpMdjVkaWhVSUVzZ1kzalp0aHo4a2prdFZFa2gwQnFkTWtFazlsZ0ozblJHLUxVamtHM09nb0pVOHF0cjhnbzc0c0ZxQ2pSeU4wb0NoS0JhRWNiMm9UWWhTR0RXV0RGVUxfcEFBNGpWWm",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPRUk5V0xORFpndU9DbFlEVUs1WDN3cWpDbHkxcWxzMWVuX05tOTJDVEx2TVpMdjVkaWhVSUVzZ1kzalp0aHo4a2prdFZFa2gwQnFkTWtFazlsZ0ozblJHLUxVamtHM09nb0pVOHF0cjhnbzc0c0ZxQ2pSeU4wb0NoS0JhRWNiMm9UWWhTR0RXV0RGVUxfcEFBNGpWWmFEWUdLNWdnQlRKa3J2V0tiazRheFg2UlJEbEFfVjhDdEQ4ZGdBRi1zSWxZeENNV3NjS2pNekZSblpOaXlyZXY4Q2NNa0oydXcxaFNlY1RhdkR5Z3JRWG9WakpYWUhjbWhaeWl4dG5xY1pBOG5PejFvbndtYjA2S2pyTXFKbDh6WGtVR0RGRzNhcjIyUXE2Q3hXUdIBrgJBVV95cUxOZ3dhdTBwRkRqX3dHYTByTEw5M0EzbGxDYTUxTTk3MUpyQjdWY0MxdEwyVHU5Mm01RWtfaGFvdHlsZVVVa1NzdnlpZGNjRExVSGN6N2Eyd0NsajNHZWt0UjFLalp5Mm5kSDMwQ0YxVVJHRDdjVU5zWl84MWZiR0dVOWJTUUJ3YnhWREhWZkdrcld4ak5nQkVYWWpfb3VWVnBBS2xMdWQwa09JM3NvbHlZSmtIQTV4b1dDXzVOSS1hbDBrODhWYTQ5aVN1Z3g2MWJKb2tNS2hQMDE3WEw0V0FLa0hkT0VMTXhGLV8wYzBtb2N5clFEYzU1alBLSWtNTVFjbFZjdmkxbXprTlJ3ajlSVDg0dkxYMnBsZ08xY014Z2YzNnVReWZSbFZDQXF0UQ?oc=5",
+      "medio": "NTN24",
+      "fecha": "2026-12-10T08:00:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
     },
     {
       "titulo": "Gobernador de Nari&#241;o responde a De la Espriella tras choque durante reuni&#243;n en Pasto",
@@ -685,42 +721,6 @@
       "fecha": "2026-11-28T07:27:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.mzOSJqyZzvom8kawi1MHIg&pid=News",
       "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Presidencia desmiente fotografía de Abinader junto a Eliezer Salvador y asegura que es un fotomontaje - Acento",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbmZ4WDU2d1Uyc3N1SHV6ZVpFRHNvVkc5dUdobTFUSVZ5WXdaY2RpeEo0NDUySVNPUnNkOU5fZFg5T01ZZm0wZ1VybExBVmFyVU5CMGF3ZklKN3AwSjlqVU95TkJHVmNQY2tPNzRMTlJEcnJsa3JfaHJuYkdocEVTdE9CYkhKZ2JBTnZDeHE1ZXd0UjZ1MmpXZ08tU0",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbmZ4WDU2d1Uyc3N1SHV6ZVpFRHNvVkc5dUdobTFUSVZ5WXdaY2RpeEo0NDUySVNPUnNkOU5fZFg5T01ZZm0wZ1VybExBVmFyVU5CMGF3ZklKN3AwSjlqVU95TkJHVmNQY2tPNzRMTlJEcnJsa3JfaHJuYkdocEVTdE9CYkhKZ2JBTnZDeHE1ZXd0UjZ1MmpXZ08tU0U0aU9ieldfTU5Ma1NWRi1nbHBOX3A4MzRvcXNzZ3BGZHJ0c3hHUVlKX1dBRUNiTU9RanBFOVpoa3lJMDlTUUdsQUIxbNIB4AFBVV95cUxPbmZ4WDU2d1Uyc3N1SHV6ZVpFRHNvVkc5dUdobTFUSVZ5WXdaY2RpeEo0NDUySVNPUnNkOU5fZFg5T01ZZm0wZ1VybExBVmFyVU5CMGF3ZklKN3AwSjlqVU95TkJHVmNQY2tPNzRMTlJEcnJsa3JfaHJuYkdocEVTdE9CYkhKZ2JBTnZDeHE1ZXd0UjZ1MmpXZ08tU0U0aU9ieldfTU5Ma1NWRi1nbHBOX3A4MzRvcXNzZ3BGZHJ0c3hHUVlKX1dBRUNiTU9RanBFOVpoa3lJMDlTUUdsQUIxbA?oc=5",
-      "medio": "Acento",
-      "fecha": "2026-11-28T01:40:42.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "La millonaria suma que costar&#225; la Implosi&#243;n del edificio INVICO, afectado por el terremoto en Pereira",
-      "resumen": "Este domingo 29 de noviembre ser&#225; implosionado uno de los edificios m&#225;s emblem&#225;ticos de la capital risaraldense.",
-      "link": "https://www.lafm.com.co/sociedad/implosion-edificio-invico-pereira-terremoto-cuanto-costara-418603",
-      "medio": "La FM",
-      "fecha": "2026-11-28T00:47:00.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Presidencia aclara imagen de Abinader junto a Eliezer Salvador es un fotomontaje - CDN",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTR6a2J5ZHVHSGdCY3V2cFJPNXNsdEc2VXgwalZBMDVoNlAxcHpZWFRMX2N1UE9NTVZzYVZDcHFVWTlvRm9RNW1MMkRpaENVS0gwY3RQQVV3dDZTcUhlTElYejVPdWtVUVBaOUpmYzVYQU9QZGJQcjQ2MWd2eUNpNVQ0RFdLa3NuRXfSAZIBQVVfeXFMTXBFTUZaWm",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTR6a2J5ZHVHSGdCY3V2cFJPNXNsdEc2VXgwalZBMDVoNlAxcHpZWFRMX2N1UE9NTVZzYVZDcHFVWTlvRm9RNW1MMkRpaENVS0gwY3RQQVV3dDZTcUhlTElYejVPdWtVUVBaOUpmYzVYQU9QZGJQcjQ2MWd2eUNpNVQ0RFdLa3NuRXfSAZIBQVVfeXFMTXBFTUZaWmpjLW1nb2RsTmh1dXFudUpJTnBRYWhxX1RyY1Vza3BkeHFtaE9UQ0xVVWxEZmN3b3hEYml4cGFJS3BGd1RXMEFfZThVR3VxWnFuZlhLZHY2MnR4d3l0Q0pwcWhoNWpjT241T1VqTXVFSUVoVGY3RjNTZlBtckZrdmphMjhkajlEOXY0UUE?oc=5",
-      "medio": "CDN",
-      "fecha": "2026-11-27T22:55:32.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "Presidencia aclara que imagen de Abinader junto a Eliezer Salvador es un fotomontaje - Diario Libre",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ1hMbUpuYXVzMGZUMUhvSUJ4Mm1DdWJEXy1SWkpuR3UwcGQ5NEpnc05MV3gzQl9uMGJDTU9OTDRmSU8xM2NkblhvZnk2ZHRoNWtLVl9RdEtLRWFyMy15ZEJoMlh1QUZkb2h4eTFyMmpOWjlNVkZfbnA4SXN5M2s0dUlpV2JZbDhXaDdKRVNnc0g3NHd1NU16R2llUk",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ1hMbUpuYXVzMGZUMUhvSUJ4Mm1DdWJEXy1SWkpuR3UwcGQ5NEpnc05MV3gzQl9uMGJDTU9OTDRmSU8xM2NkblhvZnk2ZHRoNWtLVl9RdEtLRWFyMy15ZEJoMlh1QUZkb2h4eTFyMmpOWjlNVkZfbnA4SXN5M2s0dUlpV2JZbDhXaDdKRVNnc0g3NHd1NU16R2llUkx0bzZ4bFNVaWxNenNYakpPQWNfc25Nc0dyYVNlb091QmZmLThZX1JfazV0MkFWZ9IB0AFBVV95cUxOOXd5Q2tDN1BUSXlvUjlPbENHUnpqbmdTY0xGZ3BvV3F2UTZZN1k4ZmY2SmhpT01nOWZRcTVOd2Y0WnZWWjZQbWNCWGVwMm9SRFZPNjhCeThYamMxTFpYUWhLbzM1X1Vfdm5uZlQ4cmdPa0NBbXA1RkRZa3JxS1ZqWmdvWWYtY3hLcXhLRTNPSkNQN0N2YV8wX1BreUJtVld1dlNBSl81TUxHYnhCWTIweXI4NUlBTzEzMEVFemtyVTJ4emY5aFZWdS1HVGlibzJu?oc=5",
-      "medio": "Diario Libre",
-      "fecha": "2026-11-27T22:41:00.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
     }
   ]
 }
