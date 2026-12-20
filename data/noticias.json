@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-20T04:44:42.140Z",
+  "actualizado": "2026-12-20T10:40:11.848Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Vocero presidencial anunci&#243; el operativo de seguridad vial para Navidad y A&#241;o Nuevo",
+      "resumen": "Miller Soto present&#243; la estrategia que contempla el despliegue de 12.800 uniformados en las carreteras del pa&#237;s durante la temporada de fin de a&#241;o. (@infopresidencia/X) ...",
+      "link": "https://www.infobae.com/video/orden-publico/vocero-presidencial-anuncio-el-operativo-de-seguridad-vial-para-navidad-y-ano-nuevo/cYPEq3hv/",
+      "medio": "Infobae",
+      "fecha": "2026-12-19T21:54:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
+    },
     {
       "titulo": "De La Espriella dialog&#243; con Ucrania e Israel sobre defensa y sistemas antidrones",
       "resumen": "El presidente Abelardo De La Espriella convers&#243; este 18 de diciembre con Zelenski y Herzog sobre capacidades antidrones y seguridad.",
@@ -309,21 +318,21 @@
       "tema": "comisiones reconstrucción Pereira"
     },
     {
-      "titulo": "\"Ha menoscabado la confianza\": gobierno De la Espriella sobre embajador chino Jingyang",
-      "resumen": "La Canciller&#237;a emiti&#243; un comunicado rechazando el actuar del embajador al referirse a algunas autoridades nacionales.",
-      "link": "https://www.elespectador.com/politica/ha-menoscabado-la-confianza-gobierno-de-la-espriella-sobre-embajador-chino-jingyang/",
-      "medio": "El Espectador",
-      "fecha": "2026-12-14T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.fvuwaFONVZ1EMB6dxo-wlA&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
       "titulo": "Petro defendi&#243; lagrimas de capturados por atentado a De la Espriella; asegur&#243; que todo es “falso”",
       "resumen": "Un nuevo enfrentamiento entre el expresidente Gustavo Petro y el presidente Abelardo de la Espriella se desat&#243; este lunes 14 de diciembre, luego de que el mandatario se pronunciara sobre las l&#225;grimas ...",
       "link": "https://www.publimetro.co/noticias/2026/12/15/petro-defendio-lagrimas-de-capturados-por-atentado-a-de-la-espriella-aseguro-que-todo-es-falso/",
       "medio": "Publimetro",
       "fecha": "2026-12-14T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.-ZqecpwijHmQB3ATxEGYiQ&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "\"Ha menoscabado la confianza\": gobierno De la Espriella sobre embajador chino Jingyang",
+      "resumen": "La Canciller&#237;a emiti&#243; un comunicado rechazando el actuar del embajador al referirse a algunas autoridades nacionales.",
+      "link": "https://www.elespectador.com/politica/ha-menoscabado-la-confianza-gobierno-de-la-espriella-sobre-embajador-chino-jingyang/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-14T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.fvuwaFONVZ1EMB6dxo-wlA&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -712,15 +721,6 @@
       "fecha": "2026-12-01T08:00:00.000Z",
       "imagen": "",
       "tema": "Vocería Presidencia desmiente"
-    },
-    {
-      "titulo": "De La Espriella orden&#243; Operaci&#243;n Kratos 2.0 en Bogot&#225;: Bosur descubri&#243; pared falsa en vivienda; este es el video",
-      "resumen": "El presidente de la Rep&#250;blica, Abelardo De La Espriella, revel&#243; detalles del operativo que orden&#243; en Bogot&#225; denominado Kratos 2.0. Seg&#250;n el mandatario, se realizaron m&#225;s de 80 capturas y m&#225;s de 40 ...",
-      "link": "https://www.semana.com/politica/articulo/de-la-espriella-ordeno-operacion-kratos-20-en-bogota-bosur-descubrio-pared-falsa-en-vivienda-este-es-el-video/202623/",
-      "medio": "Semana",
-      "fecha": "2026-11-30T18:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.ciAlJd9Ivw2ui3o5zWLAVw&pid=News",
-      "tema": "De la Espriella noticias falsas"
     }
   ]
 }
