@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T10:40:11.848Z",
+  "actualizado": "2026-12-20T16:00:10.038Z",
   "total": 80,
   "noticias": [
     {
@@ -10,6 +10,15 @@
       "fecha": "2026-12-19T21:54:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Abelardo de la Espriella se pronunci&#243; sobre pol&#233;mica entre alcaldesa de Sucre y la Polic&#237;a: pidi&#243; investigar su conducta",
+      "resumen": "El mandatario de los colombianos defendi&#243; a los uniformados involucrados en el procedimiento y solicit&#243; esclarecer las circunstancias del enfrentamiento.",
+      "link": "https://www.elpais.com.co/politica/abelardo-de-la-espriella-se-pronuncio-sobre-polemica-entre-alcaldesa-de-sucre-y-la-policia-pidio-investigar-su-conducta-1918.html",
+      "medio": "Diario El Pa&#237;s",
+      "fecha": "2026-12-19T17:21:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.vQ9Qa2KA-nDZYrYrxJUkhQ&pid=News",
+      "tema": "De la Espriella noticias falsas"
     },
     {
       "titulo": "De La Espriella dialog&#243; con Ucrania e Israel sobre defensa y sistemas antidrones",
@@ -127,6 +136,15 @@
       "fecha": "2026-12-16T15:53:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.iZyAbGJb1oOsFiGAYLKWCg&pid=News",
       "tema": "Detector de mentiras Presidencia Colombia"
+    },
+    {
+      "titulo": "Jhan Troaquero asumir&#225; como alcalde encargado de Sincelejo tras la captura de Yahir Acu&#241;a: este es su perfil profesional",
+      "resumen": "El secretario Administrativo asumir&#225; la conducci&#243;n temporal del despacho, mientras el mandatario elegido enfrenta una investigaci&#243;n por presuntas irregularidades contractuales vinculadas a la gesti&#243;n ...",
+      "link": "https://www.infobae.com/colombia/2026/12/16/jhan-troaquero-asumira-como-alcalde-encargado-de-sincelejo-tras-la-captura-de-yahir-acuna-este-es-su-perfil-profesional/",
+      "medio": "Infobae",
+      "fecha": "2026-12-16T15:20:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
     },
     {
       "titulo": "Dijin, de la Polic&#237;a Nacional, captur&#243; al alcalde de Sincelejo, Yahir Fernando Acu&#241;a Cardales",
@@ -703,24 +721,6 @@
       "fecha": "2026-12-02T08:00:00.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "De La Espriella ordenó Operación Kratos 2.0 en Bogotá: Bosur descubrió pared falsa en vivienda; este es el video - Revista Semana",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMHFKY3dITXMwRE5lVUNhTlU1VlN1V2I4YzA0S2JuemktckpyMVRmdDBINlVzdUI3NmJNY0xuMGJtTHhINEpVOGpPcFg5bVNNdlp0Ni1QR2FWbkdmbE9iaFJNWTRUX0JlQmhQY2VwZUpNeEZSd1BLbVlCVmd0cW9SbDBpT2tpQUw4OE5kNXkybzJtWktIQy1wNUtCS3",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMHFKY3dITXMwRE5lVUNhTlU1VlN1V2I4YzA0S2JuemktckpyMVRmdDBINlVzdUI3NmJNY0xuMGJtTHhINEpVOGpPcFg5bVNNdlp0Ni1QR2FWbkdmbE9iaFJNWTRUX0JlQmhQY2VwZUpNeEZSd1BLbVlCVmd0cW9SbDBpT2tpQUw4OE5kNXkybzJtWktIQy1wNUtCS3o2SkhUZnNEVXdncnpudl82ZDVOY05IUVRTZHRxUko0QkxDU2hFcTkwNURHMnVGNm5wcEkzUHYxX3BTeUdjRWoyNVA2OTFCME9lejl1NU5fTWswc9IB9AFBVV95cUxPamkyZVJKYy1lTFVtMzJKanlaclVWc3lPNGRER1IxbTVqd3ZkdHpvRjBPa3JDanc0a0hUbTRqWTNRWVQxbTBhMUd2SXF6N2dCMnZqU2NyTUZoR2ZyT24ySjczWVltLTFzYlFvelZJSnBxb3VvVzdzcnh5YWwzT2ZrVEI5a0l1S29jczVfYWlOalZIVTZuYkJYX0w5N052X29lYVdFQmRUS21KMnlXNXhOdVdKMUowWHFSQlBjQnRNVmpYYzlaY20yaUdDcGM4bWZ4RUpHMUN6QnhEdGR4RVNCeW91ZHVhTnUtcnBmbFRzei1UbVdK?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-01T17:13:31.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Argentina: Barros desmiente a Milei por vuelo a Malvinas - Ex-ante",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE0xUU1jZGota3czNDZWa2tqR3Y2NFp1azdGYThCZGxhUE8ySXhFczk0ZGUxZ0Y3bjJITkJXZnp4Y2hjMXBJY2JQemdGM0NQNzJsRkNCUnV1WEhmUVFELVlKLWJhU003Mjh1Y3RtaVNjLXNYZHVxUkpSdy1R?oc=5\" target=\"_blank\">Argentina: Barros desmi",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xUU1jZGota3czNDZWa2tqR3Y2NFp1azdGYThCZGxhUE8ySXhFczk0ZGUxZ0Y3bjJITkJXZnp4Y2hjMXBJY2JQemdGM0NQNzJsRkNCUnV1WEhmUVFELVlKLWJhU003Mjh1Y3RtaVNjLXNYZHVxUkpSdy1R?oc=5",
-      "medio": "Ex-ante",
-      "fecha": "2026-12-01T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Vocería Presidencia desmiente"
     }
   ]
 }
