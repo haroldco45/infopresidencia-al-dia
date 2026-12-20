@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T23:57:55.123Z",
+  "actualizado": "2026-12-20T04:44:42.140Z",
   "total": 80,
   "noticias": [
     {
@@ -91,6 +91,15 @@
       "fecha": "2026-12-17T09:55:09.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.LS14Voq9O2B_fxa2Lisy4g&pid=News",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Energ&#237;a de Pereira no cobrar&#225; la reconexi&#243;n del servicio a usuarios damnificados por el terremoto",
+      "resumen": "Una buena noticia recibieron los damnificados por el terremoto del pasado 10 de agosto, luego de que la empresa de Energ&#237;a de Pereira anunciara que no cobrar&#225; el servicio de revisi&#243;n y verificaci&#243;n de ...",
+      "link": "https://caracol.com.co/2026/12/17/energia-de-pereira-no-cobrara-la-reconexion-del-servicio-a-usuarios-damnificados-por-el-terremoto/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-16T22:47:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.ukqv5xNXJ6QHtpK_4g6-oQ&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "LA SOCIEDAD DE MEJORAS DE PEREIRA, Y SU CRUCIAL PAPEL EN LA ATENCI&#211;N DE LOS DAMNIFICADOS",
@@ -711,15 +720,6 @@
       "medio": "Semana",
       "fecha": "2026-11-30T18:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.ciAlJd9Ivw2ui3o5zWLAVw&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Inversi&#243;n extranjera no ha ca&#237;do 42% con Abelardo ni la BBC lo public&#243;",
-      "resumen": "La BBC no ha publicado una noticia semejante y la inversi&#243;n extranjera no ha ca&#237;do 42% en los &#250;ltimos tres meses.",
-      "link": "https://www.lasillavacia.com/detector-de-mentiras/falso/inversion-extranjera-no-ha-caido-42-con-abelardo-ni-la-bbc-lo-publico/",
-      "medio": "La Silla Vac&#237;a",
-      "fecha": "2026-11-30T17:30:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.VOtap2065RFEzUTQ5gv_pA&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
