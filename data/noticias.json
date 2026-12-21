@@ -1,7 +1,43 @@
 {
-  "actualizado": "2026-12-21T09:34:35.403Z",
+  "actualizado": "2026-12-21T19:43:48.349Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Abelardo De La Espriella dice que en Colombia no hay conflicto armado: “Hay una guerra del narcoterrorismo; que nadie equivoque”",
+      "resumen": "Y es que Abelardo De La Espriella, desde su campa&#241;a presidencial, le declar&#243; la guerra a los grupos armados en Colombia y gan&#243; el respaldo popular prometiendo la mano dura contra los bandidos y ...",
+      "link": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-dice-que-en-colombia-no-hay-conflicto-armado-hay-una-guerra-del-narcoterrorismo-que-nadie-equivoque/202640/",
+      "medio": "Semana",
+      "fecha": "2026-12-21T11:05:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.JxI-GLLMQTvNL_rOV095Lw&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Cepeda, la falsa v&#237;ctima",
+      "resumen": "Iv&#225;n Cepeda volvi&#243; a ponerse en el papel que mejor sabe interpretar, el de v&#237;ctima. Esta vez desempolv&#243; el famoso Pegasus. Dice que el Gobierno de Abelardo ...",
+      "link": "https://hoydiariodelmagdalena.com.co/archivos/1317592/cepeda-la-falsa-victima/",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "fecha": "2026-12-21T03:48:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Ra-jXRCeiJX6H0LJbVIXAw&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "LA SOCIEDAD DE LA MENTIRA",
+      "resumen": "Con el desarrollo de la tecnolog&#237;a no se sabe con certeza a quien creerle, si a la IA o a Abelardo de la Espriella que todos los d&#237;as sale con montajes, ...",
+      "link": "https://diariolalibertad.com/2026/12/21/la-sociedad-de-la-mentira/",
+      "medio": "Diario La Libertad",
+      "fecha": "2026-12-21T03:01:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.qxJ44ycqKRs-moU1OoVphw&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "SuperSalud traslada a &#243;rganos de control 123 hallazgos en EPS y hospitales intervenidos por el gobierno de Petro",
+      "resumen": "–Incrementos salariales injustificados, gastos excesivos, posibles irregularidades en contratos y fallas en la atenci&#243;n de los pacientes hacen parte de los 123 hallazgos identificados por la ...",
+      "link": "https://www.radiosantafe.com/2026/12/21/supersalud-traslada-a-organos-de-control-123-hallazgos-en-eps-y-hospitales-intervenidos-por-el-gobierno-de-petro/",
+      "medio": "Radio Santa Fe",
+      "fecha": "2026-12-20T21:43:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
+    },
     {
       "titulo": "Supersalud traslad&#243; 123 hallazgos a la Fiscal&#237;a, Contralor&#237;a y Procuradur&#237;a: reportan pacientes con VIH sin tratamiento y ni&#241;os con c&#225;ncer a la espera",
       "resumen": "La revisi&#243;n a entidades intervenidas identific&#243; posibles irregularidades en el manejo de recursos y dificultades en la prestaci&#243;n de servicios m&#233;dicos ...",
@@ -16,9 +52,27 @@
       "resumen": "La evaluaci&#243;n incluy&#243; aumentos salariales presuntamente injustificados, gastos en vuelos, hoteles y seguridad, adem&#225;s de posibles exigencias il&#237;citas a cambio de suscribir acuerdos con prestadores y p ...",
       "link": "https://www.infobae.com/colombia/2026/12/21/supersalud-traslado-mas-de-100-hallazgos-a-las-autoridades-tras-revisar-eps-y-hospitales-intervenidos-durante-el-gobierno-de-gustavo-petro/",
       "medio": "Infobae",
-      "fecha": "2026-12-20T16:00:00.000Z",
+      "fecha": "2026-12-20T17:30:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
+    },
+    {
+      "titulo": "La Superintendencia de Salud traslada 123 hallazgos a tres organismos de control por presuntas irregularidades",
+      "resumen": "La Fiscal&#237;a, la Contralor&#237;a y la Procuradur&#237;a recibir&#225;n los resultados de una revisi&#243;n sobre EPS y hospitales intervenidos, para definir eventuales responsabilidades penales, fiscales o disciplinarias ...",
+      "link": "https://www.infobae.com/video/colombia/la-superintendencia-de-salud-traslada-123-hallazgos-a-tres-organismos-de-control-por-presuntas-irregularidades/FKjtmDRo/",
+      "medio": "Infobae",
+      "fecha": "2026-12-20T16:48:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "&#191;D&#243;nde est&#225; hoy la reconstrucci&#243;n de Pereira?",
+      "resumen": "La percepci&#243;n generalizada es que est&#225; bien embolatada. Hay un gran sentimiento colectivo de abandono, e indignaci&#243;n. A trav&#233;s de la gobernaci&#243;n se han pagado ya tres meses de subsidio de ...",
+      "link": "https://www.eldiario.com.co/opinion/donde-esta-hoy-la-reconstruccion-de-pereira/",
+      "medio": "El Diario",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Sb1WXMnLrOqwagSOPr10Vw&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "Vocero presidencial anunci&#243; el operativo de seguridad vial para Navidad y A&#241;o Nuevo",
@@ -316,6 +370,15 @@
       "fecha": "2026-12-15T00:40:00.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Damnificados del terremoto en Pereira denuncian alzas de hasta el 40 % en servicios p&#250;blicos",
+      "resumen": "Los afectados cuestionan la falta de alivios econ&#243;micos en medio de las p&#233;rdidas que dej&#243; la emergencia y aseguran que los incrementos en las facturas agravan su situaci&#243;n financiera.",
+      "link": "https://caracol.com.co/2026/12/15/damnificados-del-terremoto-en-pereira-denuncian-alzas-de-hasta-el-40-en-servicios-publicos/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-12-14T22:51:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.vJOLex4YKX6s66NbrP-GUA&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "#ElFiltro: es falso que el presidente Abelardo De la Espriella construyó y entregó en tres meses la cárcel de Riohacha - El Tiempo",
@@ -657,69 +720,6 @@
       "medio": "Pulzo",
       "fecha": "2026-12-04T09:50:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.WNP5jXJ3MIoPwCwJXVENlA&pid=News",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Abelardo De La Espriella adoptó “El Tigre” como su nuevo usuario oficial en redes sociales - IFM Noticias",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQYnM5SHExQnhLaW45WkgyLTV6OElQd2FHb3BTQlE1TVdyd2YzN2t0Yzk4amRfWFM0QUM1UFowb3h6Rlc2R0lvNkQ5STRrQXFVNzhkX3NHU1ZHYnRTNHF2dXdPaXlyV2Uwb2xWR2laeWl1dTNoajVUem04NlhiT2Yxck90NTRCU0tWNFpnSHhPZDY1TXM0eTM2X3ZuQl",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYnM5SHExQnhLaW45WkgyLTV6OElQd2FHb3BTQlE1TVdyd2YzN2t0Yzk4amRfWFM0QUM1UFowb3h6Rlc2R0lvNkQ5STRrQXFVNzhkX3NHU1ZHYnRTNHF2dXdPaXlyV2Uwb2xWR2laeWl1dTNoajVUem04NlhiT2Yxck90NTRCU0tWNFpnSHhPZDY1TXM0eTM2X3ZuQldTTXlaYmZ0SXRKS0J3Wk1CYldGLWxtZkhlRXhPNElSbEpDdw?oc=5",
-      "medio": "IFM Noticias",
-      "fecha": "2026-12-03T17:15:22.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Desmiente Calimaya detención del presidente municipal Omar Sánchez; García Harfuch corrige información - Plana Mayor",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPSU5acmNZZkx0M3JPUFl5RUtTcm9nUVFMWTdRNUl4dWVGNlByQUxaMDBGTU1FbVhYcFRDa3BlNmJxOEd3Vmc4YmJiTHFnX28tczN2MjFBczdHaGwwZTduRkFjQmUzSk9GSDJETkxCWnVZa01RVWF1NWh3UTNSdFpMQklScXhLVUw3ZHlGNDNmN2R0Q3I5ZUF3Q3FxSl",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSU5acmNZZkx0M3JPUFl5RUtTcm9nUVFMWTdRNUl4dWVGNlByQUxaMDBGTU1FbVhYcFRDa3BlNmJxOEd3Vmc4YmJiTHFnX28tczN2MjFBczdHaGwwZTduRkFjQmUzSk9GSDJETkxCWnVZa01RVWF1NWh3UTNSdFpMQklScXhLVUw3ZHlGNDNmN2R0Q3I5ZUF3Q3FxSlNEM0RsQTdWejF5SC1WUUE4d3ZBNXJoRmpTSGVIcjU2TklOREZVU3l4bkR3?oc=5",
-      "medio": "Plana Mayor",
-      "fecha": "2026-12-03T16:32:45.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "Los retos de la reconstrucci&#243;n en Pereira y Dosquebradas",
-      "resumen": "La reconstrucci&#243;n de Pereira y Dosquebradas enfrenta grandes retos tras el terremoto del 10 de agosto. El primer informe trimestral de la Veedur&#237;a Ciudadana a la Reconstrucci&#243;n de Risaralda (VERIS) di ...",
-      "link": "https://www.eldiario.com.co/noticias/colombia/reconstruccion/",
-      "medio": "El Diario",
-      "fecha": "2026-12-03T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.v689ou1x_d9PDeZX_cZtbw&pid=News",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Trump dice estar 'muy contento' con Hegseth y asegura que no pretende reemplazarlo - El Nuevo Herald",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUgxNVBzZkFkYmtZOUdoNEhkSjdIbnNOWTRORERxUGZrT3pfMHp5QkZVbEh5a2l1REhKbTF1X05aV1h3a3UzSmYwSmRlV2JXRXB4bHlYcG1qV1BockdfZFJmcVh5Y1dHRTRKZXQxUC0xUTBMRm0yN2ZaZ3RMcktxLdIBgAFBVV95cUxQemFqeWYtMGl1SlBSQVI4NH",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUgxNVBzZkFkYmtZOUdoNEhkSjdIbnNOWTRORERxUGZrT3pfMHp5QkZVbEh5a2l1REhKbTF1X05aV1h3a3UzSmYwSmRlV2JXRXB4bHlYcG1qV1BockdfZFJmcVh5Y1dHRTRKZXQxUC0xUTBMRm0yN2ZaZ3RMcktxLdIBgAFBVV95cUxQemFqeWYtMGl1SlBSQVI4NHlvUEo1M3Y5b1NHRld5ZWNlX0wwU2htR202ZzlaSUZwVWsyZUZ1WGNUMlQ1ejc0cnRDZ0lXMU5kY1NpbklIRnY1QmtEc3ZWVTc0YTEyR3pCbXFJSHRHbFFfb2lWdE96VnlISzZBR0dlbw?oc=5",
-      "medio": "El Nuevo Herald",
-      "fecha": "2026-12-03T15:04:43.000Z",
-      "imagen": "",
-      "tema": "Presidencia desmiente noticia falsa"
-    },
-    {
-      "titulo": "Detector: 76% de los exFarc que firmaron el Acuerdo est&#225;n desmovilizados",
-      "resumen": "Los 10 a&#241;os del Acuerdo con las Farc han generado controversias y desinformaci&#243;n. Estas son algunas respuestas con datos verificados.",
-      "link": "https://www.lasillavacia.com/detector-de-mentiras/detector-77-de-los-exfarc-que-firmaron-el-acuerdo-estan-desmovilizados/",
-      "medio": "La Silla Vac&#237;a",
-      "fecha": "2026-12-03T14:53:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.VKdwj-hd8Pr_1fSqbekcGA&pid=News",
-      "tema": "Detector de mentiras Presidencia Colombia"
-    },
-    {
-      "titulo": "Gerente del Fondo Milagro anuncia que en 10 d&#237;as se reactivar&#225;n las demoliciones en Pereira.",
-      "resumen": "La reactivaci&#243;n de las demoliciones representa uno de los compromisos m&#225;s esperados por las m&#225;s de 60 mil familias damnificadas por el terremoto en Pereira, especialmente por aquellas que contin&#250;an ...",
-      "link": "https://caracol.com.co/2026/12/03/gerente-del-fondo-milagro-anuncia-que-en-10-dias-se-reactivaran-las-demoliciones-en-pereira/",
-      "medio": "Caracol Radio",
-      "fecha": "2026-12-03T10:09:00.000Z",
-      "imagen": "",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "Amarilo aportará a la reconstrucción de Pereira y Dosquebradas con 3.380 viviendas y recursos para nuevo POT - Valora Analitik",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcDhleF9yaGRuRklDOERqeTJyS2VGWHdtVy1lV0VvSE9YQ1ZtN0pjQi1EcTV5WjJraE1nM0hhSm01SDlodDQ3WXZJREx0UmMtTTlfUWFaTm5VVW1seEhXUDdxRUdUYkVuc1BjUWVqVUp4YjBMUV9DR3h4VHNrWm00aFlZTmY1Vk5GWHZrZzRNRVpFN3F5akhQVGJkRW",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcDhleF9yaGRuRklDOERqeTJyS2VGWHdtVy1lV0VvSE9YQ1ZtN0pjQi1EcTV5WjJraE1nM0hhSm01SDlodDQ3WXZJREx0UmMtTTlfUWFaTm5VVW1seEhXUDdxRUdUYkVuc1BjUWVqVUp4YjBMUV9DR3h4VHNrWm00aFlZTmY1Vk5GWHZrZzRNRVpFN3F5akhQVGJkRWJZa1JSbHU2YjFvSm9FZXBDbjJvOVhuMk9ZNjVaZ2UtcTJrcUx0di1EUjV1NGV6U0JtcUZUWmItaFNXSdIB3AFBVV95cUxNX2NmdTQyeDR6ZzI1RUFnS1RiUG1ILTEwZ3M0dklLNGx3c1N5UGpmM1NWSlFlZHU5WnZMSE5rRm5mX2NLQWVaTlhMdjBESXR0RE5TQlgxcnpKSlRSSjRzSW5BcF9xSzl6dUxkZEllYWR0X1NJa3hYd3lnbWZPcmd2aXoyOW1ad0RCUlhqbXAzckw5ZW1FSUsyRjNVYzBNczk5ZTVpT3VlUHpka3d2YlBDRmZxVF9iNzBLOGhWdk9EN0t1T0tWYUdIMzQyeTRCQ251X2t5QVBTbWlTRmlW?oc=5",
-      "medio": "Valora Analitik",
-      "fecha": "2026-12-02T23:00:00.000Z",
-      "imagen": "",
       "tema": "comisiones reconstrucción Pereira"
     }
   ]
