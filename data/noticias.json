@@ -1,13 +1,58 @@
 {
-  "actualizado": "2026-12-22T17:07:03.080Z",
+  "actualizado": "2026-12-22T22:20:02.834Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Presidencia confirmó que Abelardo de la Espriella y la primera dama Ana Lucía Pineda se someterán a exámenes médicos: por qué motivo - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxNZHY0TXhLYldUZUNpamNEejZEUTRpcVNQMENVUjgxU2p0MlRwSVdOVHRfNkQydzN6WUlaWGo5a1VjS2FKT2lORHZrQWVZTE9fc1Q4eGZHR0lWQzlVdXZDbTlkVjJiTWhUc3RvUG9TY1h6SDVJazBhN1EwOTNXbVJ0UlN3MlpPLUlVYUNnMFhkTm5wT2p6NTlFSm4wRj",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZHY0TXhLYldUZUNpamNEejZEUTRpcVNQMENVUjgxU2p0MlRwSVdOVHRfNkQydzN6WUlaWGo5a1VjS2FKT2lORHZrQWVZTE9fc1Q4eGZHR0lWQzlVdXZDbTlkVjJiTWhUc3RvUG9TY1h6SDVJazBhN1EwOTNXbVJ0UlN3MlpPLUlVYUNnMFhkTm5wT2p6NTlFSm4wRjFTUGxRa0wweC1xdkJSMl80M2h3SVlDa3ZVM2xKVTBQWExQMUV3SFNCeXJzV2lITktZdjh6dHgyNVNXMzAyOWhyQ3BLV1BkeFpEN1lPc2tlaTdzbTIxN2FUWjMxd21RN3NjOU1RcHNEY0VRQdIBogJBVV95cUxNRFkxLTcwRlZCLWVFSm9DTVBCVWtSS0hXTFJzNmNtTzdRQnZSdUNjLTVaWDZCMUczdEdjX2Z6WU04bGxzQXJzTU1UY2NmLTBMc2hVMnRqNHBKb0R6TEFuT2dCWkVYWTFKUlFPMmpXRE8zQTdLX2lGWWFVbTZiZ0EtQ0tLNWw2RzlOdFBTck9WM3JlbXBybDlxR0VPQUFCb0tIVlpsYUd3ZHBMNDBYMWRHVl9fWGV6RWZIQzVwUHBzcnFxaWE5RGhvRVRaa01UR1pQZFpBeTA4Vk9id1NsV0VKY2xUMjBVd3JLR0g3MmVxeGxHT1ZKSUNmMDZMWXZNRy12Tk5RWWlIb2p3SV9FTGFkLUNPUVZHbGMyWG5SZFVFTnc2UQ?oc=5",
+      "medio": "Infobae",
+      "fecha": "2026-12-22T15:21:59.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Vocero del Gobierno denuncia presunta manipulaci&#243;n de videos con inteligencia artificial para atacar a De la Espriella",
+      "resumen": "Miller Soto comparti&#243; dos videos y denunci&#243; una presunta manipulaci&#243;n con inteligencia artificial de grabaciones del presidente Abelardo de la Espriella.",
+      "link": "https://www.msn.com/es-co/noticias/otras/vocero-del-gobierno-denuncia-presunta-manipulaci%C3%B3n-de-videos-con-inteligencia-artificial-para-atacar-a-de-la-espriella/ar-AA2k9YB7",
+      "medio": "Publimetro Colombia on MSN",
+      "fecha": "2026-12-22T14:01:27.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.dCPp2tsZBjwdGqcPAwjKmg&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
     {
       "titulo": "Nuevo corte de cuentas de la liquidación del Ministerio de Igualdad: casi $700.000 millones fueron reportados - Infobae",
       "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNllKX3JfN3ExeXE4RnFRb3VpellvZENBdmxvLWRLeHJ6dmRJRjdqbVdoemxYTEtuRG1ETlhvVUtzSmRwQkdrbXhVUElTOUYwbmJjdTM2cVFNbTlRbTUyNTJYNW5nX0NaamFUM2ZfazRRVEFUZS16cl9sc0p2TkMyVmtKMi1CY19salFKY2lzZjk3WG1Ja25YZ19CSj",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNllKX3JfN3ExeXE4RnFRb3VpellvZENBdmxvLWRLeHJ6dmRJRjdqbVdoemxYTEtuRG1ETlhvVUtzSmRwQkdrbXhVUElTOUYwbmJjdTM2cVFNbTlRbTUyNTJYNW5nX0NaamFUM2ZfazRRVEFUZS16cl9sc0p2TkMyVmtKMi1CY19salFKY2lzZjk3WG1Ja25YZ19CSjNrNUN5YVpZa0dlWVBhUzV5dEhuYlJCeVF5M3dhNFZ0cTE0d1N6QURkOWRTM0VXODVndjFEYkdXT2lDTlpmemVoZkozWVBUN1Q1UdIBgAJBVV95cUxQZTlnS0FHRC1haHBHLV9YbjlleUVEUEhtM2ZJT2FQUmZzMHIyajNUcmxTUXFIWkVGUlJCaHlUWjAwbVJBY3ZNZWg4YmRDWTlhbXpLeDBZbzA0NWJiY3U1Uk9WMFRnM1BWcV9RZGRyQ3RBQ3hHY2F5UWdXUzl5ejRzNXM2aURSdGVuZ3JKVnhVN1Jmc1lVb25Bem5ZQnN5NVRiVlJremstc2ktbEdEbTk1T0dPYXNPQk5zU2ZEcnJWUEdxcGRYZDRoc0tnSHQ5NGJkUnlGUFBJUzdvN3FENkhLU1lONTh2bUJ5Y0E4aC00OUJnNS1sSS1QUnh3UG5rOF80?oc=5",
       "medio": "Infobae",
       "fecha": "2026-12-22T12:39:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Restrepo representar&#225; a Colombia en encuentro del Escudo de las Am&#233;ricas en Estados Unidos",
+      "resumen": "El presidente Abelardo de la Espriella design&#243; a su vicepresidente, Jos&#233; Manuel Restrepo, como el representante de Colombia en la reuni&#243;n de l&#237;deres del Escudo de las Am&#233;ricas que se realizar&#225; el pr&#243;x ...",
+      "link": "https://www.elespectador.com/politica/restrepo-representara-a-colombia-en-encuentro-del-escudo-de-las-americas-en-estados-unidos/",
+      "medio": "El Espectador",
+      "fecha": "2026-12-22T12:26:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.0_Y15HyAPak9tWvtozrBNA&pid=News",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Los tenemos pillaos: Gobierno se pronuncia por nueva estrategia del petrismo contra el presidente Abelardo de la Espriella",
+      "resumen": "El Gobierno del presidente Abelardo De La Espriella evidenci&#243; la nueva modalidad de ataque de un sector de la izquierda contra la actual administraci&#243;n: editar y manipular videos en redes sociales, lo ...",
+      "link": "https://www.msn.com/es-co/noticias/otras/los-tenemos-pillaos-gobierno-se-pronuncia-por-nueva-estrategia-del-petrismo-contra-el-presidente-abelardo-de-la-espriella/ar-AA2k9cCK",
+      "medio": "Semana on MSN",
+      "fecha": "2026-12-22T11:56:33.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.wiZ2h8bPIyQ2tAGzpPrlKA&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Presidencia confirm&#243; que Abelardo de la Espriella y la primera dama Ana Luc&#237;a Pineda se someter&#225;n a ex&#225;menes m&#233;dicos: por qu&#233; motivo",
+      "resumen": "De acuerdo con informaci&#243;n oficial, ambos reciben evaluaciones anuales y vuelvo a sus actividades en la tarde de este martes tras la jornada ...",
+      "link": "https://www.infobae.com/colombia/2026/12/22/presidencia-confirmo-que-abelardo-de-la-espriella-y-la-primera-dama-ana-lucia-pineda-se-someteran-a-examenes-medicos-por-que-motivo/",
+      "medio": "Infobae",
+      "fecha": "2026-12-22T06:59:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
     },
@@ -36,6 +81,15 @@
       "medio": "Infobae",
       "fecha": "2026-12-21T22:24:00.000Z",
       "imagen": "",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Petro tom&#243; decisi&#243;n sobre se&#241;alamientos de De la Espriella en su contra; le puso plazo",
+      "resumen": "&#191;Qu&#233; le exigi&#243; Gustavo Petro a De la Espriella y qu&#233; pasar&#225; si no se retracta? Estos son los se&#241;alamientos que desataron la controversia.",
+      "link": "https://www.pulzo.com/nacion/gustavo-petro-exigio-espriella-retractarse-por-acusaciones-su-contra-PP5385853",
+      "medio": "Pulzo",
+      "fecha": "2026-12-21T18:03:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.NX3Kwox83XO2tkvNsUEuYA&pid=News",
       "tema": "infopresidencia"
     },
     {
@@ -111,15 +165,6 @@
       "tema": "infopresidencia"
     },
     {
-      "titulo": "Canciller&#237;a adelanta plan de 'rescate' paralos colombianos prisioneros en Ucrania",
-      "resumen": "Una delegaci&#243;n diplom&#225;tica recorri&#243; m&#225;s de 21.000 kil&#243;metros para verificar las condiciones de los colombianos privados de la libertad en Ucrania (@infopresidencia/X) ...",
-      "link": "https://www.infobae.com/video/politica/cancilleria-adelanta-plan-de-rescate-paralos-colombianos-prisioneros-en-ucrania/zpC9AOG2/",
-      "medio": "Infobae",
-      "fecha": "2026-12-20T16:00:00.000Z",
-      "imagen": "",
-      "tema": "infopresidencia"
-    },
-    {
       "titulo": "&#191;D&#243;nde est&#225; hoy la reconstrucci&#243;n de Pereira?",
       "resumen": "La percepci&#243;n generalizada es que est&#225; bien embolatada. Hay un gran sentimiento colectivo de abandono, e indignaci&#243;n. A trav&#233;s de la gobernaci&#243;n se han pagado ya tres meses de subsidio de ...",
       "link": "https://www.eldiario.com.co/opinion/donde-esta-hoy-la-reconstruccion-de-pereira/",
@@ -127,6 +172,15 @@
       "fecha": "2026-12-20T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Sb1WXMnLrOqwagSOPr10Vw&pid=News",
       "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "Canciller&#237;a adelanta plan de 'rescate' paralos colombianos prisioneros en Ucrania",
+      "resumen": "Una delegaci&#243;n diplom&#225;tica recorri&#243; m&#225;s de 21.000 kil&#243;metros para verificar las condiciones de los colombianos privados de la libertad en Ucrania (@infopresidencia/X) ...",
+      "link": "https://www.infobae.com/video/politica/cancilleria-adelanta-plan-de-rescate-paralos-colombianos-prisioneros-en-ucrania/zpC9AOG2/",
+      "medio": "Infobae",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
     },
     {
       "titulo": "Vocero presidencial anunci&#243; el operativo de seguridad vial para Navidad y A&#241;o Nuevo",
@@ -145,6 +199,15 @@
       "fecha": "2026-12-19T17:21:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.vQ9Qa2KA-nDZYrYrxJUkhQ&pid=News",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Minvivienda pone la primera piedra de macroproyecto de vivienda de inter&#233;s social para la reconstrucci&#243;n de Pereira",
+      "resumen": "La reconstrucci&#243;n de Pereira avanza con una inversi&#243;n de $5.167 millones para construir 30 viviendas de inter&#233;s prioritario en la Ciudadela Gonzalo Vallejo Restrepo, destinadas a las familias que ...",
+      "link": "https://www.minvivienda.gov.co/sala-de-prensa/minvivienda-pone-la-primera-piedra-de-macroproyecto-de-vivienda-de-interes-social-para-la-reconstruccion-de-pereira",
+      "medio": "Minvivienda",
+      "fecha": "2026-12-19T12:49:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.pbSWvNEz9msWTX02_Kbjnw&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "De La Espriella dialog&#243; con Ucrania e Israel sobre defensa y sistemas antidrones",
@@ -297,6 +360,15 @@
       "medio": "Infobae",
       "fecha": "2026-12-16T13:09:00.000Z",
       "imagen": "",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "As&#237; fue la captura del alcalde de Sincelejo, Yahir Acu&#241;a: Presidencia comparti&#243; el video del momento",
+      "resumen": "En las redes oficiales del Ejecutivo se comparti&#243; la grabaci&#243;n de la detenci&#243;n. El mandatario local fue conducido a las instalaciones de la Polic&#237;a de la capital de Sucre.",
+      "link": "https://www.elheraldo.co/colombia/2026/12/16/asi-fue-la-captura-del-alcalde-de-sincelejo-yahir-acuna-presidencia-compartio-el-video-del-momento/",
+      "medio": "El Heraldo",
+      "fecha": "2026-12-16T12:19:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.4984iJE44gmeoPLqYxNr9w&pid=News",
       "tema": "infopresidencia"
     },
     {
@@ -471,21 +543,21 @@
       "tema": "comisiones reconstrucción Pereira"
     },
     {
-      "titulo": "Petro defendi&#243; lagrimas de capturados por atentado a De la Espriella; asegur&#243; que todo es “falso”",
-      "resumen": "Un nuevo enfrentamiento entre el expresidente Gustavo Petro y el presidente Abelardo de la Espriella se desat&#243; este lunes 14 de diciembre, luego de que el mandatario se pronunciara sobre las l&#225;grimas ...",
-      "link": "https://www.publimetro.co/noticias/2026/12/15/petro-defendio-lagrimas-de-capturados-por-atentado-a-de-la-espriella-aseguro-que-todo-es-falso/",
-      "medio": "Publimetro",
-      "fecha": "2026-12-14T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-ZqecpwijHmQB3ATxEGYiQ&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
       "titulo": "\"Ha menoscabado la confianza\": gobierno De la Espriella sobre embajador chino Jingyang",
       "resumen": "La Canciller&#237;a emiti&#243; un comunicado rechazando el actuar del embajador al referirse a algunas autoridades nacionales.",
       "link": "https://www.elespectador.com/politica/ha-menoscabado-la-confianza-gobierno-de-la-espriella-sobre-embajador-chino-jingyang/",
       "medio": "El Espectador",
       "fecha": "2026-12-14T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.fvuwaFONVZ1EMB6dxo-wlA&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Petro defendi&#243; lagrimas de capturados por atentado a De la Espriella; asegur&#243; que todo es “falso”",
+      "resumen": "Un nuevo enfrentamiento entre el expresidente Gustavo Petro y el presidente Abelardo de la Espriella se desat&#243; este lunes 14 de diciembre, luego de que el mandatario se pronunciara sobre las l&#225;grimas ...",
+      "link": "https://www.publimetro.co/noticias/2026/12/15/petro-defendio-lagrimas-de-capturados-por-atentado-a-de-la-espriella-aseguro-que-todo-es-falso/",
+      "medio": "Publimetro",
+      "fecha": "2026-12-14T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-ZqecpwijHmQB3ATxEGYiQ&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -648,78 +720,6 @@
       "medio": "El Tiempo on MSN",
       "fecha": "2026-12-10T09:14:59.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.kvh9xsKlo-b1p9u-qG1lPw&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "De la Espriella reaparece en Barranquilla tras atentado en Pasto y encabeza conmemoración del Día Internacional de los Derechos Humanos: esto fue lo que dijo - NTN24",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirgJBVV95cUxPRUk5V0xORFpndU9DbFlEVUs1WDN3cWpDbHkxcWxzMWVuX05tOTJDVEx2TVpMdjVkaWhVSUVzZ1kzalp0aHo4a2prdFZFa2gwQnFkTWtFazlsZ0ozblJHLUxVamtHM09nb0pVOHF0cjhnbzc0c0ZxQ2pSeU4wb0NoS0JhRWNiMm9UWWhTR0RXV0RGVUxfcEFBNGpWWm",
-      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPRUk5V0xORFpndU9DbFlEVUs1WDN3cWpDbHkxcWxzMWVuX05tOTJDVEx2TVpMdjVkaWhVSUVzZ1kzalp0aHo4a2prdFZFa2gwQnFkTWtFazlsZ0ozblJHLUxVamtHM09nb0pVOHF0cjhnbzc0c0ZxQ2pSeU4wb0NoS0JhRWNiMm9UWWhTR0RXV0RGVUxfcEFBNGpWWmFEWUdLNWdnQlRKa3J2V0tiazRheFg2UlJEbEFfVjhDdEQ4ZGdBRi1zSWxZeENNV3NjS2pNekZSblpOaXlyZXY4Q2NNa0oydXcxaFNlY1RhdkR5Z3JRWG9WakpYWUhjbWhaeWl4dG5xY1pBOG5PejFvbndtYjA2S2pyTXFKbDh6WGtVR0RGRzNhcjIyUXE2Q3hXUdIBrgJBVV95cUxOZ3dhdTBwRkRqX3dHYTByTEw5M0EzbGxDYTUxTTk3MUpyQjdWY0MxdEwyVHU5Mm01RWtfaGFvdHlsZVVVa1NzdnlpZGNjRExVSGN6N2Eyd0NsajNHZWt0UjFLalp5Mm5kSDMwQ0YxVVJHRDdjVU5zWl84MWZiR0dVOWJTUUJ3YnhWREhWZkdrcld4ak5nQkVYWWpfb3VWVnBBS2xMdWQwa09JM3NvbHlZSmtIQTV4b1dDXzVOSS1hbDBrODhWYTQ5aVN1Z3g2MWJKb2tNS2hQMDE3WEw0V0FLa0hkT0VMTXhGLV8wYzBtb2N5clFEYzU1alBLSWtNTVFjbFZjdmkxbXprTlJ3ajlSVDg0dkxYMnBsZ08xY014Z2YzNnVReWZSbFZDQXF0UQ?oc=5",
-      "medio": "NTN24",
-      "fecha": "2026-12-10T08:00:00.000Z",
-      "imagen": "",
-      "tema": "infopresidencia"
-    },
-    {
-      "titulo": "Gobernador de Nari&#241;o responde a De la Espriella tras choque durante reuni&#243;n en Pasto",
-      "resumen": "Luis Alfonso Escobar denunci&#243; actos \"intimidatorios\" durante encuentro oficial con el presidente Abelardo de la Espriella.",
-      "link": "https://www.elespectador.com/politica/gobernador-de-narino-luis-alfonso-escobar-respondio-al-presidente-abelardo-de-la-espriella-tras-choque-en-reunion-en-pasto-narino/",
-      "medio": "El Espectador",
-      "fecha": "2026-12-10T04:02:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.zaNUndtJOXojxaj3nCaC3w&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Presidente lanza advertencia sobre bloqueos en la v&#237;a Panamericana",
-      "resumen": "El presidente destaca la importancia de la seguridad panamericana y la coordinaci&#243;n con las fuerzas militares para evitar bloqueos y garantizar el libre tr&#225;nsito (@infopresidencia/X) ...",
-      "link": "https://www.infobae.com/video/politica/presidente-lanza-advertencia-sobre-bloqueos-en-la-via-panamericana/THatRWHE/",
-      "medio": "Infobae",
-      "fecha": "2026-12-09T14:36:00.000Z",
-      "imagen": "",
-      "tema": "infopresidencia"
-    },
-    {
-      "titulo": "Cu&#225;nto espera para echar a este esbirro de su pa&#237;s?”: congresista Carlos Gim&#233;nez pide a De la Espriella expulsar al embajador de Cuba en Bogot&#225;",
-      "resumen": "Tras un cruce en redes sociales sobre la libertad religiosa en la isla, el representante republicano solicit&#243; retirar las credenciales a Carlos de ...",
-      "link": "https://www.ntn24.com/noticias-actualidad/cuanto-espera-para-echar-a-este-esbirro-de-su-pais-congresista-carlos-gimenez-pide-a-de-la-espriella-expulsar-al-embajador-de-cuba-en-bogota-672296",
-      "medio": "NTN24",
-      "fecha": "2026-12-09T08:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.R7RbZo_r0RPx2FMtWknxVA&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "El presidente se enoj&#243; con el gobernador de Nari&#241;o",
-      "resumen": "El presidente Abelardo de la Espriella reprendi&#243; p&#250;blicamente al gobernador de Nari&#241;o, Luis Alfonso Escobar, durante un acto oficial realizado en Pasto (@infopresidencia/X) ...",
-      "link": "https://www.infobae.com/video/politica/el-presidente-se-enojo-con-el-gobernador-de-narino/ZZfwwbz1/",
-      "medio": "Infobae",
-      "fecha": "2026-12-08T16:01:00.000Z",
-      "imagen": "",
-      "tema": "infopresidencia"
-    },
-    {
-      "titulo": "De la Espriella pide c&#225;rcel para Juliana Guerrero tras su aparici&#243;n en los premios Caf&#233; y Pol&#237;tica",
-      "resumen": "El presidente cuestion&#243; la presencia de la joven en un evento p&#250;blico y la compar&#243; con Emilio Tapia.",
-      "link": "https://www.msn.com/es-co/noticias/other/de-la-espriella-pide-c%C3%A1rcel-para-juliana-guerrero-tras-su-aparici%C3%B3n-en-los-premios-caf%C3%A9-y-pol%C3%ADtica/ar-AA2iYJjK",
-      "medio": "Portafolio on MSN",
-      "fecha": "2026-12-06T08:35:17.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.WqOzVtO_9Lcj2GR1z-xU_g&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "La CUT desmiente convocatoria a paro nacional para el año 2027: “No ha tomado ninguna decisión institucional” - Revista Semana",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYWJSeGFDMHhrbEJJaW9OdTBKQ240ajQ1WkZKYmJxVFZtR25BZXpsUDFyanVIeUNKOTctR3RqZ1ZBaWFnRXJoNS1GeGxkVWg0RDU4MGItVEtwRTdQTGsxTE9LbWpiMzBYVkE1dGQ1TmdrdVJxcXNxdDNMYXhBN2FpUUFnbU9VMktKQ1JJd2s1SnRNdDgzUzZuRXA4LV",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYWJSeGFDMHhrbEJJaW9OdTBKQ240ajQ1WkZKYmJxVFZtR25BZXpsUDFyanVIeUNKOTctR3RqZ1ZBaWFnRXJoNS1GeGxkVWg0RDU4MGItVEtwRTdQTGsxTE9LbWpiMzBYVkE1dGQ1TmdrdVJxcXNxdDNMYXhBN2FpUUFnbU9VMktKQ1JJd2s1SnRNdDgzUzZuRXA4LVl5cl9mbXp0YW85R2FfVEhIZW15VVF1RFZwM2M4bzZVMXhPYmFOSjRuN2lSUV9xX2R6bm11ZHBlOGNJdWNQRFF5SHk2Tmk5ZjVuU0hJQndj0gHwAUFVX3lxTFBVdU9OcXZmZGwxRUI0YjdyV21iMGtxMV9feUR4RGNjd0ZiWWVLT1lGblhqcTNaY0xUQVZsMG5RaXQydFh3N09SMjNGbVVMdHV5Y3dyak55ZE1aNlZMNldheVlCVFI0RG5PVVBpQjRNR3NJX0xydnM4dHJnSnR5LW9XempXZ1luRkZ6SmRQTnh4enlKNGh2aUwwbExjdTBIR0FQdDQyOWdOVHlvSEE4eEVZTkt5ekdEWVZFTFkzUWdVODEwbzZQdU9hMnpfUG1FcDlNYzJ5UkFBT0VZZVlLR3BZaWRfRlFiYUpQTWNIZy02bQ?oc=5",
-      "medio": "Revista Semana",
-      "fecha": "2026-12-06T08:00:00.000Z",
-      "imagen": "",
-      "tema": "Vocería Presidencia desmiente"
-    },
-    {
-      "titulo": "El presidente de la Espriella solicit&#243; que Juliana Guerrero sea encarcelada",
-      "resumen": "La condena contra Guerrero fue de 36 meses de prisi&#243;n, luego de que un juez avalara el preacuerdo que suscribi&#243; con la Fiscal&#237;a por el delito de fraude procesal ...",
-      "link": "https://www.msn.com/es-co/noticias/other/el-presidente-de-la-espriella-solicit%C3%B3-que-juliana-guerrero-sea-encarcelada/ar-AA2iYVqh",
-      "medio": "Asuntos Legales on MSN",
-      "fecha": "2026-12-06T07:28:13.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.cGz3S9dzZafJ5qfblUlqbA&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
