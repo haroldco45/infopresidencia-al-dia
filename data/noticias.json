@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-23T17:06:48.438Z",
+  "actualizado": "2026-12-23T22:05:12.638Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Audio de Cerimedo y Rodrigo Paz sobre fraude en Colombia fue creado con IA",
+      "resumen": "A la fecha no hay evidencia de que Cerimedo participara en la campa&#241;a de De la Espriella. El audio fue creado con IA.",
+      "link": "https://www.lasillavacia.com/detector-de-mentiras/falso/audio-de-cerimedo-y-rodrigo-paz-sobre-fraude-en-colombia-fue-creado-con-ia/",
+      "medio": "La Silla Vac&#237;a",
+      "fecha": "2026-12-23T11:09:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.KImLj8Hv_tpzvBe1Z3xMXQ&pid=News",
+      "tema": "Detector de mentiras Presidencia Colombia"
+    },
     {
       "titulo": "Ministerio de Vivienda impulsa macroproyecto de vivienda de inter&#233;s social para la reconstrucci&#243;n de Pereira",
       "resumen": "BusinessCol.com Noticias. Ministerio de Vivienda impulsa macroproyecto de vivienda de inter&#233;s social para la reconstrucci&#243;n de Pereira Negocios con Colombia. Econom&#237;a, Empresas, Comex y m&#225;s BusinessCo ...",
@@ -711,15 +720,6 @@
       "medio": "El Espectador",
       "fecha": "2026-12-13T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.58EDq3fViTjBmbYEKZMNGA&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Cronolog&#237;a de c&#243;mo escal&#243; el choque entre el presidente Abelardo De La Espriella y el abogado Jhonny Mercado",
-      "resumen": "As&#237; se gest&#243; el choque p&#250;blico entre el mandatario y el penalista nacido en la capital del Atl&#225;ntico.",
-      "link": "https://www.msn.com/es-co/noticias/otras/cronolog%C3%ADa-de-c%C3%B3mo-escal%C3%B3-el-choque-entre-el-presidente-abelardo-de-la-espriella-y-el-abogado-jhonny-mercado/ar-AA2jtCd3",
-      "medio": "El Tiempo on MSN",
-      "fecha": "2026-12-13T15:37:56.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.FzqZbimUfmI9hiZxzBCI_g&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
