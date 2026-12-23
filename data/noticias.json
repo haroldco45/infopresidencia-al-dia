@@ -1,7 +1,52 @@
 {
-  "actualizado": "2026-12-23T09:43:26.603Z",
+  "actualizado": "2026-12-23T17:06:48.438Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Ministerio de Vivienda impulsa macroproyecto de vivienda de inter&#233;s social para la reconstrucci&#243;n de Pereira",
+      "resumen": "BusinessCol.com Noticias. Ministerio de Vivienda impulsa macroproyecto de vivienda de inter&#233;s social para la reconstrucci&#243;n de Pereira Negocios con Colombia. Econom&#237;a, Empresas, Comex y m&#225;s BusinessCo ...",
+      "link": "https://www.businesscol.com/ministerio-de-vivienda-impulsa-macroproyecto-de-vivienda-de-interes-social-para-la-reconstruccion-de-pereira/",
+      "medio": "BusinessCol",
+      "fecha": "2026-12-23T07:40:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.7cVNjqEcz-6B8H3QzHUBEQ&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "Joven capturado en megaoperativo liderado por De la Espriella en C&#250;cuta denuncia ser v&#237;ctima de un “falso positivo judicial”",
+      "resumen": "Una grave denuncia se conoci&#243; en la ciudad de C&#250;cuta por parte de uno de los hombres capturados durante la operaci&#243;n N&#233;mesis, megaoperativo liderado por el ...",
+      "link": "https://hoydiariodelmagdalena.com.co/archivos/1317801/joven-capturado-en-megaoperativo-liderado-por-de-la-espriella-en-cucuta-denuncia-ser-victima-de-un-falso-positivo-judicial/",
+      "medio": "HOY DIARIO DEL MAGDALENA",
+      "fecha": "2026-12-23T07:27:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.HYY51mzJqk6pHtyRRrGRbA&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "De la Espriella no ir&#225; a la reuni&#243;n del Escudo de las Am&#233;ricas convocada por Trump",
+      "resumen": "El mandatario aleg&#243; su compromiso p&#250;blico de no salir del pa&#237;s. Medell&#237;n ser&#225; sede de la reuni&#243;n oficial el 27 y 28 de enero.",
+      "link": "https://www.vanguardia.com/colombia/2026/12/23/de-la-espriella-no-ira-a-la-reunion-del-escudo-de-las-americas-convocada-por-trump/",
+      "medio": "Vanguardia",
+      "fecha": "2026-12-23T06:31:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Colombia | De la Espriella no asistir&#225; a encuentro convocado por Trump y enviar&#225; a su vicepresidente",
+      "resumen": "El presidente de Colombia, Abelardo De La Espriella, no asistir&#225; a la reuni&#243;n de l&#237;deres del Escudo de las Am&#233;ricas convocada por su hom&#243;logo estadounidense, Donald Trump, para el pr&#243;ximo 29 de diciem ...",
+      "link": "https://www.nodal.am/2026/12/colombia-de-la-espriella-no-asistira-a-encuentro-convocado-por-trump-y-enviara-a-su-vicepresidente/",
+      "medio": "NODAL",
+      "fecha": "2026-12-23T04:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.KzgKBwX8L61sKnpDHAkY0A&pid=News",
+      "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Gobierno rechaza orden de la JEP contra la ministra de Minas: “precedente absurdo”",
+      "resumen": "El vocero de la Presidencia, Miller Soto, rechaz&#243; la orden de arresto de la JEP contra la ministra de Mina, Mar&#237;a Nohem&#237; Arboleda.",
+      "link": "https://www.msn.com/es-co/noticias/politica/gobierno-rechaza-orden-de-la-jep-contra-la-ministra-de-minas-precedente-absurdo/ar-AA2kct5P",
+      "medio": "El Espectador on MSN",
+      "fecha": "2026-12-23T03:58:09.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.5rqrQ9gB3MXd2HRo1witxA&pid=News",
+      "tema": "infopresidencia"
+    },
     {
       "titulo": "Abelardo de la Espriella deleg&#243; en Jos&#233; Manuel Restrepo su participaci&#243;n en el Escudo de las Am&#233;ricas: “Tenemos un compromiso por la seguridad”",
       "resumen": "El encuentro convocado por Donald Trump se realizar&#225; el 29 de diciembre en Mar-a-Lago. La decisi&#243;n del mandatario colombiano responde a su compromiso de permanecer en territorio nacional y atender sus ...",
@@ -675,51 +720,6 @@
       "medio": "El Tiempo on MSN",
       "fecha": "2026-12-13T15:37:56.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.FzqZbimUfmI9hiZxzBCI_g&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Abogado Jhonny Mercado dice que hace más de 10 años destruyó pruebas falsas contra De La Espriella - Minuto60",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkt1d0k5U3hsWlhWS1p3aWlMNVc2Z3NLR0ZoRG5hVDlyaHNkRlJnaFVUZTFweEN2d1NWdURsQ2RrZThzVnNHblMyNTQtdklyNDNkZVhrWTBNYnI2cmxnd1BGd1djRkk0MmR0UFYzZGwxSEN4b2p1ZzRBY3luaGUwcUQ0d25SOFhTZTVrVUtjYkI5T2V3Y2xOTXlUY1",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkt1d0k5U3hsWlhWS1p3aWlMNVc2Z3NLR0ZoRG5hVDlyaHNkRlJnaFVUZTFweEN2d1NWdURsQ2RrZThzVnNHblMyNTQtdklyNDNkZVhrWTBNYnI2cmxnd1BGd1djRkk0MmR0UFYzZGwxSEN4b2p1ZzRBY3luaGUwcUQ0d25SOFhTZTVrVUtjYkI5T2V3Y2xOTXlUY1ZnWkhR?oc=5",
-      "medio": "Minuto60",
-      "fecha": "2026-12-12T19:34:37.000Z",
-      "imagen": "",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Estafa con falsos empleos: suplantan a De la Espriella, Uribe y presidente del Senado",
-      "resumen": "Honorio Henr&#237;quez denunci&#243; que desconocidos imitan su voz y utilizan nombres de figuras pol&#237;ticas para ofrecer falsos empleos y contratos estatales.",
-      "link": "https://www.vanguardia.com/colombia/2026/12/12/estafa-con-falsos-empleos-suplantan-a-de-la-espriella-uribe-y-presidente-del-senado/",
-      "medio": "Vanguardia",
-      "fecha": "2026-12-12T14:38:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.DDZyn0u0KOYynP5C7xa7ow&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Presidente del Senado denuncia suplantaci&#243;n de Uribe y De la Espriella para ofrecer cargos",
-      "resumen": "Honorio Henr&#237;quez denunci&#243; el uso de su imagen para ofrecer cargos en el Estado. Tambi&#233;n se usar&#237;an las de &#193;lvaro Uribe y Abelardo de la Espriella.",
-      "link": "https://www.msn.com/es-co/noticias/nacional/presidente-del-senado-denuncia-suplantaci%C3%B3n-de-uribe-y-de-la-espriella-para-ofrecer-cargos/ar-AA2jqxEB",
-      "medio": "El Espectador on MSN",
-      "fecha": "2026-12-12T10:53:46.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.X7DSnPbCzaQCVZljCj-4Ow&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Abogado barranquillero responde a se&#241;alamientos del presidente Abelardo De La Espriella",
-      "resumen": "En un comunicado el defensor Jhonny Mercado se&#241;ala que debates judiciales con Rub&#233;n Dar&#237;o Henao, padre del gerente del Fondo Milagro, entre otros, habr&#237;an generado lo expresado por el mandatario, de q ...",
-      "link": "https://www.bluradio.com/regiones/caribe/abogado-barranquillero-responde-a-senalamientos-del-presidente-abelardo-de-la-espriella-rg10",
-      "medio": "Blu Radio",
-      "fecha": "2026-12-12T08:34:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.DIRL5OaQ3PcNno4rlXAHdg&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Abogado Jhonny Mercado respondi&#243; a De La Espriella tras ser se&#241;alado de usar el nombre del mandatario para captar clientes",
-      "resumen": "El mandatario advirti&#243; que actuar&#225; “con total determinaci&#243;n ante las autoridades competentes cuando mi nombre sea utilizado indebidamente”.",
-      "link": "https://www.semana.com/politica/articulo/abogado-jhonny-mercado-le-respondio-al-presidente-de-la-espriella-tras-senalarlo-de-utilizar-su-nombre-para-captar-clientes/202640/",
-      "medio": "Semana",
-      "fecha": "2026-12-12T07:19:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.YEogbsJsowHcaIYWY5SE3g&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
