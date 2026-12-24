@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T17:10:58.642Z",
+  "actualizado": "2026-12-24T22:08:38.234Z",
   "total": 80,
   "noticias": [
     {
@@ -208,6 +208,15 @@
       "fecha": "2026-12-21T18:03:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.NX3Kwox83XO2tkvNsUEuYA&pid=News",
       "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Noticias Caracol no “ech&#243;” a la presentadora Mar&#237;a Luc&#237;a Fern&#225;ndez por cuestionar a De la Espriella",
+      "resumen": "La periodista se despidi&#243; de la presentaci&#243;n de la emisi&#243;n central del noticiero porque se jubil&#243;, pero seguir&#225; vinculada a otros proyectos en el canal. 3 datos clave: Circulan en redes sociales X ...",
+      "link": "https://colombiacheck.com/chequeos/noticias-caracol-no-echo-a-la-presentadora-maria-lucia-fernandez-por-cuestionar-a-de-la-espriella",
+      "medio": "colombiacheck",
+      "fecha": "2026-12-21T16:00:00.000Z",
+      "imagen": "",
+      "tema": "De la Espriella noticias falsas"
     },
     {
       "titulo": "Pereira tendr&#225; un colegio p&#250;blico con aislamiento s&#237;smico y monitoreo estructural: as&#237; avanza la reconstrucci&#243;n del San Nicol&#225;s",
@@ -660,21 +669,21 @@
       "tema": "comisiones reconstrucción Pereira"
     },
     {
-      "titulo": "Petro defendi&#243; lagrimas de capturados por atentado a De la Espriella; asegur&#243; que todo es “falso”",
-      "resumen": "Un nuevo enfrentamiento entre el expresidente Gustavo Petro y el presidente Abelardo de la Espriella se desat&#243; este lunes 14 de diciembre, luego de que el mandatario se pronunciara sobre las l&#225;grimas ...",
-      "link": "https://www.publimetro.co/noticias/2026/12/15/petro-defendio-lagrimas-de-capturados-por-atentado-a-de-la-espriella-aseguro-que-todo-es-falso/",
-      "medio": "Publimetro",
-      "fecha": "2026-12-14T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-ZqecpwijHmQB3ATxEGYiQ&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
       "titulo": "\"Ha menoscabado la confianza\": gobierno De la Espriella sobre embajador chino Jingyang",
       "resumen": "La Canciller&#237;a emiti&#243; un comunicado rechazando el actuar del embajador al referirse a algunas autoridades nacionales.",
       "link": "https://www.elespectador.com/politica/ha-menoscabado-la-confianza-gobierno-de-la-espriella-sobre-embajador-chino-jingyang/",
       "medio": "El Espectador",
       "fecha": "2026-12-14T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.fvuwaFONVZ1EMB6dxo-wlA&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Petro defendi&#243; lagrimas de capturados por atentado a De la Espriella; asegur&#243; que todo es “falso”",
+      "resumen": "Un nuevo enfrentamiento entre el expresidente Gustavo Petro y el presidente Abelardo de la Espriella se desat&#243; este lunes 14 de diciembre, luego de que el mandatario se pronunciara sobre las l&#225;grimas ...",
+      "link": "https://www.publimetro.co/noticias/2026/12/15/petro-defendio-lagrimas-de-capturados-por-atentado-a-de-la-espriella-aseguro-que-todo-es-falso/",
+      "medio": "Publimetro",
+      "fecha": "2026-12-14T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.-ZqecpwijHmQB3ATxEGYiQ&pid=News",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -712,15 +721,6 @@
       "fecha": "2026-12-14T08:36:05.000Z",
       "imagen": "http://www.bing.com/th?id=ORMS.3ee238d6675db3492f1e5923bb2a87de&pid=News",
       "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "El derecho a permanecer en el centro de Pereira",
-      "resumen": "La reconstrucci&#243;n del centro de Pereira puede terminar desplazando a quienes le dieron vida durante generaciones. El reto es renovar sin desarraigar a sus habitantes ...",
-      "link": "https://www.las2orillas.co/el-derecho-a-permanecer-en-el-centro-de-pereira/",
-      "medio": "Las2orillas",
-      "fecha": "2026-12-14T07:35:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.BNw5OozLX3pr9ODdod-z5A&pid=News",
-      "tema": "comisiones reconstrucción Pereira"
     }
   ]
 }
