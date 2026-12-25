@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-25T10:02:59.818Z",
+  "actualizado": "2026-12-25T17:19:39.364Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Se vienen cambios grandes para los colombianos: De la Espriella sancion&#243; debatida Ley de Rescate",
+      "resumen": "Abelardo de la Espriella sancion&#243; la Ley de Rescate Fiscal, que contempla cambios tributarios, ajustes al gasto p&#250;blico y facultades extraordinarias ...",
+      "link": "https://www.pulzo.com/economia/espriella-firmo-ley-rescate-fiscal-tendra-facultades-por-6-meses-PP5388298",
+      "medio": "Pulzo",
+      "fecha": "2026-12-24T18:46:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.c8xOaKKFnxsVhp2ZMLdjKw&pid=News",
+      "tema": "infopresidencia"
+    },
     {
       "titulo": "Gobierno y fundaciones entregan apartamentos en Pereira a familias damnificadas por el terremoto en Risaralda",
       "resumen": "Gobierno y fundaciones entregan viviendas en Risaralda a familias afectadas por el terremoto, avanzando en la reconstrucci&#243;n y apoyo social.",
@@ -711,15 +720,6 @@
       "medio": "estrelladigital.com.co",
       "fecha": "2026-12-14T13:20:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.b3W7GTd-bPwrJR-eQqtTzg&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Iv&#225;n Duque no llam&#243; “pir&#243;mano de la pol&#237;tica” a De la Espriella, sino a Petro",
-      "resumen": "Las palabras salen de una entrevista con Noticias Caracol de finales de noviembre, donde el expresidente respald&#243; la gesti&#243;n del actual gobierno en seguridad.",
-      "link": "https://colombiacheck.com/chequeos/ivan-duque-no-llamo-piromano-de-la-politica-a-de-la-espriella-sino-a-petro",
-      "medio": "ColombiaCheck",
-      "fecha": "2026-12-14T10:18:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.7elvW3fa1IlHknytB9hFpw&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
