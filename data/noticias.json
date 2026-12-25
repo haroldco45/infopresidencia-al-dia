@@ -1,7 +1,25 @@
 {
-  "actualizado": "2026-12-24T22:08:38.234Z",
+  "actualizado": "2026-12-25T02:43:42.207Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Gobierno y fundaciones entregan apartamentos en Pereira a familias damnificadas por el terremoto en Risaralda",
+      "resumen": "Gobierno y fundaciones entregan viviendas en Risaralda a familias afectadas por el terremoto, avanzando en la reconstrucci&#243;n y apoyo social.",
+      "link": "https://www.pulzo.com/economia/vivienda/reconstruccion-de-viviendas-en-risaralda-entrega-de-apartamentos-a-damnificados-en-pereira-PP5388254A",
+      "medio": "Pulzo",
+      "fecha": "2026-12-24T15:16:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Asfwsca3GkR8-9Qoqt7-mw&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "Pol&#233;mica por video de Abelardo de la Espriella: Gobierno denuncia manipulaci&#243;n con IA y Petro anuncia demanda por calumnia",
+      "resumen": "La circulaci&#243;n de un video de un mitin pol&#237;tico de 2022, en el que el hoy presidente Abelardo de la Espriella aparece haciendo fuertes declaraciones contra Gustavo Petro, desat&#243; un cruce de mensajes e ...",
+      "link": "https://www.elpais.com.co/politica/polemica-por-video-de-abelardo-de-la-espriella-gobierno-denuncia-manipulacion-con-ia-y-petro-anuncia-demanda-por-calumnia-2405.html",
+      "medio": "Diario El Pa&#237;s",
+      "fecha": "2026-12-24T13:50:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.y_gEDz_5FFWM6TxeAD2WIA&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
     {
       "titulo": "Detector: Semana no public&#243; portada de Penagos como personaje del a&#241;o",
       "resumen": "La imagen que circula en redes es falsa: suplanta a la revista y fue hecha o editada con IA. Semana eligi&#243; a Abelardo de la Espriella.",
@@ -702,24 +720,6 @@
       "medio": "ColombiaCheck",
       "fecha": "2026-12-14T10:18:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.7elvW3fa1IlHknytB9hFpw&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Alocuci&#243;n de Abelardo De La Espriella hoy 14 de diciembre: tres anuncios del presidente",
-      "resumen": "El presidente Abelardo de la Espriella hablar&#225; este lunes a las 8:00 p. m. en una alocuci&#243;n presidencial en la que abordar&#225; temas de seguridad, sobera ...",
-      "link": "https://www.minuto60.com/colombia/vivo-alocucion-abelardo-espriella-hoy-14-diciembre-link/20915",
-      "medio": "minuto60",
-      "fecha": "2026-12-14T09:19:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Jv5nv1yzkrBRIrS7Le61sA&pid=News",
-      "tema": "infopresidencia"
-    },
-    {
-      "titulo": "“Investiguen bien”: Capturada por el atentado contra De la Espriella llor&#243; y pidi&#243; esclarecer los hechos",
-      "resumen": "Una de las capturadas por el atentado contra el presidente Abelardo de la Espriella pidi&#243; investigar los hechos. La otra asegur&#243; ser inocente.",
-      "link": "https://www.msn.com/es-co/noticias/otras/investiguen-bien-capturada-por-el-atentado-contra-de-la-espriella-llor%C3%B3-y-pidi%C3%B3-esclarecer-los-hechos/ar-AA2jwHrp",
-      "medio": "Publimetro on MSN",
-      "fecha": "2026-12-14T08:36:05.000Z",
-      "imagen": "http://www.bing.com/th?id=ORMS.3ee238d6675db3492f1e5923bb2a87de&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
