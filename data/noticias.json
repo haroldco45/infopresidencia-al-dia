@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T22:05:48.678Z",
+  "actualizado": "2026-12-26T02:32:28.609Z",
   "total": 80,
   "noticias": [
     {
@@ -27,7 +27,7 @@
       "medio": "Diario El Pa&#237;s",
       "fecha": "2026-12-24T13:50:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.y_gEDz_5FFWM6TxeAD2WIA&pid=News",
-      "tema": "De la Espriella noticias falsas"
+      "tema": "Presidencia rechaza calumnia"
     },
     {
       "titulo": "Detector: Semana no public&#243; portada de Penagos como personaje del a&#241;o",
@@ -100,6 +100,15 @@
       "fecha": "2026-12-23T03:58:09.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.5rqrQ9gB3MXd2HRo1witxA&pid=News",
       "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Gustavo Petro niega haber estado \"mal\" el d&#237;a que mataron a Miguel Uribe: 'es una calumnia'",
+      "resumen": "El expresidente respondi&#243; a la declaraci&#243;n de la exdirectora del Dapre ante la Comisi&#243;n de Acusaci&#243;n de la C&#225;mara.",
+      "link": "https://www.lafm.com.co/politica/gustavo-petro-responde-angie-rodriguez-niega-consumo-drogas-el-dia-que-mataron-a-miguel-uribe-421103",
+      "medio": "La FM",
+      "fecha": "2026-12-22T22:43:00.000Z",
+      "imagen": "",
+      "tema": "Presidencia rechaza calumnia"
     },
     {
       "titulo": "Abelardo de la Espriella deleg&#243; en Jos&#233; Manuel Restrepo su participaci&#243;n en el Escudo de las Am&#233;ricas: “Tenemos un compromiso por la seguridad”",
@@ -214,7 +223,7 @@
       "resumen": "La intervenci&#243;n report&#243; fondos preservados y gastos reducidos por $695.682 millones, frente a un costo de $3.900 millones para desarrollar el procedimiento ordenado por la Corte Constitucional (@infop ...",
       "link": "https://www.infobae.com/video/colombia/informe-de-la-voceria-de-presidencia-sobre-la-liquidacion-del-ministerio-de-la-igualdad-en-colombia/xf9xzrYN/",
       "medio": "Infobae",
-      "fecha": "2026-12-22T04:09:00.000Z",
+      "fecha": "2026-12-22T00:27:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
     },
@@ -491,7 +500,7 @@
     {
       "titulo": "Dijin, de la Polic&#237;a Nacional, captur&#243; al alcalde de Sincelejo, Yahir Fernando Acu&#241;a Cardales",
       "resumen": "La movida se dio en las inmediaciones en un hotel de la calle 20 de la ciudad, justo frente a la sede de la Unidad de Reacci&#243;n Inmediata, URI ...",
-      "link": "https://www.msn.com/es-co/noticias/other/dijin-de-la-polic%C3%ADa-nacional-captur%C3%B3-al-alcalde-de-sincelejo-yahir-fernando-acu%C3%B1a-cardales/ar-AA2jIAE7",
+      "link": "https://www.msn.com/es-co/noticias/otras/dijin-de-la-polic%C3%ADa-nacional-captur%C3%B3-al-alcalde-de-sincelejo-yahir-fernando-acu%C3%B1a-cardales/ar-AA2jIAE7",
       "medio": "Asuntos Legales on MSN",
       "fecha": "2026-12-16T13:54:55.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.AGZIDTDwWAObOpUoGAmTvQ&pid=News",
@@ -711,15 +720,6 @@
       "medio": "Publimetro",
       "fecha": "2026-12-14T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.-ZqecpwijHmQB3ATxEGYiQ&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Es falso que Abelardo De la Espriella construy&#243; la c&#225;rcel",
-      "resumen": "En el centro del debate p&#250;blico reciente ha surgido una narrativa err&#243;nea que circula con fuerza en las redes sociales. Diversos usuarios y perfiles digitales h ...",
-      "link": "https://estrelladigital.com.co/politica/carcel-riohacha-de-la-espriella/",
-      "medio": "estrelladigital.com.co",
-      "fecha": "2026-12-14T13:20:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.b3W7GTd-bPwrJR-eQqtTzg&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
