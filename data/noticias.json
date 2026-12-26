@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T16:07:21.835Z",
+  "actualizado": "2026-12-26T20:16:46.061Z",
   "total": 80,
   "noticias": [
     {
@@ -82,6 +82,15 @@
       "fecha": "2026-12-23T06:31:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
+    },
+    {
+      "titulo": "Damnificados del terremoto en Pereira exigen respuestas: &#171;Hagamos escuchar nuestra voz&#187;",
+      "resumen": "Familias afectadas por el terremoto del 10 de agosto protestaron frente a la Alcald&#237;a de Pereira. 45.933 hogares siguen afectados y miles esperan ayudas.",
+      "link": "https://www.minuto30.com/damnificados-terremoto-pereira-protesta-alcaldia/2466051/",
+      "medio": "Minuto30",
+      "fecha": "2026-12-23T06:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.q8h1CQHu4MU7WUikZG17ZA&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "Colombia | De la Espriella no asistir&#225; a encuentro convocado por Trump y enviar&#225; a su vicepresidente",
@@ -327,15 +336,6 @@
       "tema": "infopresidencia"
     },
     {
-      "titulo": "Canciller&#237;a adelanta plan de 'rescate' paralos colombianos prisioneros en Ucrania",
-      "resumen": "Una delegaci&#243;n diplom&#225;tica recorri&#243; m&#225;s de 21.000 kil&#243;metros para verificar las condiciones de los colombianos privados de la libertad en Ucrania (@infopresidencia/X) ...",
-      "link": "https://www.infobae.com/video/politica/cancilleria-adelanta-plan-de-rescate-paralos-colombianos-prisioneros-en-ucrania/zpC9AOG2/",
-      "medio": "Infobae",
-      "fecha": "2026-12-20T16:00:00.000Z",
-      "imagen": "",
-      "tema": "infopresidencia"
-    },
-    {
       "titulo": "&#191;D&#243;nde est&#225; hoy la reconstrucci&#243;n de Pereira?",
       "resumen": "La percepci&#243;n generalizada es que est&#225; bien embolatada. Hay un gran sentimiento colectivo de abandono, e indignaci&#243;n. A trav&#233;s de la gobernaci&#243;n se han pagado ya tres meses de subsidio de ...",
       "link": "https://www.eldiario.com.co/opinion/donde-esta-hoy-la-reconstruccion-de-pereira/",
@@ -343,6 +343,15 @@
       "fecha": "2026-12-20T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.Sb1WXMnLrOqwagSOPr10Vw&pid=News",
       "tema": "comisiones reconstrucción Pereira"
+    },
+    {
+      "titulo": "Canciller&#237;a adelanta plan de 'rescate' paralos colombianos prisioneros en Ucrania",
+      "resumen": "Una delegaci&#243;n diplom&#225;tica recorri&#243; m&#225;s de 21.000 kil&#243;metros para verificar las condiciones de los colombianos privados de la libertad en Ucrania (@infopresidencia/X) ...",
+      "link": "https://www.infobae.com/video/politica/cancilleria-adelanta-plan-de-rescate-paralos-colombianos-prisioneros-en-ucrania/zpC9AOG2/",
+      "medio": "Infobae",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
     },
     {
       "titulo": "Vocero presidencial anunci&#243; el operativo de seguridad vial para Navidad y A&#241;o Nuevo",
@@ -711,15 +720,6 @@
       "medio": "El Espectador",
       "fecha": "2026-12-14T16:00:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.fvuwaFONVZ1EMB6dxo-wlA&pid=News",
-      "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Petro defendi&#243; lagrimas de capturados por atentado a De la Espriella; asegur&#243; que todo es “falso”",
-      "resumen": "Un nuevo enfrentamiento entre el expresidente Gustavo Petro y el presidente Abelardo de la Espriella se desat&#243; este lunes 14 de diciembre, luego de que el mandatario se pronunciara sobre las l&#225;grimas ...",
-      "link": "https://www.publimetro.co/noticias/2026/12/15/petro-defendio-lagrimas-de-capturados-por-atentado-a-de-la-espriella-aseguro-que-todo-es-falso/",
-      "medio": "Publimetro",
-      "fecha": "2026-12-14T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.-ZqecpwijHmQB3ATxEGYiQ&pid=News",
       "tema": "De la Espriella noticias falsas"
     }
   ]
