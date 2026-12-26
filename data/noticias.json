@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-26T20:16:46.061Z",
+  "actualizado": "2026-12-26T23:54:47.747Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Miller Soto neg&#243; que De la Espriella haya cambiado su postura con respecto a los partidos pol&#237;ticos tradicionales: “Sin burocracia”",
+      "resumen": "El vocero del Gobierno se refiri&#243; a un an&#225;lisis period&#237;stico relacionado con la probaci&#243;n de iniciativas oficialistas en el Congreso de la Rep&#250;blica ...",
+      "link": "https://www.infobae.com/colombia/2026/12/26/miller-soto-nego-que-de-la-espriella-haya-cambiado-su-postura-con-respecto-a-los-partidos-politicos-tradicionales-sin-burocracia/",
+      "medio": "Infobae",
+      "fecha": "2026-12-26T14:40:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.lsm160Sh3oPmqdrKqNQt0Q&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
     {
       "titulo": "Se vienen cambios grandes para los colombianos: De la Espriella sancion&#243; debatida Ley de Rescate",
       "resumen": "Abelardo de la Espriella sancion&#243; la Ley de Rescate Fiscal, que contempla cambios tributarios, ajustes al gasto p&#250;blico y facultades extraordinarias ...",
@@ -336,15 +345,6 @@
       "tema": "infopresidencia"
     },
     {
-      "titulo": "&#191;D&#243;nde est&#225; hoy la reconstrucci&#243;n de Pereira?",
-      "resumen": "La percepci&#243;n generalizada es que est&#225; bien embolatada. Hay un gran sentimiento colectivo de abandono, e indignaci&#243;n. A trav&#233;s de la gobernaci&#243;n se han pagado ya tres meses de subsidio de ...",
-      "link": "https://www.eldiario.com.co/opinion/donde-esta-hoy-la-reconstruccion-de-pereira/",
-      "medio": "El Diario",
-      "fecha": "2026-12-20T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.Sb1WXMnLrOqwagSOPr10Vw&pid=News",
-      "tema": "comisiones reconstrucción Pereira"
-    },
-    {
       "titulo": "Canciller&#237;a adelanta plan de 'rescate' paralos colombianos prisioneros en Ucrania",
       "resumen": "Una delegaci&#243;n diplom&#225;tica recorri&#243; m&#225;s de 21.000 kil&#243;metros para verificar las condiciones de los colombianos privados de la libertad en Ucrania (@infopresidencia/X) ...",
       "link": "https://www.infobae.com/video/politica/cancilleria-adelanta-plan-de-rescate-paralos-colombianos-prisioneros-en-ucrania/zpC9AOG2/",
@@ -352,6 +352,15 @@
       "fecha": "2026-12-20T16:00:00.000Z",
       "imagen": "",
       "tema": "infopresidencia"
+    },
+    {
+      "titulo": "&#191;D&#243;nde est&#225; hoy la reconstrucci&#243;n de Pereira?",
+      "resumen": "La percepci&#243;n generalizada es que est&#225; bien embolatada. Hay un gran sentimiento colectivo de abandono, e indignaci&#243;n. A trav&#233;s de la gobernaci&#243;n se han pagado ya tres meses de subsidio de ...",
+      "link": "https://www.eldiario.com.co/opinion/donde-esta-hoy-la-reconstruccion-de-pereira/",
+      "medio": "El Diario",
+      "fecha": "2026-12-20T16:00:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.Sb1WXMnLrOqwagSOPr10Vw&pid=News",
+      "tema": "comisiones reconstrucción Pereira"
     },
     {
       "titulo": "Vocero presidencial anunci&#243; el operativo de seguridad vial para Navidad y A&#241;o Nuevo",
@@ -712,15 +721,6 @@
       "fecha": "2026-12-14T16:48:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.RD0VGEY-7YOXu6bUC9ejIQ&pid=News",
       "tema": "comisiones reconstrucción Pereira"
-    },
-    {
-      "titulo": "\"Ha menoscabado la confianza\": gobierno De la Espriella sobre embajador chino Jingyang",
-      "resumen": "La Canciller&#237;a emiti&#243; un comunicado rechazando el actuar del embajador al referirse a algunas autoridades nacionales.",
-      "link": "https://www.elespectador.com/politica/ha-menoscabado-la-confianza-gobierno-de-la-espriella-sobre-embajador-chino-jingyang/",
-      "medio": "El Espectador",
-      "fecha": "2026-12-14T16:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.fvuwaFONVZ1EMB6dxo-wlA&pid=News",
-      "tema": "De la Espriella noticias falsas"
     }
   ]
 }
