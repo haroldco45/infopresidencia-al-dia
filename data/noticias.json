@@ -1,7 +1,16 @@
 {
-  "actualizado": "2026-12-27T11:58:39.256Z",
+  "actualizado": "2026-12-27T17:58:10.456Z",
   "total": 80,
   "noticias": [
+    {
+      "titulo": "Miller Soto defiende coherencia de De la Espriella con los partidos tradicionales: asegura que no hubo burocracia.",
+      "resumen": "Miller Soto, calific&#243; la premisa del informe como falsa y asegur&#243; que el debate deber&#237;a centrarse en la forma transparente en que, seg&#250;n el Ejecutivo, se aprob&#243; la reciente Ley de Rescate Econ&#243;mico ...",
+      "link": "https://www.agenciapi.co/noticia/politica/miller-soto-defiende-coherencia-de-de-la-espriella-con-los-partidos-tradicionales-asegura-que-no-hubo-burocracia",
+      "medio": "Agencia de Periodismo Investigativo",
+      "fecha": "2026-12-27T03:47:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.z-aQTz8ZGDpPJ_TkUJOBtg&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
     {
       "titulo": "Miller Soto neg&#243; que De la Espriella haya cambiado su postura con respecto a los partidos pol&#237;ticos tradicionales: “Sin burocracia”",
       "resumen": "El vocero del Gobierno se refiri&#243; a un an&#225;lisis period&#237;stico relacionado con la probaci&#243;n de iniciativas oficialistas en el Congreso de la Rep&#250;blica ...",
@@ -9,6 +18,15 @@
       "medio": "Infobae",
       "fecha": "2026-12-26T14:40:00.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.lsm160Sh3oPmqdrKqNQt0Q&pid=News",
+      "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "Penagos fue el &#225;rbitro de las elecciones en las que Colombia gir&#243; de Petro a De la Espriella",
+      "resumen": "Hern&#225;n Penagos fue el principal responsable de uno de los Hechos de 2026: organizar las elecciones presidenciales y legislativas.",
+      "link": "https://www.msn.com/es-co/noticias/other/penagos-fue-el-%C3%A1rbitro-de-las-elecciones-en-las-que-colombia-gir%C3%B3-de-petro-a-de-la-espriella/ar-AA2knLHT",
+      "medio": "El Espectador on MSN",
+      "fecha": "2026-12-26T12:00:00.000Z",
+      "imagen": "",
       "tema": "De la Espriella noticias falsas"
     },
     {
@@ -703,24 +721,6 @@
       "fecha": "2026-12-14T21:19:02.000Z",
       "imagen": "",
       "tema": "De la Espriella noticias falsas"
-    },
-    {
-      "titulo": "Detector: mentiras que circulan sobre la reforma tributaria de Abelardo",
-      "resumen": "Si gana $3 millones no pagar&#225; renta, y la reforma no fija el Acpm en $20.000. Le aclaramos estas y otras desinformaciones virales.",
-      "link": "https://www.lasillavacia.com/detector-de-mentiras/detector-mentiras-que-circulan-sobre-la-reforma-tributaria-de-abelardo/",
-      "medio": "La Silla Vac&#237;a",
-      "fecha": "2026-12-14T21:00:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.qXQqNt6I85ew253-8HrPZw&pid=News",
-      "tema": "Detector de mentiras Presidencia Colombia"
-    },
-    {
-      "titulo": "Juvinao denuncia que gesti&#243;n del Fondo Milagro en Pereira es “casi que inexistente” y esto le respondi&#243; el gerente Henao",
-      "resumen": "En medio de las labores de reconstrucci&#243;n en las ciudades y municipios m&#225;s afectados por el terremoto, poco a poco han surgido cuestionamientos sobre ...",
-      "link": "https://www.elcolombiano.com/colombia/fondo-milagro-henao-responde-juvinao-viviendas-pereira-EJ44816516",
-      "medio": "El Colombiano",
-      "fecha": "2026-12-14T16:48:00.000Z",
-      "imagen": "http://www.bing.com/th?id=ONUT.RD0VGEY-7YOXu6bUC9ejIQ&pid=News",
-      "tema": "comisiones reconstrucción Pereira"
     }
   ]
 }
