@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T12:11:26.411Z",
+  "actualizado": "2026-12-29T20:19:45.284Z",
   "total": 80,
   "noticias": [
     {
@@ -516,15 +516,6 @@
       "tema": "Detector de mentiras Presidencia Colombia"
     },
     {
-      "titulo": "¿Debe dinero al ICETEX? Podría recibir un importante alivio en su deuda - Colombia.com",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2tvMWcyTlFPa1dJdkNDUEh1SnlYMlFXc2tMSEt0cDcxQUhEdEpnb3E4Zk13My1oeFV2U1l3N3Y1bEwwbEthVk1iVEZhT1l5YnYxTmpZcEpKZlRvaFN2TmdDbzd1RzY2X1FOWEZYWmNCQkpfQ2p1b19KYjZIdjhPNUZhV0l6bjVXaXhNc2dieU9BazYxUkRXREJZUF",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2tvMWcyTlFPa1dJdkNDUEh1SnlYMlFXc2tMSEt0cDcxQUhEdEpnb3E4Zk13My1oeFV2U1l3N3Y1bEwwbEthVk1iVEZhT1l5YnYxTmpZcEpKZlRvaFN2TmdDbzd1RzY2X1FOWEZYWmNCQkpfQ2p1b19KYjZIdjhPNUZhV0l6bjVXaXhNc2dieU9BazYxUkRXREJZUF9DQUk?oc=5",
-      "medio": "Colombia.com",
-      "fecha": "2026-12-17T17:35:38.000Z",
-      "imagen": "",
-      "tema": "infopresidencia"
-    },
-    {
       "titulo": "“El 100 % de lo que hablan ellos es falso”: minDenfesa arremeti&#243; contra Iv&#225;n Cepeda por el software Pegasus",
       "resumen": "Tras la m&#225;s reciente denuncia del senador del Pacto Hist&#243;rico Iv&#225;n Cepeda, quien se&#241;al&#243; que, supuestamente, el Gobierno del presidente de la Rep&#250;blica, Abelardo De La Espriella, habr&#237;a reactivado el s ...",
       "link": "https://www.msn.com/es-co/noticias/nacional/el-100-de-lo-que-hablan-ellos-es-falso-mindenfesa-arremeti%C3%B3-contra-iv%C3%A1n-cepeda-por-el-software-pegasus/ar-AA2jNJrN",
@@ -541,6 +532,15 @@
       "fecha": "2026-12-17T09:55:09.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.LS14Voq9O2B_fxa2Lisy4g&pid=News",
       "tema": "De la Espriella noticias falsas"
+    },
+    {
+      "titulo": "¿Debe dinero al ICETEX? Podría recibir un importante alivio en su deuda - Colombia.com",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2tvMWcyTlFPa1dJdkNDUEh1SnlYMlFXc2tMSEt0cDcxQUhEdEpnb3E4Zk13My1oeFV2U1l3N3Y1bEwwbEthVk1iVEZhT1l5YnYxTmpZcEpKZlRvaFN2TmdDbzd1RzY2X1FOWEZYWmNCQkpfQ2p1b19KYjZIdjhPNUZhV0l6bjVXaXhNc2dieU9BazYxUkRXREJZUF",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2tvMWcyTlFPa1dJdkNDUEh1SnlYMlFXc2tMSEt0cDcxQUhEdEpnb3E4Zk13My1oeFV2U1l3N3Y1bEwwbEthVk1iVEZhT1l5YnYxTmpZcEpKZlRvaFN2TmdDbzd1RzY2X1FOWEZYWmNCQkpfQ2p1b19KYjZIdjhPNUZhV0l6bjVXaXhNc2dieU9BazYxUkRXREJZUF9DQUk?oc=5",
+      "medio": "Colombia.com",
+      "fecha": "2026-12-17T08:00:00.000Z",
+      "imagen": "",
+      "tema": "infopresidencia"
     },
     {
       "titulo": "Energ&#237;a de Pereira no cobrar&#225; la reconexi&#243;n del servicio a usuarios damnificados por el terremoto",
